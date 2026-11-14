@@ -30,6 +30,15 @@ LLM Web Testing Agent". It allows two different things, which should not be conf
 
 Run all commands from the package root unless stated otherwise.
 
+Note on the version submitted in November 2026. The manuscript is now titled "When Completion Is Not Test Adequacy:
+An LLM Web Testing Agent and Its Escalation Gate" and was shortened to the journal's page limit. Table numbers in the
+"Manuscript item" column below follow the earlier version. In the submitted version the article keeps three tables
+(Table I: automatic and reviewer-supported task success; Table II: gate variants on the 57 unique steps; Table III:
+reliability of the human labels), and the other tables are in `appendix/supplementary.md` (Table S1: levels of
+evidence; S2: units of analysis; S3: baseline suite; S4: causes of the 19 failures; S5: rating-aggregation
+sensitivity; S6: closest work). The commands and the numbers they produce are unchanged. The audit trail of the
+rating files is in `raqa/review/rater-ledger.csv` and `raqa/review/rater-independence-audit.csv`.
+
 | Manuscript item | Command | Output to compare |
 |---|---|---|
 | Table I | `results/metrics/baseline/summary.json`, `results/metrics/baseline-local/summary.json` (produced by `scripts/compute-metrics.js` from the run reports) | 12 and 1 flaky tests |

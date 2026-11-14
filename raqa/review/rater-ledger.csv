@@ -1,0 +1,8 @@
+file_code,person_code,submission_order,date_received,rating_task,status,used_as,reason_set_aside,similar_to,decided_by,rejection_rule_set_when,file_retained,note
+F-R1,P1,3,2026-09-24,H1 (70 steps + 22 scripts),used,R1,,,supervisor,when file received,yes,
+F-R2,P2,2,2026-09-23,H1 (70 steps + 22 scripts),used,R2,,,supervisor,before first file received,yes,
+F-R3,P3,1,2026-09-26,H1 (70 steps + 22 scripts),used,R3,,,first author and supervisor,after all files received,yes,
+F-X1,P1,1,2026-09-23,H1 (70 steps + 22 scripts),set_aside,,same answer for every item,,first author and supervisor,when file received,no,submission_order corrected 3->1 to match confirmed narrative (uniform first file)
+F-X2,P1,2,2026-09-24,H1 (70 steps + 22 scripts),set_aside,,65 of 70 answers match another rater's file; independence not confirmed,another rater (not recorded which),supervisor,when file received,no,form recorded 'F-R1' (same person); narrative states match to another rater
+F-X3,P4,2,2026-09-25,H1 (70 steps + 22 scripts),set_aside,,closely matches another rater's file; independence not confirmed,not known,supervisor,when file received,no,
+F-H0,P2,1,not recorded,H0 (classification of 19 failures),used,H0 second rater,,,first author,before first file received,yes,
