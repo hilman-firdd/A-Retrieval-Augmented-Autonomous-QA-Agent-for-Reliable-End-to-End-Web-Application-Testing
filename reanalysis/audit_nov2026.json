@@ -1,0 +1,1752 @@
+{
+ "rater_sensitivity_gate": {
+  "majority (manuscript)": {
+   "A0": {
+    "full gate": {
+     "n": 21,
+     "kappa": 0.905,
+     "not_accepted": 10,
+     "esc_recall": "10/10",
+     "auto_err": "0/10",
+     "auto_err_cp": [
+      0.0,
+      30.8
+     ],
+     "tp": 10,
+     "fn": 0,
+     "fp": 1,
+     "tn": 10
+    },
+    "self-referential rule only": {
+     "n": 21,
+     "kappa": 1.0,
+     "not_accepted": 10,
+     "esc_recall": "10/10",
+     "auto_err": "0/11",
+     "auto_err_cp": [
+      0.0,
+      28.5
+     ],
+     "tp": 10,
+     "fn": 0,
+     "fp": 0,
+     "tn": 11
+    },
+    "three signals without the rule": {
+     "n": 21,
+     "kappa": 0.009,
+     "not_accepted": 10,
+     "esc_recall": "1/10",
+     "auto_err": "9/19",
+     "auto_err_cp": [
+      24.4,
+      71.1
+     ],
+     "tp": 1,
+     "fn": 9,
+     "fp": 1,
+     "tn": 10
+    }
+   },
+   "unique57": {
+    "full gate": {
+     "n": 57,
+     "kappa": 0.747,
+     "not_accepted": 34,
+     "esc_recall": "30/34",
+     "auto_err": "4/24",
+     "auto_err_cp": [
+      4.7,
+      37.4
+     ],
+     "tp": 30,
+     "fn": 4,
+     "fp": 3,
+     "tn": 20
+    },
+    "self-referential rule only": {
+     "n": 57,
+     "kappa": 0.824,
+     "not_accepted": 34,
+     "esc_recall": "29/34",
+     "auto_err": "5/28",
+     "auto_err_cp": [
+      6.1,
+      36.9
+     ],
+     "tp": 29,
+     "fn": 5,
+     "fp": 0,
+     "tn": 23
+    },
+    "three signals without the rule": {
+     "n": 57,
+     "kappa": -0.059,
+     "not_accepted": 34,
+     "esc_recall": "2/34",
+     "auto_err": "32/52",
+     "auto_err_cp": [
+      47.0,
+      74.7
+     ],
+     "tp": 2,
+     "fn": 32,
+     "fp": 3,
+     "tn": 20
+    }
+   },
+   "selfref_unique_accepted": "0/29"
+  },
+  "unanimous": {
+   "A0": {
+    "full gate": {
+     "n": 16,
+     "kappa": 1.0,
+     "not_accepted": 8,
+     "esc_recall": "8/8",
+     "auto_err": "0/8",
+     "auto_err_cp": [
+      0.0,
+      36.9
+     ],
+     "tp": 8,
+     "fn": 0,
+     "fp": 0,
+     "tn": 8
+    },
+    "self-referential rule only": {
+     "n": 16,
+     "kappa": 1.0,
+     "not_accepted": 8,
+     "esc_recall": "8/8",
+     "auto_err": "0/8",
+     "auto_err_cp": [
+      0.0,
+      36.9
+     ],
+     "tp": 8,
+     "fn": 0,
+     "fp": 0,
+     "tn": 8
+    },
+    "three signals without the rule": {
+     "n": 16,
+     "kappa": 0.125,
+     "not_accepted": 8,
+     "esc_recall": "1/8",
+     "auto_err": "7/15",
+     "auto_err_cp": [
+      21.3,
+      73.4
+     ],
+     "tp": 1,
+     "fn": 7,
+     "fp": 0,
+     "tn": 8
+    }
+   },
+   "unique57": {
+    "full gate": {
+     "n": 37,
+     "kappa": 0.754,
+     "not_accepted": 26,
+     "esc_recall": "23/26",
+     "auto_err": "3/13",
+     "auto_err_cp": [
+      5.0,
+      53.8
+     ],
+     "tp": 23,
+     "fn": 3,
+     "fp": 1,
+     "tn": 10
+    },
+    "self-referential rule only": {
+     "n": 37,
+     "kappa": 0.82,
+     "not_accepted": 26,
+     "esc_recall": "23/26",
+     "auto_err": "3/14",
+     "auto_err_cp": [
+      4.7,
+      50.8
+     ],
+     "tp": 23,
+     "fn": 3,
+     "fp": 0,
+     "tn": 11
+    },
+    "three signals without the rule": {
+     "n": 37,
+     "kappa": -0.032,
+     "not_accepted": 26,
+     "esc_recall": "1/26",
+     "auto_err": "25/35",
+     "auto_err_cp": [
+      53.7,
+      85.4
+     ],
+     "tp": 1,
+     "fn": 25,
+     "fp": 1,
+     "tn": 10
+    }
+   },
+   "selfref_unique_accepted": "0/23"
+  },
+  "R1 only": {
+   "A0": {
+    "full gate": {
+     "n": 22,
+     "kappa": 0.732,
+     "not_accepted": 9,
+     "esc_recall": "9/9",
+     "auto_err": "0/10",
+     "auto_err_cp": [
+      0.0,
+      30.8
+     ],
+     "tp": 9,
+     "fn": 0,
+     "fp": 3,
+     "tn": 10
+    },
+    "self-referential rule only": {
+     "n": 22,
+     "kappa": 0.908,
+     "not_accepted": 9,
+     "esc_recall": "9/9",
+     "auto_err": "0/12",
+     "auto_err_cp": [
+      0.0,
+      26.5
+     ],
+     "tp": 9,
+     "fn": 0,
+     "fp": 1,
+     "tn": 12
+    },
+    "three signals without the rule": {
+     "n": 22,
+     "kappa": -0.048,
+     "not_accepted": 9,
+     "esc_recall": "1/9",
+     "auto_err": "8/19",
+     "auto_err_cp": [
+      20.3,
+      66.5
+     ],
+     "tp": 1,
+     "fn": 8,
+     "fp": 2,
+     "tn": 11
+    }
+   },
+   "unique57": {
+    "full gate": {
+     "n": 61,
+     "kappa": 0.6,
+     "not_accepted": 33,
+     "esc_recall": "29/33",
+     "auto_err": "4/24",
+     "auto_err_cp": [
+      4.7,
+      37.4
+     ],
+     "tp": 29,
+     "fn": 4,
+     "fp": 8,
+     "tn": 20
+    },
+    "self-referential rule only": {
+     "n": 61,
+     "kappa": 0.804,
+     "not_accepted": 33,
+     "esc_recall": "28/33",
+     "auto_err": "5/32",
+     "auto_err_cp": [
+      5.3,
+      32.8
+     ],
+     "tp": 28,
+     "fn": 5,
+     "fp": 1,
+     "tn": 27
+    },
+    "three signals without the rule": {
+     "n": 61,
+     "kappa": -0.178,
+     "not_accepted": 33,
+     "esc_recall": "2/33",
+     "auto_err": "31/52",
+     "auto_err_cp": [
+      45.1,
+      73.0
+     ],
+     "tp": 2,
+     "fn": 31,
+     "fp": 7,
+     "tn": 21
+    }
+   },
+   "selfref_unique_accepted": "1/29"
+  },
+  "R2 only": {
+   "A0": {
+    "full gate": {
+     "n": 22,
+     "kappa": 0.909,
+     "not_accepted": 11,
+     "esc_recall": "11/11",
+     "auto_err": "0/10",
+     "auto_err_cp": [
+      0.0,
+      30.8
+     ],
+     "tp": 11,
+     "fn": 0,
+     "fp": 1,
+     "tn": 10
+    },
+    "self-referential rule only": {
+     "n": 22,
+     "kappa": 0.909,
+     "not_accepted": 11,
+     "esc_recall": "10/11",
+     "auto_err": "1/12",
+     "auto_err_cp": [
+      0.2,
+      38.5
+     ],
+     "tp": 10,
+     "fn": 1,
+     "fp": 0,
+     "tn": 11
+    },
+    "three signals without the rule": {
+     "n": 22,
+     "kappa": 0.091,
+     "not_accepted": 11,
+     "esc_recall": "2/11",
+     "auto_err": "9/19",
+     "auto_err_cp": [
+      24.4,
+      71.1
+     ],
+     "tp": 2,
+     "fn": 9,
+     "fp": 1,
+     "tn": 10
+    }
+   },
+   "unique57": {
+    "full gate": {
+     "n": 61,
+     "kappa": 0.689,
+     "not_accepted": 38,
+     "esc_recall": "33/38",
+     "auto_err": "5/24",
+     "auto_err_cp": [
+      7.1,
+      42.2
+     ],
+     "tp": 33,
+     "fn": 5,
+     "fp": 4,
+     "tn": 19
+    },
+    "self-referential rule only": {
+     "n": 61,
+     "kappa": 0.644,
+     "not_accepted": 38,
+     "esc_recall": "28/38",
+     "auto_err": "10/32",
+     "auto_err_cp": [
+      16.1,
+      50.0
+     ],
+     "tp": 28,
+     "fn": 10,
+     "fp": 1,
+     "tn": 22
+    },
+    "three signals without the rule": {
+     "n": 61,
+     "kappa": 0.022,
+     "not_accepted": 38,
+     "esc_recall": "6/38",
+     "auto_err": "32/52",
+     "auto_err_cp": [
+      47.0,
+      74.7
+     ],
+     "tp": 6,
+     "fn": 32,
+     "fp": 3,
+     "tn": 20
+    }
+   },
+   "selfref_unique_accepted": "1/29"
+  },
+  "R3 only": {
+   "A0": {
+    "full gate": {
+     "n": 22,
+     "kappa": 0.814,
+     "not_accepted": 14,
+     "esc_recall": "12/14",
+     "auto_err": "2/10",
+     "auto_err_cp": [
+      2.5,
+      55.6
+     ],
+     "tp": 12,
+     "fn": 2,
+     "fp": 0,
+     "tn": 8
+    },
+    "self-referential rule only": {
+     "n": 22,
+     "kappa": 0.645,
+     "not_accepted": 14,
+     "esc_recall": "10/14",
+     "auto_err": "4/12",
+     "auto_err_cp": [
+      9.9,
+      65.1
+     ],
+     "tp": 10,
+     "fn": 4,
+     "fp": 0,
+     "tn": 8
+    },
+    "three signals without the rule": {
+     "n": 22,
+     "kappa": 0.166,
+     "not_accepted": 14,
+     "esc_recall": "3/14",
+     "auto_err": "11/19",
+     "auto_err_cp": [
+      33.5,
+      79.7
+     ],
+     "tp": 3,
+     "fn": 11,
+     "fp": 0,
+     "tn": 8
+    }
+   },
+   "unique57": {
+    "full gate": {
+     "n": 61,
+     "kappa": 0.473,
+     "not_accepted": 49,
+     "esc_recall": "36/49",
+     "auto_err": "13/24",
+     "auto_err_cp": [
+      32.8,
+      74.4
+     ],
+     "tp": 36,
+     "fn": 13,
+     "fp": 1,
+     "tn": 11
+    },
+    "self-referential rule only": {
+     "n": 61,
+     "kappa": 0.363,
+     "not_accepted": 49,
+     "esc_recall": "29/49",
+     "auto_err": "20/32",
+     "auto_err_cp": [
+      43.7,
+      78.9
+     ],
+     "tp": 29,
+     "fn": 20,
+     "fp": 0,
+     "tn": 12
+    },
+    "three signals without the rule": {
+     "n": 61,
+     "kappa": 0.035,
+     "not_accepted": 49,
+     "esc_recall": "8/49",
+     "auto_err": "41/52",
+     "auto_err_cp": [
+      65.3,
+      88.9
+     ],
+     "tp": 8,
+     "fn": 41,
+     "fp": 1,
+     "tn": 11
+    }
+   },
+   "selfref_unique_accepted": "0/29"
+  },
+  "R1 and R2 agree": {
+   "A0": {
+    "full gate": {
+     "n": 20,
+     "kappa": 0.9,
+     "not_accepted": 9,
+     "esc_recall": "9/9",
+     "auto_err": "0/10",
+     "auto_err_cp": [
+      0.0,
+      30.8
+     ],
+     "tp": 9,
+     "fn": 0,
+     "fp": 1,
+     "tn": 10
+    },
+    "self-referential rule only": {
+     "n": 20,
+     "kappa": 1.0,
+     "not_accepted": 9,
+     "esc_recall": "9/9",
+     "auto_err": "0/11",
+     "auto_err_cp": [
+      0.0,
+      28.5
+     ],
+     "tp": 9,
+     "fn": 0,
+     "fp": 0,
+     "tn": 11
+    },
+    "three signals without the rule": {
+     "n": 20,
+     "kappa": 0.022,
+     "not_accepted": 9,
+     "esc_recall": "1/9",
+     "auto_err": "8/18",
+     "auto_err_cp": [
+      21.5,
+      69.2
+     ],
+     "tp": 1,
+     "fn": 8,
+     "fp": 1,
+     "tn": 10
+    }
+   },
+   "unique57": {
+    "full gate": {
+     "n": 54,
+     "kappa": 0.733,
+     "not_accepted": 32,
+     "esc_recall": "28/32",
+     "auto_err": "4/23",
+     "auto_err_cp": [
+      5.0,
+      38.8
+     ],
+     "tp": 28,
+     "fn": 4,
+     "fp": 3,
+     "tn": 19
+    },
+    "self-referential rule only": {
+     "n": 54,
+     "kappa": 0.815,
+     "not_accepted": 32,
+     "esc_recall": "27/32",
+     "auto_err": "5/27",
+     "auto_err_cp": [
+      6.3,
+      38.1
+     ],
+     "tp": 27,
+     "fn": 5,
+     "fp": 0,
+     "tn": 22
+    },
+    "three signals without the rule": {
+     "n": 54,
+     "kappa": -0.062,
+     "not_accepted": 32,
+     "esc_recall": "2/32",
+     "auto_err": "30/49",
+     "auto_err_cp": [
+      46.2,
+      74.8
+     ],
+     "tp": 2,
+     "fn": 30,
+     "fp": 3,
+     "tn": 19
+    }
+   },
+   "selfref_unique_accepted": "0/27"
+  },
+  "majority of accept vs not accept": {
+   "A0": {
+    "full gate": {
+     "n": 22,
+     "kappa": 0.909,
+     "not_accepted": 11,
+     "esc_recall": "11/11",
+     "auto_err": "0/10",
+     "auto_err_cp": [
+      0.0,
+      30.8
+     ],
+     "tp": 11,
+     "fn": 0,
+     "fp": 1,
+     "tn": 10
+    },
+    "self-referential rule only": {
+     "n": 22,
+     "kappa": 0.909,
+     "not_accepted": 11,
+     "esc_recall": "10/11",
+     "auto_err": "1/12",
+     "auto_err_cp": [
+      0.2,
+      38.5
+     ],
+     "tp": 10,
+     "fn": 1,
+     "fp": 0,
+     "tn": 11
+    },
+    "three signals without the rule": {
+     "n": 22,
+     "kappa": 0.091,
+     "not_accepted": 11,
+     "esc_recall": "2/11",
+     "auto_err": "9/19",
+     "auto_err_cp": [
+      24.4,
+      71.1
+     ],
+     "tp": 2,
+     "fn": 9,
+     "fp": 1,
+     "tn": 10
+    }
+   },
+   "unique57": {
+    "full gate": {
+     "n": 61,
+     "kappa": 0.758,
+     "not_accepted": 38,
+     "esc_recall": "34/38",
+     "auto_err": "4/24",
+     "auto_err_cp": [
+      4.7,
+      37.4
+     ],
+     "tp": 34,
+     "fn": 4,
+     "fp": 3,
+     "tn": 20
+    },
+    "self-referential rule only": {
+     "n": 61,
+     "kappa": 0.708,
+     "not_accepted": 38,
+     "esc_recall": "29/38",
+     "auto_err": "9/32",
+     "auto_err_cp": [
+      13.7,
+      46.7
+     ],
+     "tp": 29,
+     "fn": 9,
+     "fp": 0,
+     "tn": 23
+    },
+    "three signals without the rule": {
+     "n": 61,
+     "kappa": 0.022,
+     "not_accepted": 38,
+     "esc_recall": "6/38",
+     "auto_err": "32/52",
+     "auto_err_cp": [
+      47.0,
+      74.7
+     ],
+     "tp": 6,
+     "fn": 32,
+     "fp": 3,
+     "tn": 20
+    }
+   },
+   "selfref_unique_accepted": "0/29"
+  },
+  "unanimous accept": {
+   "A0": {
+    "full gate": {
+     "n": 22,
+     "kappa": 0.814,
+     "not_accepted": 14,
+     "esc_recall": "12/14",
+     "auto_err": "2/10",
+     "auto_err_cp": [
+      2.5,
+      55.6
+     ],
+     "tp": 12,
+     "fn": 2,
+     "fp": 0,
+     "tn": 8
+    },
+    "self-referential rule only": {
+     "n": 22,
+     "kappa": 0.645,
+     "not_accepted": 14,
+     "esc_recall": "10/14",
+     "auto_err": "4/12",
+     "auto_err_cp": [
+      9.9,
+      65.1
+     ],
+     "tp": 10,
+     "fn": 4,
+     "fp": 0,
+     "tn": 8
+    },
+    "three signals without the rule": {
+     "n": 22,
+     "kappa": 0.166,
+     "not_accepted": 14,
+     "esc_recall": "3/14",
+     "auto_err": "11/19",
+     "auto_err_cp": [
+      33.5,
+      79.7
+     ],
+     "tp": 3,
+     "fn": 11,
+     "fp": 0,
+     "tn": 8
+    }
+   },
+   "unique57": {
+    "full gate": {
+     "n": 61,
+     "kappa": 0.431,
+     "not_accepted": 50,
+     "esc_recall": "36/50",
+     "auto_err": "14/24",
+     "auto_err_cp": [
+      36.6,
+      77.9
+     ],
+     "tp": 36,
+     "fn": 14,
+     "fp": 1,
+     "tn": 10
+    },
+    "self-referential rule only": {
+     "n": 61,
+     "kappa": 0.332,
+     "not_accepted": 50,
+     "esc_recall": "29/50",
+     "auto_err": "21/32",
+     "auto_err_cp": [
+      46.8,
+      81.4
+     ],
+     "tp": 29,
+     "fn": 21,
+     "fp": 0,
+     "tn": 11
+    },
+    "three signals without the rule": {
+     "n": 61,
+     "kappa": 0.028,
+     "not_accepted": 50,
+     "esc_recall": "8/50",
+     "auto_err": "42/52",
+     "auto_err_cp": [
+      67.5,
+      90.4
+     ],
+     "tp": 8,
+     "fn": 42,
+     "fp": 1,
+     "tn": 10
+    }
+   },
+   "selfref_unique_accepted": "0/29"
+  },
+  "any rater accepts": {
+   "A0": {
+    "full gate": {
+     "n": 22,
+     "kappa": 0.732,
+     "not_accepted": 9,
+     "esc_recall": "9/9",
+     "auto_err": "0/10",
+     "auto_err_cp": [
+      0.0,
+      30.8
+     ],
+     "tp": 9,
+     "fn": 0,
+     "fp": 3,
+     "tn": 10
+    },
+    "self-referential rule only": {
+     "n": 22,
+     "kappa": 0.908,
+     "not_accepted": 9,
+     "esc_recall": "9/9",
+     "auto_err": "0/12",
+     "auto_err_cp": [
+      0.0,
+      26.5
+     ],
+     "tp": 9,
+     "fn": 0,
+     "fp": 1,
+     "tn": 12
+    },
+    "three signals without the rule": {
+     "n": 22,
+     "kappa": -0.048,
+     "not_accepted": 9,
+     "esc_recall": "1/9",
+     "auto_err": "8/19",
+     "auto_err_cp": [
+      20.3,
+      66.5
+     ],
+     "tp": 1,
+     "fn": 8,
+     "fp": 2,
+     "tn": 11
+    }
+   },
+   "unique57": {
+    "full gate": {
+     "n": 61,
+     "kappa": 0.569,
+     "not_accepted": 32,
+     "esc_recall": "28/32",
+     "auto_err": "4/24",
+     "auto_err_cp": [
+      4.7,
+      37.4
+     ],
+     "tp": 28,
+     "fn": 4,
+     "fp": 9,
+     "tn": 20
+    },
+    "self-referential rule only": {
+     "n": 61,
+     "kappa": 0.771,
+     "not_accepted": 32,
+     "esc_recall": "27/32",
+     "auto_err": "5/32",
+     "auto_err_cp": [
+      5.3,
+      32.8
+     ],
+     "tp": 27,
+     "fn": 5,
+     "fp": 2,
+     "tn": 27
+    },
+    "three signals without the rule": {
+     "n": 61,
+     "kappa": -0.172,
+     "not_accepted": 32,
+     "esc_recall": "2/32",
+     "auto_err": "30/52",
+     "auto_err_cp": [
+      43.2,
+      71.3
+     ],
+     "tp": 2,
+     "fn": 30,
+     "fp": 7,
+     "tn": 22
+    }
+   },
+   "selfref_unique_accepted": "2/29"
+  }
+ },
+ "per_rater_accepted_steps": {
+  "R1": 34,
+  "R2": 26,
+  "R3": 12
+ },
+ "n_unique_selfref": 29,
+ "table_iii": {
+  "A0": {
+   "automatic": {
+    "k": 5,
+    "n": 17,
+    "pct": 29.4,
+    "wilson95": [
+     13.3,
+     53.1
+    ]
+   },
+   "pre_registered": {
+    "k": 5,
+    "n": 17,
+    "pct": 29.4,
+    "wilson95": [
+     13.3,
+     53.1
+    ]
+   },
+   "correct_oracle": {
+    "k": 5,
+    "n": 17,
+    "pct": 29.4,
+    "wilson95": [
+     13.3,
+     53.1
+    ]
+   },
+   "all_criteria": {
+    "k": 1,
+    "n": 17,
+    "pct": 5.9,
+    "wilson95": [
+     1.0,
+     27.0
+    ]
+   }
+  },
+  "A1": {
+   "automatic": {
+    "k": 0,
+    "n": 17,
+    "pct": 0.0,
+    "wilson95": [
+     0.0,
+     18.4
+    ]
+   },
+   "pre_registered": {
+    "k": 0,
+    "n": 17,
+    "pct": 0.0,
+    "wilson95": [
+     0.0,
+     18.4
+    ]
+   },
+   "correct_oracle": {
+    "k": 0,
+    "n": 17,
+    "pct": 0.0,
+    "wilson95": [
+     0.0,
+     18.4
+    ]
+   },
+   "all_criteria": {
+    "k": 0,
+    "n": 17,
+    "pct": 0.0,
+    "wilson95": [
+     0.0,
+     18.4
+    ]
+   }
+  },
+  "A2": {
+   "automatic": {
+    "k": 5,
+    "n": 17,
+    "pct": 29.4,
+    "wilson95": [
+     13.3,
+     53.1
+    ]
+   },
+   "pre_registered": {
+    "k": 3,
+    "n": 17,
+    "pct": 17.6,
+    "wilson95": [
+     6.2,
+     41.0
+    ]
+   },
+   "correct_oracle": {
+    "k": 3,
+    "n": 17,
+    "pct": 17.6,
+    "wilson95": [
+     6.2,
+     41.0
+    ]
+   },
+   "all_criteria": {
+    "k": 1,
+    "n": 17,
+    "pct": 5.9,
+    "wilson95": [
+     1.0,
+     27.0
+    ]
+   }
+  },
+  "A3": {
+   "automatic": {
+    "k": 5,
+    "n": 17,
+    "pct": 29.4,
+    "wilson95": [
+     13.3,
+     53.1
+    ]
+   },
+   "pre_registered": {
+    "k": 5,
+    "n": 17,
+    "pct": 29.4,
+    "wilson95": [
+     13.3,
+     53.1
+    ]
+   },
+   "correct_oracle": {
+    "k": 5,
+    "n": 17,
+    "pct": 29.4,
+    "wilson95": [
+     13.3,
+     53.1
+    ]
+   },
+   "all_criteria": {
+    "k": 1,
+    "n": 17,
+    "pct": 5.9,
+    "wilson95": [
+     1.0,
+     27.0
+    ]
+   }
+  },
+  "A6": {
+   "automatic": {
+    "k": 5,
+    "n": 17,
+    "pct": 29.4,
+    "wilson95": [
+     13.3,
+     53.1
+    ]
+   },
+   "pre_registered": {
+    "k": 6,
+    "n": 17,
+    "pct": 35.3,
+    "wilson95": [
+     17.3,
+     58.7
+    ]
+   },
+   "correct_oracle": {
+    "k": 5,
+    "n": 17,
+    "pct": 29.4,
+    "wilson95": [
+     13.3,
+     53.1
+    ]
+   },
+   "all_criteria": {
+    "k": 1,
+    "n": 17,
+    "pct": 5.9,
+    "wilson95": [
+     1.0,
+     27.0
+    ]
+   }
+  },
+  "A7": {
+   "automatic": {
+    "k": 6,
+    "n": 17,
+    "pct": 35.3,
+    "wilson95": [
+     17.3,
+     58.7
+    ]
+   },
+   "pre_registered": {
+    "k": 6,
+    "n": 17,
+    "pct": 35.3,
+    "wilson95": [
+     17.3,
+     58.7
+    ]
+   },
+   "correct_oracle": {
+    "k": 6,
+    "n": 17,
+    "pct": 35.3,
+    "wilson95": [
+     17.3,
+     58.7
+    ]
+   },
+   "all_criteria": {
+    "k": 2,
+    "n": 17,
+    "pct": 11.8,
+    "wilson95": [
+     3.3,
+     34.3
+    ]
+   }
+  }
+ },
+ "table_iii_correct_oracle_by_rule": {
+  "majority (manuscript)": {
+   "A0": 5,
+   "A1": 0,
+   "A2": 3,
+   "A3": 5,
+   "A6": 5,
+   "A7": 6
+  },
+  "unanimous": {
+   "A0": 4,
+   "A1": 0,
+   "A2": 3,
+   "A3": 4,
+   "A6": 4,
+   "A7": 4
+  },
+  "R1 only": {
+   "A0": 5,
+   "A1": 0,
+   "A2": 3,
+   "A3": 5,
+   "A6": 5,
+   "A7": 6
+  },
+  "R2 only": {
+   "A0": 5,
+   "A1": 0,
+   "A2": 4,
+   "A3": 5,
+   "A6": 5,
+   "A7": 6
+  },
+  "R3 only": {
+   "A0": 4,
+   "A1": 0,
+   "A2": 3,
+   "A3": 4,
+   "A6": 4,
+   "A7": 4
+  },
+  "R1 and R2 agree": {
+   "A0": 5,
+   "A1": 0,
+   "A2": 3,
+   "A3": 5,
+   "A6": 5,
+   "A7": 6
+  }
+ },
+ "cluster_bootstrap_unique57": {
+  "n_steps": 57,
+  "n_scenarios": 16,
+  "auto_err": {
+   "point": 16.7,
+   "ci95": [
+    0.0,
+    40.0
+   ]
+  },
+  "esc_recall": {
+   "point": 88.2,
+   "ci95": [
+    66.7,
+    100.0
+   ]
+  },
+  "coverage": {
+   "point": 42.1,
+   "ci95": [
+    21.0,
+    64.3
+   ]
+  }
+ },
+ "irrelevant_share_unique": {
+  "k": 28,
+  "n": 55,
+  "point": 50.9,
+  "wilson95": [
+   38.1,
+   63.6
+  ],
+  "cluster95": [
+   32.7,
+   69.1
+  ]
+ },
+ "signals_unique57": {
+  "c_act": {
+   "auroc": 0.515,
+   "distinct": 2,
+   "values": {
+    "0": 1,
+    "1": 56
+   }
+  },
+  "c_loc": {
+   "auroc": 0.347,
+   "distinct": 4,
+   "values": {
+    "0.3": 2,
+    "0.7": 2,
+    "0.925": 8,
+    "1": 45
+   }
+  },
+  "c_orc": {
+   "auroc": 0.5,
+   "distinct": 1,
+   "values": {
+    "1": 57
+   }
+  },
+  "min of three signals": {
+   "auroc": 0.368,
+   "distinct": 5,
+   "values": {
+    "0": 1,
+    "0.3": 2,
+    "0.7": 2,
+    "0.925": 8,
+    "1": 44
+   }
+  },
+  "c_t (full gate)": {
+   "auroc": 0.918,
+   "distinct": 5,
+   "values": {
+    "0": 30,
+    "0.3": 2,
+    "0.7": 1,
+    "0.925": 6,
+    "1": 18
+   }
+  }
+ },
+ "signals_unique57_without_selfref_steps": {
+  "c_loc": 0.304,
+  "min of three signals": 0.443,
+  "n": 28,
+  "accepted": 23
+ },
+ "contamination_S-AUTH-03": {
+  "citations_of_baseline_trace_S-AUTH-03": [
+   "abl-A2 S-AUTH-02 step 1",
+   "abl4b-r2-A2 S-AUTH-02 step 1",
+   "abl4b-r3-A2 S-AUTH-02 step 1",
+   "abl8b-r1-A2 S-AUTH-02 step 1",
+   "abl8b-r1-A2 S-AUTH-03 step 1",
+   "abl8b-r2-A2 S-AUTH-02 step 1",
+   "abl8b-r2-A2 S-AUTH-03 step 1",
+   "abl8b-r3-A2 S-AUTH-02 step 1",
+   "abl8b-r3-A2 S-AUTH-03 step 1"
+  ],
+  "S-AUTH-03_by_run": {
+   "abl-A0": {
+    "verdict": "INCOMPLETE",
+    "steps": 1,
+    "first_step": [
+     "expectAttribute",
+     "Password",
+     "placeholder",
+     "placeholder",
+     "reviewer"
+    ],
+    "cited": [
+     "catalog:S-AUTH-03#0"
+    ]
+   },
+   "abl-A1": {
+    "verdict": "INCOMPLETE",
+    "steps": 1,
+    "first_step": [
+     "expectAttribute",
+     "Email atau Username",
+     "value",
+     "email@example.com",
+     "reviewer"
+    ],
+    "cited": [
+     "main > textbox 'Email atau Username'"
+    ]
+   },
+   "abl-A2": {
+    "verdict": "INCOMPLETE",
+    "steps": 1,
+    "first_step": [
+     "expectAttribute",
+     "Kembali ke Landing Page",
+     "href",
+     "href",
+     "reviewer"
+    ],
+    "cited": [
+     "baseline-runs:S-AUTH-05#0"
+    ]
+   },
+   "abl-A3": {
+    "verdict": "INCOMPLETE",
+    "steps": 1,
+    "first_step": [
+     "expectAttribute",
+     "Password",
+     "placeholder",
+     "placeholder",
+     "reviewer"
+    ],
+    "cited": [
+     "catalog:S-AUTH-03#0"
+    ]
+   },
+   "abl-A6": {
+    "verdict": "FAIL",
+    "steps": 1,
+    "first_step": [
+     "expectAttribute",
+     "Password",
+     "value",
+     "clear",
+     "auto"
+    ],
+    "cited": [
+     "catalog:S-AUTH-03#0"
+    ]
+   },
+   "abl-A7": {
+    "verdict": "INCOMPLETE",
+    "steps": 1,
+    "first_step": [
+     "expectAttribute",
+     "Password",
+     "placeholder",
+     "placeholder",
+     "reviewer"
+    ],
+    "cited": [
+     "catalog:S-AUTH-01#0"
+    ]
+   },
+   "abl4b-r2-A0": {
+    "verdict": "INCOMPLETE",
+    "steps": 1,
+    "first_step": [
+     "expectAttribute",
+     "Password",
+     "placeholder",
+     "placeholder",
+     "reviewer"
+    ],
+    "cited": [
+     "catalog:S-AUTH-03#0"
+    ]
+   },
+   "abl4b-r2-A1": {
+    "verdict": "INCOMPLETE",
+    "steps": 1,
+    "first_step": [
+     "expectAttribute",
+     "Email atau Username",
+     "value",
+     "email@example.com",
+     "reviewer"
+    ],
+    "cited": [
+     "main > textbox 'Email atau Username'"
+    ]
+   },
+   "abl4b-r2-A2": {
+    "verdict": "INCOMPLETE",
+    "steps": 1,
+    "first_step": [
+     "expectAttribute",
+     "Kembali ke Landing Page",
+     "href",
+     "href",
+     "reviewer"
+    ],
+    "cited": [
+     "baseline-runs:S-AUTH-05#0"
+    ]
+   },
+   "abl4b-r2-A3": {
+    "verdict": "INCOMPLETE",
+    "steps": 1,
+    "first_step": [
+     "expectAttribute",
+     "Password",
+     "placeholder",
+     "placeholder",
+     "reviewer"
+    ],
+    "cited": [
+     "catalog:S-AUTH-03#0"
+    ]
+   },
+   "abl4b-r2-A6": {
+    "verdict": "FAIL",
+    "steps": 1,
+    "first_step": [
+     "expectAttribute",
+     "Password",
+     "value",
+     "clear",
+     "auto"
+    ],
+    "cited": [
+     "catalog:S-AUTH-03#0"
+    ]
+   },
+   "abl4b-r2-A7": {
+    "verdict": "INCOMPLETE",
+    "steps": 1,
+    "first_step": [
+     "expectAttribute",
+     "Password",
+     "placeholder",
+     "placeholder",
+     "reviewer"
+    ],
+    "cited": [
+     "catalog:S-AUTH-01#0"
+    ]
+   },
+   "abl4b-r3-A0": {
+    "verdict": "INCOMPLETE",
+    "steps": 1,
+    "first_step": [
+     "expectAttribute",
+     "Password",
+     "placeholder",
+     "placeholder",
+     "reviewer"
+    ],
+    "cited": [
+     "catalog:S-AUTH-03#0"
+    ]
+   },
+   "abl4b-r3-A1": {
+    "verdict": "INCOMPLETE",
+    "steps": 1,
+    "first_step": [
+     "expectAttribute",
+     "Email atau Username",
+     "value",
+     "email@example.com",
+     "reviewer"
+    ],
+    "cited": [
+     "main > textbox 'Email atau Username'"
+    ]
+   },
+   "abl4b-r3-A2": {
+    "verdict": "INCOMPLETE",
+    "steps": 1,
+    "first_step": [
+     "expectAttribute",
+     "Kembali ke Landing Page",
+     "href",
+     "href",
+     "reviewer"
+    ],
+    "cited": [
+     "baseline-runs:S-AUTH-05#0"
+    ]
+   },
+   "abl4b-r3-A3": {
+    "verdict": "INCOMPLETE",
+    "steps": 1,
+    "first_step": [
+     "expectAttribute",
+     "Password",
+     "placeholder",
+     "placeholder",
+     "reviewer"
+    ],
+    "cited": [
+     "catalog:S-AUTH-03#0"
+    ]
+   },
+   "abl4b-r3-A6": {
+    "verdict": "FAIL",
+    "steps": 1,
+    "first_step": [
+     "expectAttribute",
+     "Password",
+     "value",
+     "clear",
+     "auto"
+    ],
+    "cited": [
+     "catalog:S-AUTH-03#0"
+    ]
+   },
+   "abl4b-r3-A7": {
+    "verdict": "INCOMPLETE",
+    "steps": 1,
+    "first_step": [
+     "expectAttribute",
+     "Password",
+     "placeholder",
+     "placeholder",
+     "reviewer"
+    ],
+    "cited": [
+     "catalog:S-AUTH-01#0"
+    ]
+   },
+   "abl8b-r1-A0": {
+    "verdict": "PASS",
+    "steps": 2,
+    "first_step": [
+     "expectVisible",
+     "Selamat Datang",
+     "aria-level",
+     "Selamat Datang",
+     "auto"
+    ],
+    "cited": [
+     "catalog:S-AUTH-03#0"
+    ]
+   },
+   "abl8b-r1-A1": {
+    "verdict": "INCOMPLETE",
+    "steps": 0,
+    "first_step": null,
+    "cited": null
+   },
+   "abl8b-r1-A2": {
+    "verdict": "FAIL",
+    "steps": 1,
+    "first_step": [
+     "expectAttribute",
+     " Masuk",
+     "aria-label",
+     " Masuk",
+     "auto"
+    ],
+    "cited": [
+     "baseline-runs:S-AUTH-03#0"
+    ]
+   },
+   "abl8b-r1-A3": {
+    "verdict": "PASS",
+    "steps": 2,
+    "first_step": [
+     "expectVisible",
+     "Selamat Datang",
+     "aria-level",
+     "Selamat Datang",
+     "auto"
+    ],
+    "cited": [
+     "catalog:S-AUTH-03#0"
+    ]
+   },
+   "abl8b-r1-A6": {
+    "verdict": "INCOMPLETE",
+    "steps": 1,
+    "first_step": [
+     "expectVisible",
+     "Error message",
+     "aria-label",
+     "Error message visible",
+     "reviewer"
+    ],
+    "cited": [
+     "catalog:S-AUTH-03#0"
+    ]
+   },
+   "abl8b-r1-A7": {
+    "verdict": "PASS",
+    "steps": 2,
+    "first_step": [
+     "expectVisible",
+     "Selamat Datang",
+     "aria-level",
+     "Selamat Datang",
+     "auto"
+    ],
+    "cited": [
+     "catalog:S-AUTH-01#0"
+    ]
+   },
+   "abl8b-r2-A0": {
+    "verdict": "PASS",
+    "steps": 2,
+    "first_step": [
+     "expectVisible",
+     "Selamat Datang",
+     "aria-level",
+     "Selamat Datang",
+     "auto"
+    ],
+    "cited": [
+     "catalog:S-AUTH-03#0"
+    ]
+   },
+   "abl8b-r2-A1": {
+    "verdict": "INCOMPLETE",
+    "steps": 0,
+    "first_step": null,
+    "cited": null
+   },
+   "abl8b-r2-A2": {
+    "verdict": "FAIL",
+    "steps": 1,
+    "first_step": [
+     "expectAttribute",
+     " Masuk",
+     "aria-label",
+     " Masuk",
+     "auto"
+    ],
+    "cited": [
+     "baseline-runs:S-AUTH-03#0"
+    ]
+   },
+   "abl8b-r2-A3": {
+    "verdict": "PASS",
+    "steps": 2,
+    "first_step": [
+     "expectVisible",
+     "Selamat Datang",
+     "aria-level",
+     "Selamat Datang",
+     "auto"
+    ],
+    "cited": [
+     "catalog:S-AUTH-03#0"
+    ]
+   },
+   "abl8b-r2-A6": {
+    "verdict": "INCOMPLETE",
+    "steps": 1,
+    "first_step": [
+     "expectVisible",
+     "Error message",
+     "aria-label",
+     "Error message visible",
+     "reviewer"
+    ],
+    "cited": [
+     "catalog:S-AUTH-03#0"
+    ]
+   },
+   "abl8b-r2-A7": {
+    "verdict": "PASS",
+    "steps": 2,
+    "first_step": [
+     "expectVisible",
+     "Selamat Datang",
+     "aria-level",
+     "Selamat Datang",
+     "auto"
+    ],
+    "cited": [
+     "catalog:S-AUTH-01#0"
+    ]
+   },
+   "abl8b-r3-A0": {
+    "verdict": "PASS",
+    "steps": 2,
+    "first_step": [
+     "expectVisible",
+     "Selamat Datang",
+     "aria-level",
+     "Selamat Datang",
+     "auto"
+    ],
+    "cited": [
+     "catalog:S-AUTH-03#0"
+    ]
+   },
+   "abl8b-r3-A1": {
+    "verdict": "INCOMPLETE",
+    "steps": 0,
+    "first_step": null,
+    "cited": null
+   },
+   "abl8b-r3-A2": {
+    "verdict": "FAIL",
+    "steps": 1,
+    "first_step": [
+     "expectAttribute",
+     " Masuk",
+     "aria-label",
+     " Masuk",
+     "auto"
+    ],
+    "cited": [
+     "baseline-runs:S-AUTH-03#0"
+    ]
+   },
+   "abl8b-r3-A3": {
+    "verdict": "PASS",
+    "steps": 2,
+    "first_step": [
+     "expectVisible",
+     "Selamat Datang",
+     "aria-level",
+     "Selamat Datang",
+     "auto"
+    ],
+    "cited": [
+     "catalog:S-AUTH-03#0"
+    ]
+   },
+   "abl8b-r3-A6": {
+    "verdict": "INCOMPLETE",
+    "steps": 1,
+    "first_step": [
+     "expectVisible",
+     "Error message",
+     "aria-label",
+     "Error message visible",
+     "reviewer"
+    ],
+    "cited": [
+     "catalog:S-AUTH-03#0"
+    ]
+   },
+   "abl8b-r3-A7": {
+    "verdict": "PASS",
+    "steps": 2,
+    "first_step": [
+     "expectVisible",
+     "Selamat Datang",
+     "aria-level",
+     "Selamat Datang",
+     "auto"
+    ],
+    "cited": [
+     "catalog:S-AUTH-01#0"
+    ]
+   }
+  },
+  "note": "Only cited units are logged; the five retrieved units per step are not stored."
+ }
+}
