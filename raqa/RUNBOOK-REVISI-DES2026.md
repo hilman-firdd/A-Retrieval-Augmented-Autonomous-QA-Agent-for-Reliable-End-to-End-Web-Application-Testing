@@ -7,7 +7,7 @@ boleh diperbarui (status, hash, catatan), tetapi tidak mengubah rancangan.
 
 | Langkah | Status | Catatan |
 |---|---|---|
-| 0. Kit + pra-registrasi di-commit | belum | hash pembekuan: (isi setelah commit) |
+| 0. Kit + pra-registrasi di-commit | selesai (lokal) | hash pembekuan: `b63041f` (terbukti publik setelah di-push) |
 | 1. Verifikasi offline dan wiring | belum | |
 | 2. Run revisi `rev` (7 lengan × 3) | belum | perkiraan 4–6 jam (run 4B Okt 2026: 8–14 menit per lengan) |
 | 3. Run fault `revfault` (25 × 3) | belum | perkiraan 13–16 jam; boleh dicicil per fault |
@@ -55,6 +55,10 @@ RAQA_LLM_TIMEOUT_MS=300000 bash faults/run-agent-faults.sh            # semua F0
 ```
 
 Skrip berhenti bila repo aplikasi tidak bersih sebelum mulai atau setelah revert.
+`APP_DIR` harus salinan atau worktree terpisah pada commit `91db4a96` (bukan repo pengembangan) dan server di
+`BASE_URL` harus dijalankan dari folder itu; skrip memeriksa keduanya serta semua patch sebelum mulai.
+`DRY_RUN=1` menjalankan pemeriksaan saja. Patch F01–F05 dibuat ulang dan diperiksa kesetaraannya
+(lihat `raqa/HASIL-HITL-ABLASI.md` bagian 5).
 
 ## 4. Paket penilaian (setelah langkah 2 dan 3 selesai)
 

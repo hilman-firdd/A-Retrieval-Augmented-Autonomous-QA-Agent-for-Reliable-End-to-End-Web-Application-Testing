@@ -4,3 +4,7 @@ results/artifacts/
 results/html/
 test-results/
 playwright-report/
+
+# Berkas kerja penulis yang tidak boleh masuk repo publik (naskah belum terbit, bundle transfer)
+*.bundle
+RAQA_JUITA_Manuscript*.docx

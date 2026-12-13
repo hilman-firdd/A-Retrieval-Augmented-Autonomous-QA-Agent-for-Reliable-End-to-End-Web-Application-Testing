@@ -86,6 +86,12 @@ def cohen(a, b):
 irr["pairwise_decision"] = {f"{x}-{y}": dict(zip(("kappa", "raw", "n"), [round(v, 3) if isinstance(v, float) else v for v in cohen(D[i], D[j])])) for (i, x), (j, y) in itertools.combinations(enumerate(R), 2)}
 irr["pairwise_accept_binary"] = {f"{x}-{y}": dict(zip(("kappa", "raw", "n"), [round(v, 3) if isinstance(v, float) else v for v in cohen(Bin[i], Bin[j])])) for (i, x), (j, y) in itertools.combinations(enumerate(R), 2)}
 irr["marginals_decision"] = {r: {k: int(np.sum(D[n] == v)) for k, v in DEC.items()} for n, r in enumerate(R)}
+# Cakupan kriteria per skrip (Tabel III): unit = pasangan (skrip, kriteria); 1 bila penilai menandainya tercakup.
+scen = {r: read_csv(f"{RV}/scenario-ratings-{r}.csv") for r in R}
+def covered(r, item): return {int(x) for x in scen[r][item]["covered_criteria_numbers"].replace(" ", "").split(",") if x}
+Cov = np.array([[1.0 if j in covered(r, s["itemId"]) else 0.0 for s in key["scenarios"] for j in range(1, s["nCriteria"] + 1)] for r in R])
+irr["criterion_coverage"] = {"alpha": round(krippendorff.alpha(reliability_data=Cov, level_of_measurement="nominal"), 3),
+                             "alpha_ci": [round(x, 3) for x in boot_alpha(Cov, "nominal")], "n": int(Cov.shape[1])}
 OUT["irr"] = irr
 
 # ---------- per-occurrence join with run traces (component scores) ----------

@@ -242,6 +242,14 @@ Satu penilai ikut H1 dan H0.
 | Studi waktu manual | Dikumpulkan tetapi **tidak dilaporkan di naskah** (lihat bagian 7) |
 | Pengulangan 4B dan model 8B | Tidak dipra-registrasi; dijalankan setelah hasil asli diketahui, dengan kode yang sedikit berubah (batas waktu model, penanganan error infrastruktur) |
 
+**Deviasi eksperimen revisi (`raqa/PRAREG-REVISI-DES2026.md`), dicatat 14 Desember 2026, sebelum run pertama:**
+
+| Item | Status |
+|---|---|
+| Patch F01–F05 | Berkas aslinya tidak pernah masuk repo dan tidak ditemukan. Dibuat ulang dari `faults/faults.csv`. Diperiksa dengan suite B1 pada commit aplikasi beku (satu run penuh bersih dan per fault, lalu pengulangan 3× untuk skenario yang gagal): pola deteksinya sama dengan hasil September (F01 dan F04 lolos; F02, F03, F05 terdeteksi oleh assertion yang dituju). F06–F25 adalah patch asli. |
+| Kondisi data aplikasi | Commit aplikasi sama, tetapi data lokal tidak identik dengan run September/Oktober (database dianonimkan 14 November 2026 dan isi menu berubah). Pada run B1 bersih, S-NAV-01 gagal karena item menu berbeda. Lingkungan juga menghasilkan timeout pemuatan halaman yang berselang. |
+| Pengaman `faults/run-agent-faults.sh` | Ditambah pemeriksaan commit aplikasi, pemeriksaan bahwa server melayani folder yang dipatch, dan pemeriksaan semua patch sebelum run pertama. Rancangan eksperimen tidak berubah. |
+
 ## 6. Keterbatasan yang wajib ada di naskah
 1. Reviewer eskalasi adalah stub mekanis. TSR dan laju eskalasi bergantung pada aturan stub. Waktu, upaya, dan
    ketergantungan reviewer tidak diukur.

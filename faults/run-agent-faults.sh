@@ -6,8 +6,12 @@
 # Untuk tiap fault: pastikan repo aplikasi bersih -> git apply patch -> jalankan agen (17 skenario pra-registrasi,
 # --rep 3) -> revert -> pastikan bersih lagi. Revert juga dijalankan bila skrip dihentikan (Ctrl-C) atau gagal.
 #
-#   APP_DIR=/path/ke/erapor-ppi27 PATCH_DIR=/path/ke/faults/patches BASE_URL=http://127.0.0.1:8000 \
+#   APP_DIR=/path/ke/salinan-erapor-ppi27 PATCH_DIR=/path/ke/faults/patches BASE_URL=http://127.0.0.1:8000 \
 #   RAQA_LLM_TIMEOUT_MS=300000 RAQA_ARTICLE_PATH=/portal/<slug> bash faults/run-agent-faults.sh [F01 F02 ...]
+#
+# APP_DIR harus salinan/worktree TERPISAH pada commit 91db4a96 (bukan repo pengembangan: skrip menjalankan
+# 'git checkout -- .' di sana), dan server di BASE_URL harus dijalankan dari folder itu. Skrip memeriksa
+# keduanya serta semua patch sebelum mulai; DRY_RUN=1 hanya menjalankan pemeriksaan.
 #
 # Tanpa argumen: semua F01..F25. Prefix run: revfault-<FID> (folder raqa/runs/revfault-<FID>-r<k>-R-FULL).
 set -uo pipefail
@@ -27,10 +31,34 @@ revert_app() {
 }
 trap 'echo "Dihentikan -- revert aplikasi."; revert_app; exit 130' INT TERM
 
+PATCH_DIR="$(cd "$PATCH_DIR" && pwd)" || exit 1   # harus absolut: skrip berpindah ke APP_DIR
+EXPECT_COMMIT="${EXPECT_COMMIT:-91db4a96c538661f886ba82e2e5768ec6cd64590}"
+
 cd "$APP_DIR" || exit 1
 if [ -n "$(git status --short)" ]; then echo "ABORT: repo aplikasi tidak bersih sebelum mulai." >&2; git status --short >&2; exit 1; fi
 APP_COMMIT="$(git rev-parse HEAD)"
 echo "Aplikasi: $APP_DIR @ $APP_COMMIT"
+if [ "$APP_COMMIT" != "$EXPECT_COMMIT" ]; then
+  echo "ABORT: APP_DIR bukan di commit pra-registrasi ($EXPECT_COMMIT). Pakai salinan/worktree terpisah pada commit itu." >&2
+  exit 1
+fi
+
+# Server di BASE_URL HARUS melayani APP_DIR; bila tidak, patch tidak berefek dan deteksi menjadi nol tanpa pesan.
+PROBE="raqa-probe-$$-$RANDOM.txt"
+echo "$PROBE" > "$APP_DIR/public/$PROBE"
+GOT="$(curl -fs -m 20 "$BASE_URL/$PROBE" || true)"
+rm -f "$APP_DIR/public/$PROBE"
+if [ "$GOT" != "$PROBE" ]; then
+  echo "ABORT: server di $BASE_URL tidak melayani $APP_DIR (jalankan 'php artisan serve' dari folder itu)." >&2
+  exit 1
+fi
+
+# Semua patch yang diminta harus ada dan bisa diterapkan SEBELUM run pertama.
+for F in $FAULTS; do
+  if [ ! -f "$PATCH_DIR/$F.patch" ]; then echo "ABORT: patch $F tidak ada di $PATCH_DIR." >&2; exit 1; fi
+  if ! git apply --check "$PATCH_DIR/$F.patch"; then echo "ABORT: patch $F tidak bisa diterapkan pada $APP_COMMIT." >&2; exit 1; fi
+done
+if [ -n "${DRY_RUN:-}" ]; then echo "DRY_RUN: commit, server, dan semua patch lolos pemeriksaan. Tidak ada run."; exit 0; fi
 
 for F in $FAULTS; do
   echo ""; echo "=== FAULT $F : apply ==="

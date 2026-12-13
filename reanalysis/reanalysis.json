@@ -104,6 +104,14 @@
     "edit": 17,
     "reject": 41
    }
+  },
+  "criterion_coverage": {
+   "alpha": 0.72,
+   "alpha_ci": [
+    0.55,
+    0.861
+   ],
+   "n": 47
   }
  },
  "n_occurrences": 133,
