@@ -5,7 +5,7 @@ const { ChatOllama } = require('@langchain/ollama');
 const { SystemMessage, HumanMessage } = require('@langchain/core/messages');
 const { z } = require('zod');
 const { chromium } = require('playwright');
-const { CONFIG, ALL_SOURCES } = require('./config');
+const { CONFIG, ALL_SOURCES, GATE_MODES, STOP_RULES } = require('./config');
 const { KnowledgeBase } = require('./retrieval');
 const { loadCatalog, loadExecutionTraces, loadReadmeDefects, loadQaDocs, loadReviewerVerdicts } = require('./sources/local');
 const { observe, locate } = require('./page');
@@ -52,7 +52,40 @@ function mulberry32(seed) {
   };
 }
 
-const NO_RETRIEVAL_NOTICE = '(retrieval disabled for this run -- B2 baseline: propose from the goal and page snapshot alone)';
+/**
+ * c_act (Persamaan 3). Tanpa retrieval: 0 (perilaku asli A1) atau 1 bila noRetNeutral (A1').
+ * @param {{ retrievalEnabled: boolean, noRetNeutral?: boolean, citedUnits: string[], retrievedIds: Set<string> }} a
+ */
+function computeCAct({ retrievalEnabled, noRetNeutral = false, citedUnits, retrievedIds }) {
+  if (!retrievalEnabled) return noRetNeutral ? 1 : 0;
+  return citedUnits.length > 0 && citedUnits.every((id) => retrievedIds.has(id)) ? 1 : 0;
+}
+
+/**
+ * Apakah langkah dieskalasi oleh ATURAN gate (di luar audit acak).
+ * full: c_t < tau (asli). rule: hanya aturan self-referential. random: undian < rate. none: tidak pernah.
+ * @param {string} mode @param {{ c_t: number, selfReferential: boolean }} scores @param {number} tau
+ * @param {number|null} randomDraw @param {number} randomRate
+ */
+function escalateByRule(mode, scores, tau, randomDraw, randomRate) {
+  if (mode === 'full') return scores.c_t < tau;
+  if (mode === 'rule') return !!scores.selfReferential;
+  if (mode === 'random') return /** @type {number} */ (randomDraw) < randomRate;
+  if (mode === 'none') return false;
+  throw new Error(`gate mode tidak dikenal: ${mode}`);
+}
+
+const CompletionCheck = z.object({
+  covered: z.boolean().describe('true bila setiap acceptance criterion goal sudah dibuktikan oleh assertion yang sudah dieksekusi'),
+  missingCriteria: z.array(z.string()).describe('acceptance criteria yang belum dibuktikan; kosong bila covered=true'),
+  rationale: z.string(),
+});
+
+const CHECK_PROMPT = `You are checking whether a web test is complete. You get the goal, context units (which may contain the goal's acceptance criteria) and the list of steps that were already executed successfully.
+Decide whether every acceptance criterion of THIS goal is demonstrated by at least one executed assertion (expectVisible, expectURL, expectTitle, expectAttribute). Navigation steps alone do not demonstrate a criterion.
+A criterion that cannot be checked with these assertion types counts as not covered. Do not assume anything that is not in an executed step.`;
+
+const NO_RETRIEVAL_NOTICE ='(retrieval disabled for this run -- B2 baseline: propose from the goal and page snapshot alone)';
 
 class RAQAAgent {
   /**
@@ -79,6 +112,20 @@ class RAQAAgent {
     this.auditRate = opts.auditRate ?? CONFIG.gate.auditRate;
     this.rng = mulberry32(opts.auditSeed ?? CONFIG.gate.auditSeed);
     this.screenshotDir = opts.screenshotDir || null;
+    // Eksperimen revisi (default = perilaku asli; lihat config.js).
+    this.gateMode = opts.gateMode ?? CONFIG.gate.mode;
+    if (!GATE_MODES.includes(this.gateMode)) throw new Error(`gate mode tidak dikenal: ${this.gateMode} (pilihan: ${GATE_MODES.join(', ')})`);
+    this.randomRate = opts.randomRate ?? CONFIG.gate.randomRate;
+    if (this.gateMode === 'random' && !(this.randomRate > 0 && this.randomRate < 1)) throw new Error('gate random butuh RAQA_GATE_RANDOM_RATE di (0,1)');
+    // RNG terpisah dari audit, agar undian audit tetap sama urutannya dengan lengan lain.
+    this.randomRng = mulberry32(opts.randomSeed ?? CONFIG.gate.randomSeed);
+    this.stopRule = opts.stopRule ?? CONFIG.stopRule;
+    if (!STOP_RULES.includes(this.stopRule)) throw new Error(`stop rule tidak dikenal: ${this.stopRule} (pilihan: ${STOP_RULES.join(', ')})`);
+    this.noRetNeutral = opts.noRetNeutral ?? CONFIG.gate.noRetrievalNeutral;
+    /** Petunjuk dari completion check (hanya stopRule 'check'); null = prompt identik dengan run asli. @type {string|null} */
+    this.hint = null;
+    /** LLM untuk completion check (hanya stopRule 'check'). @type {any} */
+    this.checkLlm = null;
     /** Runnable LLM dengan keluaran terstruktur (JSON schema lewat parameter `format` Ollama). @type {any} */
     this.llm = null;
     /** @type {import('playwright').Browser | null} */
@@ -112,6 +159,10 @@ class RAQAAgent {
     const { model, temperature, seed, numCtx, think } = CONFIG.llm;
     this.llm = new ChatOllama({ model, temperature, seed, numCtx, think, baseUrl: CONFIG.ollama.baseUrl })
       .withStructuredOutput(StepProposal, { name: 'StepProposal' });
+    if (this.stopRule === 'check') {
+      this.checkLlm = new ChatOllama({ model, temperature, seed, numCtx, think, baseUrl: CONFIG.ollama.baseUrl })
+        .withStructuredOutput(CompletionCheck, { name: 'CompletionCheck' });
+    }
     this.browser = await chromium.launch({ headless: this.opts.headless !== false });
     const context = await this.browser.newContext({ baseURL: CONFIG.app.baseURL, locale: 'id-ID', timezoneId: 'Asia/Jakarta' });
     this.page = await context.newPage();
@@ -135,11 +186,33 @@ class RAQAAgent {
       : NO_RETRIEVAL_NOTICE;
     const raw = await this.llm.invoke([
       new SystemMessage(SYSTEM_PROMPT),
-      new HumanMessage(`<goal>${goal}</goal>\n<context>\n${contextText}\n</context>\n<page url="${obs.url}" title="${obs.title}">\n${obs.snapshot}\n</page>`),
+      // <hint> hanya ada pada stopRule 'check' setelah completion check gagal; tanpa hint prompt identik dengan run asli.
+      new HumanMessage(`<goal>${goal}</goal>${this.hint ? `\n<hint>${this.hint}</hint>` : ''}\n<context>\n${contextText}\n</context>\n<page url="${obs.url}" title="${obs.title}">\n${obs.snapshot}\n</page>`),
     ], CONFIG.llm.timeoutMs > 0 ? { signal: AbortSignal.timeout(CONFIG.llm.timeoutMs) } : undefined);
     // Validasi ulang di sisi klien: model 4B bisa saja menghasilkan JSON yang lolos format tapi melanggar skema.
     const proposal = StepProposal.parse(raw);
     return { proposal, units, obs };
+  }
+
+  /**
+   * Completion check (stopRule 'check'): memakai retrieval yang sama dengan proposeStep (query q_t), lalu
+   * meminta LLM menilai apakah assertion yang sudah dieksekusi mencakup semua acceptance criteria.
+   * @param {string} goal
+   */
+  async checkCompletion(goal) {
+    if (!this.page || !this.checkLlm) throw new Error('checkCompletion butuh init() dengan stopRule=check.');
+    const obs = await observe(this.page);
+    const units = this.retrievalEnabled ? await this.kb.retrieve(this.buildQuery(goal, obs.summary)) : [];
+    const contextText = this.retrievalEnabled
+      ? units.map((u) => `<unit id="${u.metadata.unitId}" type="${u.metadata.type}">\n${u.pageContent}\n</unit>`).join('\n')
+      : NO_RETRIEVAL_NOTICE;
+    const executed = this.trace.map((s, i) => `${i + 1}. ${JSON.stringify(s)}`).join('\n') || '(none)';
+    const raw = await this.checkLlm.invoke([
+      new SystemMessage(CHECK_PROMPT),
+      new HumanMessage(`<goal>${goal}</goal>\n<context>\n${contextText}\n</context>\n<executed>\n${executed}\n</executed>`),
+    ], CONFIG.llm.timeoutMs > 0 ? { signal: AbortSignal.timeout(CONFIG.llm.timeoutMs) } : undefined);
+    const res = CompletionCheck.parse(raw);
+    return { ...res, unitIds: units.map((u) => u.metadata.unitId) };
   }
 
   /**
@@ -152,7 +225,7 @@ class RAQAAgent {
   async score(p, units) {
     if (!this.page || !this.implicitOracle) throw new Error('Panggil init() dulu.');
     const retrieved = new Set(units.map((u) => u.metadata.unitId));
-    const cAct = this.retrievalEnabled && p.citedUnits.length > 0 && p.citedUnits.every((id) => retrieved.has(id)) ? 1 : 0;
+    const cAct = computeCAct({ retrievalEnabled: this.retrievalEnabled, noRetNeutral: this.noRetNeutral, citedUnits: p.citedUnits, retrievedIds: retrieved });
     // goto/expectURL/expectTitle tidak memakai locator sama sekali -- role/name di sana (bila model 4B
     // tetap mengisinya walau diminta null) diabaikan, bukan dinilai sebagai kandidat locator yang hilang.
     const usesLocator = ['click', 'hover', 'fill', 'expectVisible', 'expectAttribute'].includes(p.type);
@@ -184,7 +257,11 @@ class RAQAAgent {
   async gate(goal, proposal, scores, units) {
     const auditDraw = this.rng();
     const audited = auditDraw < this.auditRate;
-    if (scores.c_t >= CONFIG.gate.tau && !audited) return { accepted: true, by: 'auto', auditDraw };
+    // Undian acak hanya diambil pada mode 'random' (mode lain tidak menyentuh RNG ini).
+    const randomDraw = this.gateMode === 'random' ? this.randomRng() : null;
+    const ruleEscalates = escalateByRule(this.gateMode, scores, CONFIG.gate.tau, randomDraw, this.randomRate);
+    // Mode 'full' identik dengan aturan asli: auto bila c_t >= tau dan tidak terpilih audit.
+    if (!ruleEscalates && !audited) return { accepted: true, by: 'auto', auditDraw, randomDraw };
     const t0 = Date.now();
     const verdict = await this.reviewer({
       goal,
@@ -194,7 +271,7 @@ class RAQAAgent {
     });
     const reviewMs = Date.now() - t0; // waktu keputusan reviewer (RQ5); untuk stub mendekati 0
     this.reviewerVerdicts.push({ goal, proposal, scores: { c_act: scores.c_act, c_loc: scores.c_loc, c_orc: scores.c_orc, c_t: scores.c_t }, audited, verdict, reviewerKind: this.reviewerKind, reviewMs, at: new Date().toISOString() });
-    return { accepted: verdict.decision !== 'reject', by: audited ? 'audit' : 'reviewer', verdict, auditDraw, reviewMs };
+    return { accepted: verdict.decision !== 'reject', by: audited ? 'audit' : 'reviewer', verdict, auditDraw, randomDraw, reviewMs };
   }
 
   /**
@@ -264,7 +341,11 @@ class RAQAAgent {
     // verdict: PASS (agen menyatakan selesai), FAIL (sebuah assertion GAGAL dieksekusi -- bisa berarti
     // agen menemukan cacat nyata), INCOMPLETE (berhenti karena alasan lain). Dibedakan agar skenario
     // yang memang menguji bug nyata (jawaban benar = FAIL) tidak salah dihitung sebagai kegagalan agen.
-    const log = { id: scenario.id, goal: scenario.goal, steps: [], done: false, error: null, verdict: 'INCOMPLETE', failedStep: null };
+    // stopReason (eksperimen revisi): infra | error | rejected | repeat | planner-done | check-covered |
+    // stagnation | exec-fail | budget. Memisahkan "selesai" dari "macet" (masukan reviewer #5).
+    const log = { id: scenario.id, goal: scenario.goal, steps: [], done: false, error: null, verdict: 'INCOMPLETE', failedStep: null, stopReason: null, checks: [] };
+    this.hint = null;
+    let repeatsSeen = 0;
     if (scenario.startPath) {
       const step = { type: 'goto', path: scenario.startPath };
       try {
@@ -274,6 +355,7 @@ class RAQAAgent {
         // tanpa menghentikan skenario lain dalam konfigurasi yang sama.
         log.error = `infra: halaman awal ${scenario.startPath} gagal dimuat: ${/** @type {Error} */ (e).message.split('\n')[0]}`;
         log.infraError = true;
+        log.stopReason = 'infra';
         return log;
       }
       log.steps.push({ proposal: { type: 'goto', path: scenario.startPath, done: false }, scores: null, gate: 'fixed-start', accepted: true, hallucinated: false });
@@ -293,24 +375,46 @@ class RAQAAgent {
         gateResult = await this.gate(scenario.goal, proposal, scores, units);
       } catch (e) {
         log.error = `propose/score/gate: ${/** @type {Error} */ (e).message}`;
+        log.stopReason = 'error';
         break;
       }
       log.steps.push({
         proposal, scores: { c_act: scores.c_act, c_loc: scores.c_loc, c_orc: scores.c_orc, c_t: scores.c_t },
+        selfReferential: !!scores.selfReferential, randomDraw: gateResult.randomDraw ?? null, hint: this.hint,
         gate: gateResult.by, accepted: gateResult.accepted, hallucinated: scores.hallucinated,
         decision: gateResult.verdict?.decision ?? null, reviewMs: gateResult.reviewMs ?? null,
         url: obs?.url ?? null, title: obs?.title ?? null, screenshot,
         citedUnitsText: units.filter((u) => proposal.citedUnits.includes(u.metadata.unitId)).map((u) => ({ id: u.metadata.unitId, text: u.pageContent })),
       });
-      if (!gateResult.accepted) { log.error = `ditolak reviewer pada langkah ${i + 1}`; break; }
+      if (!gateResult.accepted) { log.error = `ditolak reviewer pada langkah ${i + 1}`; log.stopReason = 'rejected'; break; }
       // Qwen3 4B kadang tidak pernah menyetel done=true dan mengusulkan assertion yang SAMA berulang
       // (diverifikasi lewat pengujian langsung, lihat RAQA.md). Assertion itu sudah TERBUKTI berhasil
       // pada eksekusi sebelumnya (kalau tidak, loop sudah berhenti lewat cabang error di bawah) --
       // mengulanginya tidak menambah informasi, jadi diperlakukan sebagai sinyal "goal tercapai".
       const fingerprint = JSON.stringify([proposal.type, proposal.role, proposal.name, proposal.attribute, proposal.value]);
-      if (i > 0 && fingerprint === lastFingerprint) { log.done = true; log.steps[log.steps.length - 1].note = 'auto-done: pengulangan step identik'; break; }
+      if (i > 0 && fingerprint === lastFingerprint) {
+        repeatsSeen += 1;
+        const last = log.steps[log.steps.length - 1];
+        if (this.stopRule === 'repeat') { log.done = true; last.note = 'auto-done: pengulangan step identik'; log.stopReason = 'repeat'; break; }
+        if (this.stopRule === 'planner' || repeatsSeen > 1) {
+          last.note = 'stagnasi: pengulangan step identik tanpa done=true';
+          log.error = `stagnasi pada langkah ${i + 1}`; log.stopReason = 'stagnation'; break;
+        }
+        // stopRule 'check', pengulangan pertama: periksa cakupan kriteria.
+        let chk;
+        try {
+          chk = await this.checkCompletion(scenario.goal);
+        } catch (e) {
+          log.error = `completion check: ${/** @type {Error} */ (e).message}`; log.stopReason = 'error'; break;
+        }
+        log.checks.push({ atStep: log.steps.length, covered: chk.covered, missingCriteria: chk.missingCriteria, rationale: chk.rationale, unitIds: chk.unitIds });
+        if (chk.covered) { log.done = true; last.note = 'done: completion check menyatakan semua kriteria tercakup'; log.stopReason = 'check-covered'; break; }
+        last.note = 'completion check: kriteria belum tercakup, lanjut dengan petunjuk (langkah ulang tidak dieksekusi)';
+        this.hint = `A completion check found these acceptance criteria not yet demonstrated by an executed assertion: ${chk.missingCriteria.map((c) => JSON.stringify(c)).join('; ') || '(unspecified)'}. Propose a step that demonstrates one of them. Do not repeat a step you already executed.`;
+        continue; // lastFingerprint tetap: usulan identik berikutnya = stagnasi
+      }
       lastFingerprint = fingerprint;
-      if (proposal.done) { log.done = true; break; }
+      if (proposal.done) { log.done = true; log.stopReason = 'planner-done'; break; }
       try {
         const step = gateResult.by !== 'auto' && gateResult.verdict?.decision === 'correct' && gateResult.verdict.correction
           ? JSON.parse(gateResult.verdict.correction)
@@ -323,11 +427,12 @@ class RAQAAgent {
           log.failedStep = log.steps.length; // indeks 1-based pada log.steps (termasuk fixed-start)
           log.steps[log.steps.length - 1].executionFailed = true;
         }
+        log.stopReason = 'exec-fail';
         break;
       }
     }
     if (log.done) log.verdict = 'PASS';
-    if (!log.done && !log.error) log.error = `budget ${maxSteps} langkah habis tanpa done=true`;
+    if (!log.done && !log.error) { log.error = `budget ${maxSteps} langkah habis tanpa done=true`; log.stopReason = 'budget'; }
     return log;
   }
 
@@ -353,4 +458,4 @@ class RAQAAgent {
   }
 }
 
-module.exports = { RAQAAgent, StepProposal };
+module.exports = { RAQAAgent, StepProposal, CompletionCheck, computeCAct, escalateByRule, mulberry32 };

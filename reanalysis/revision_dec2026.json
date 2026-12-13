@@ -1,0 +1,2367 @@
+{
+ "R8_tau_sweep": {
+  "A0 (21 rated steps)": [
+   {
+    "tau": 0.025,
+    "coverage_pct": 52.4,
+    "escalation_recall_pct": 100.0,
+    "auto_acceptance_error_pct": 0.0,
+    "auto_err_cp95": [
+     0.0,
+     28.5
+    ],
+    "tp": 10,
+    "fn": "0",
+    "fp": 0,
+    "tn": "11",
+    "kappa": 1.0
+   },
+   {
+    "tau": 0.05,
+    "coverage_pct": 52.4,
+    "escalation_recall_pct": 100.0,
+    "auto_acceptance_error_pct": 0.0,
+    "auto_err_cp95": [
+     0.0,
+     28.5
+    ],
+    "tp": 10,
+    "fn": "0",
+    "fp": 0,
+    "tn": "11",
+    "kappa": 1.0
+   },
+   {
+    "tau": 0.075,
+    "coverage_pct": 52.4,
+    "escalation_recall_pct": 100.0,
+    "auto_acceptance_error_pct": 0.0,
+    "auto_err_cp95": [
+     0.0,
+     28.5
+    ],
+    "tp": 10,
+    "fn": "0",
+    "fp": 0,
+    "tn": "11",
+    "kappa": 1.0
+   },
+   {
+    "tau": 0.1,
+    "coverage_pct": 52.4,
+    "escalation_recall_pct": 100.0,
+    "auto_acceptance_error_pct": 0.0,
+    "auto_err_cp95": [
+     0.0,
+     28.5
+    ],
+    "tp": 10,
+    "fn": "0",
+    "fp": 0,
+    "tn": "11",
+    "kappa": 1.0
+   },
+   {
+    "tau": 0.125,
+    "coverage_pct": 52.4,
+    "escalation_recall_pct": 100.0,
+    "auto_acceptance_error_pct": 0.0,
+    "auto_err_cp95": [
+     0.0,
+     28.5
+    ],
+    "tp": 10,
+    "fn": "0",
+    "fp": 0,
+    "tn": "11",
+    "kappa": 1.0
+   },
+   {
+    "tau": 0.15,
+    "coverage_pct": 52.4,
+    "escalation_recall_pct": 100.0,
+    "auto_acceptance_error_pct": 0.0,
+    "auto_err_cp95": [
+     0.0,
+     28.5
+    ],
+    "tp": 10,
+    "fn": "0",
+    "fp": 0,
+    "tn": "11",
+    "kappa": 1.0
+   },
+   {
+    "tau": 0.175,
+    "coverage_pct": 52.4,
+    "escalation_recall_pct": 100.0,
+    "auto_acceptance_error_pct": 0.0,
+    "auto_err_cp95": [
+     0.0,
+     28.5
+    ],
+    "tp": 10,
+    "fn": "0",
+    "fp": 0,
+    "tn": "11",
+    "kappa": 1.0
+   },
+   {
+    "tau": 0.2,
+    "coverage_pct": 52.4,
+    "escalation_recall_pct": 100.0,
+    "auto_acceptance_error_pct": 0.0,
+    "auto_err_cp95": [
+     0.0,
+     28.5
+    ],
+    "tp": 10,
+    "fn": "0",
+    "fp": 0,
+    "tn": "11",
+    "kappa": 1.0
+   },
+   {
+    "tau": 0.225,
+    "coverage_pct": 52.4,
+    "escalation_recall_pct": 100.0,
+    "auto_acceptance_error_pct": 0.0,
+    "auto_err_cp95": [
+     0.0,
+     28.5
+    ],
+    "tp": 10,
+    "fn": "0",
+    "fp": 0,
+    "tn": "11",
+    "kappa": 1.0
+   },
+   {
+    "tau": 0.25,
+    "coverage_pct": 52.4,
+    "escalation_recall_pct": 100.0,
+    "auto_acceptance_error_pct": 0.0,
+    "auto_err_cp95": [
+     0.0,
+     28.5
+    ],
+    "tp": 10,
+    "fn": "0",
+    "fp": 0,
+    "tn": "11",
+    "kappa": 1.0
+   },
+   {
+    "tau": 0.275,
+    "coverage_pct": 52.4,
+    "escalation_recall_pct": 100.0,
+    "auto_acceptance_error_pct": 0.0,
+    "auto_err_cp95": [
+     0.0,
+     28.5
+    ],
+    "tp": 10,
+    "fn": "0",
+    "fp": 0,
+    "tn": "11",
+    "kappa": 1.0
+   },
+   {
+    "tau": 0.3,
+    "coverage_pct": 52.4,
+    "escalation_recall_pct": 100.0,
+    "auto_acceptance_error_pct": 0.0,
+    "auto_err_cp95": [
+     0.0,
+     28.5
+    ],
+    "tp": 10,
+    "fn": "0",
+    "fp": 0,
+    "tn": "11",
+    "kappa": 1.0
+   },
+   {
+    "tau": 0.325,
+    "coverage_pct": 47.6,
+    "escalation_recall_pct": 100.0,
+    "auto_acceptance_error_pct": 0.0,
+    "auto_err_cp95": [
+     0.0,
+     30.8
+    ],
+    "tp": 10,
+    "fn": "0",
+    "fp": 1,
+    "tn": "10",
+    "kappa": 0.905
+   },
+   {
+    "tau": 0.35,
+    "coverage_pct": 47.6,
+    "escalation_recall_pct": 100.0,
+    "auto_acceptance_error_pct": 0.0,
+    "auto_err_cp95": [
+     0.0,
+     30.8
+    ],
+    "tp": 10,
+    "fn": "0",
+    "fp": 1,
+    "tn": "10",
+    "kappa": 0.905
+   },
+   {
+    "tau": 0.375,
+    "coverage_pct": 47.6,
+    "escalation_recall_pct": 100.0,
+    "auto_acceptance_error_pct": 0.0,
+    "auto_err_cp95": [
+     0.0,
+     30.8
+    ],
+    "tp": 10,
+    "fn": "0",
+    "fp": 1,
+    "tn": "10",
+    "kappa": 0.905
+   },
+   {
+    "tau": 0.4,
+    "coverage_pct": 47.6,
+    "escalation_recall_pct": 100.0,
+    "auto_acceptance_error_pct": 0.0,
+    "auto_err_cp95": [
+     0.0,
+     30.8
+    ],
+    "tp": 10,
+    "fn": "0",
+    "fp": 1,
+    "tn": "10",
+    "kappa": 0.905
+   },
+   {
+    "tau": 0.425,
+    "coverage_pct": 47.6,
+    "escalation_recall_pct": 100.0,
+    "auto_acceptance_error_pct": 0.0,
+    "auto_err_cp95": [
+     0.0,
+     30.8
+    ],
+    "tp": 10,
+    "fn": "0",
+    "fp": 1,
+    "tn": "10",
+    "kappa": 0.905
+   },
+   {
+    "tau": 0.45,
+    "coverage_pct": 47.6,
+    "escalation_recall_pct": 100.0,
+    "auto_acceptance_error_pct": 0.0,
+    "auto_err_cp95": [
+     0.0,
+     30.8
+    ],
+    "tp": 10,
+    "fn": "0",
+    "fp": 1,
+    "tn": "10",
+    "kappa": 0.905
+   },
+   {
+    "tau": 0.475,
+    "coverage_pct": 47.6,
+    "escalation_recall_pct": 100.0,
+    "auto_acceptance_error_pct": 0.0,
+    "auto_err_cp95": [
+     0.0,
+     30.8
+    ],
+    "tp": 10,
+    "fn": "0",
+    "fp": 1,
+    "tn": "10",
+    "kappa": 0.905
+   },
+   {
+    "tau": 0.5,
+    "coverage_pct": 47.6,
+    "escalation_recall_pct": 100.0,
+    "auto_acceptance_error_pct": 0.0,
+    "auto_err_cp95": [
+     0.0,
+     30.8
+    ],
+    "tp": 10,
+    "fn": "0",
+    "fp": 1,
+    "tn": "10",
+    "kappa": 0.905
+   },
+   {
+    "tau": 0.525,
+    "coverage_pct": 47.6,
+    "escalation_recall_pct": 100.0,
+    "auto_acceptance_error_pct": 0.0,
+    "auto_err_cp95": [
+     0.0,
+     30.8
+    ],
+    "tp": 10,
+    "fn": "0",
+    "fp": 1,
+    "tn": "10",
+    "kappa": 0.905
+   },
+   {
+    "tau": 0.55,
+    "coverage_pct": 47.6,
+    "escalation_recall_pct": 100.0,
+    "auto_acceptance_error_pct": 0.0,
+    "auto_err_cp95": [
+     0.0,
+     30.8
+    ],
+    "tp": 10,
+    "fn": "0",
+    "fp": 1,
+    "tn": "10",
+    "kappa": 0.905
+   },
+   {
+    "tau": 0.575,
+    "coverage_pct": 47.6,
+    "escalation_recall_pct": 100.0,
+    "auto_acceptance_error_pct": 0.0,
+    "auto_err_cp95": [
+     0.0,
+     30.8
+    ],
+    "tp": 10,
+    "fn": "0",
+    "fp": 1,
+    "tn": "10",
+    "kappa": 0.905
+   },
+   {
+    "tau": 0.6,
+    "coverage_pct": 47.6,
+    "escalation_recall_pct": 100.0,
+    "auto_acceptance_error_pct": 0.0,
+    "auto_err_cp95": [
+     0.0,
+     30.8
+    ],
+    "tp": 10,
+    "fn": "0",
+    "fp": 1,
+    "tn": "10",
+    "kappa": 0.905
+   },
+   {
+    "tau": 0.625,
+    "coverage_pct": 47.6,
+    "escalation_recall_pct": 100.0,
+    "auto_acceptance_error_pct": 0.0,
+    "auto_err_cp95": [
+     0.0,
+     30.8
+    ],
+    "tp": 10,
+    "fn": "0",
+    "fp": 1,
+    "tn": "10",
+    "kappa": 0.905
+   },
+   {
+    "tau": 0.65,
+    "coverage_pct": 47.6,
+    "escalation_recall_pct": 100.0,
+    "auto_acceptance_error_pct": 0.0,
+    "auto_err_cp95": [
+     0.0,
+     30.8
+    ],
+    "tp": 10,
+    "fn": "0",
+    "fp": 1,
+    "tn": "10",
+    "kappa": 0.905
+   },
+   {
+    "tau": 0.675,
+    "coverage_pct": 47.6,
+    "escalation_recall_pct": 100.0,
+    "auto_acceptance_error_pct": 0.0,
+    "auto_err_cp95": [
+     0.0,
+     30.8
+    ],
+    "tp": 10,
+    "fn": "0",
+    "fp": 1,
+    "tn": "10",
+    "kappa": 0.905
+   },
+   {
+    "tau": 0.7,
+    "coverage_pct": 47.6,
+    "escalation_recall_pct": 100.0,
+    "auto_acceptance_error_pct": 0.0,
+    "auto_err_cp95": [
+     0.0,
+     30.8
+    ],
+    "tp": 10,
+    "fn": "0",
+    "fp": 1,
+    "tn": "10",
+    "kappa": 0.905
+   },
+   {
+    "tau": 0.725,
+    "coverage_pct": 47.6,
+    "escalation_recall_pct": 100.0,
+    "auto_acceptance_error_pct": 0.0,
+    "auto_err_cp95": [
+     0.0,
+     30.8
+    ],
+    "tp": 10,
+    "fn": "0",
+    "fp": 1,
+    "tn": "10",
+    "kappa": 0.905
+   },
+   {
+    "tau": 0.75,
+    "coverage_pct": 47.6,
+    "escalation_recall_pct": 100.0,
+    "auto_acceptance_error_pct": 0.0,
+    "auto_err_cp95": [
+     0.0,
+     30.8
+    ],
+    "tp": 10,
+    "fn": "0",
+    "fp": 1,
+    "tn": "10",
+    "kappa": 0.905
+   },
+   {
+    "tau": 0.775,
+    "coverage_pct": 47.6,
+    "escalation_recall_pct": 100.0,
+    "auto_acceptance_error_pct": 0.0,
+    "auto_err_cp95": [
+     0.0,
+     30.8
+    ],
+    "tp": 10,
+    "fn": "0",
+    "fp": 1,
+    "tn": "10",
+    "kappa": 0.905
+   },
+   {
+    "tau": 0.8,
+    "coverage_pct": 47.6,
+    "escalation_recall_pct": 100.0,
+    "auto_acceptance_error_pct": 0.0,
+    "auto_err_cp95": [
+     0.0,
+     30.8
+    ],
+    "tp": 10,
+    "fn": "0",
+    "fp": 1,
+    "tn": "10",
+    "kappa": 0.905
+   },
+   {
+    "tau": 0.825,
+    "coverage_pct": 47.6,
+    "escalation_recall_pct": 100.0,
+    "auto_acceptance_error_pct": 0.0,
+    "auto_err_cp95": [
+     0.0,
+     30.8
+    ],
+    "tp": 10,
+    "fn": "0",
+    "fp": 1,
+    "tn": "10",
+    "kappa": 0.905
+   },
+   {
+    "tau": 0.85,
+    "coverage_pct": 47.6,
+    "escalation_recall_pct": 100.0,
+    "auto_acceptance_error_pct": 0.0,
+    "auto_err_cp95": [
+     0.0,
+     30.8
+    ],
+    "tp": 10,
+    "fn": "0",
+    "fp": 1,
+    "tn": "10",
+    "kappa": 0.905
+   },
+   {
+    "tau": 0.875,
+    "coverage_pct": 47.6,
+    "escalation_recall_pct": 100.0,
+    "auto_acceptance_error_pct": 0.0,
+    "auto_err_cp95": [
+     0.0,
+     30.8
+    ],
+    "tp": 10,
+    "fn": "0",
+    "fp": 1,
+    "tn": "10",
+    "kappa": 0.905
+   },
+   {
+    "tau": 0.9,
+    "coverage_pct": 47.6,
+    "escalation_recall_pct": 100.0,
+    "auto_acceptance_error_pct": 0.0,
+    "auto_err_cp95": [
+     0.0,
+     30.8
+    ],
+    "tp": 10,
+    "fn": "0",
+    "fp": 1,
+    "tn": "10",
+    "kappa": 0.905
+   },
+   {
+    "tau": 0.925,
+    "coverage_pct": 47.6,
+    "escalation_recall_pct": 100.0,
+    "auto_acceptance_error_pct": 0.0,
+    "auto_err_cp95": [
+     0.0,
+     30.8
+    ],
+    "tp": 10,
+    "fn": "0",
+    "fp": 1,
+    "tn": "10",
+    "kappa": 0.905
+   },
+   {
+    "tau": 0.95,
+    "coverage_pct": 38.1,
+    "escalation_recall_pct": 100.0,
+    "auto_acceptance_error_pct": 0.0,
+    "auto_err_cp95": [
+     0.0,
+     36.9
+    ],
+    "tp": 10,
+    "fn": "0",
+    "fp": 3,
+    "tn": "8",
+    "kappa": 0.717
+   },
+   {
+    "tau": 0.975,
+    "coverage_pct": 38.1,
+    "escalation_recall_pct": 100.0,
+    "auto_acceptance_error_pct": 0.0,
+    "auto_err_cp95": [
+     0.0,
+     36.9
+    ],
+    "tp": 10,
+    "fn": "0",
+    "fp": 3,
+    "tn": "8",
+    "kappa": 0.717
+   },
+   {
+    "tau": 1.0,
+    "coverage_pct": 38.1,
+    "escalation_recall_pct": 100.0,
+    "auto_acceptance_error_pct": 0.0,
+    "auto_err_cp95": [
+     0.0,
+     36.9
+    ],
+    "tp": 10,
+    "fn": "0",
+    "fp": 3,
+    "tn": "8",
+    "kappa": 0.717
+   }
+  ],
+  "57 unique steps (retrieval configurations)": [
+   {
+    "tau": 0.025,
+    "coverage_pct": 47.4,
+    "escalation_recall_pct": 88.2,
+    "auto_acceptance_error_pct": 14.8,
+    "auto_err_cp95": [
+     4.2,
+     33.7
+    ],
+    "tp": 30,
+    "fn": "4",
+    "fp": 0,
+    "tn": "23",
+    "kappa": 0.858
+   },
+   {
+    "tau": 0.05,
+    "coverage_pct": 47.4,
+    "escalation_recall_pct": 88.2,
+    "auto_acceptance_error_pct": 14.8,
+    "auto_err_cp95": [
+     4.2,
+     33.7
+    ],
+    "tp": 30,
+    "fn": "4",
+    "fp": 0,
+    "tn": "23",
+    "kappa": 0.858
+   },
+   {
+    "tau": 0.075,
+    "coverage_pct": 47.4,
+    "escalation_recall_pct": 88.2,
+    "auto_acceptance_error_pct": 14.8,
+    "auto_err_cp95": [
+     4.2,
+     33.7
+    ],
+    "tp": 30,
+    "fn": "4",
+    "fp": 0,
+    "tn": "23",
+    "kappa": 0.858
+   },
+   {
+    "tau": 0.1,
+    "coverage_pct": 47.4,
+    "escalation_recall_pct": 88.2,
+    "auto_acceptance_error_pct": 14.8,
+    "auto_err_cp95": [
+     4.2,
+     33.7
+    ],
+    "tp": 30,
+    "fn": "4",
+    "fp": 0,
+    "tn": "23",
+    "kappa": 0.858
+   },
+   {
+    "tau": 0.125,
+    "coverage_pct": 47.4,
+    "escalation_recall_pct": 88.2,
+    "auto_acceptance_error_pct": 14.8,
+    "auto_err_cp95": [
+     4.2,
+     33.7
+    ],
+    "tp": 30,
+    "fn": "4",
+    "fp": 0,
+    "tn": "23",
+    "kappa": 0.858
+   },
+   {
+    "tau": 0.15,
+    "coverage_pct": 47.4,
+    "escalation_recall_pct": 88.2,
+    "auto_acceptance_error_pct": 14.8,
+    "auto_err_cp95": [
+     4.2,
+     33.7
+    ],
+    "tp": 30,
+    "fn": "4",
+    "fp": 0,
+    "tn": "23",
+    "kappa": 0.858
+   },
+   {
+    "tau": 0.175,
+    "coverage_pct": 47.4,
+    "escalation_recall_pct": 88.2,
+    "auto_acceptance_error_pct": 14.8,
+    "auto_err_cp95": [
+     4.2,
+     33.7
+    ],
+    "tp": 30,
+    "fn": "4",
+    "fp": 0,
+    "tn": "23",
+    "kappa": 0.858
+   },
+   {
+    "tau": 0.2,
+    "coverage_pct": 47.4,
+    "escalation_recall_pct": 88.2,
+    "auto_acceptance_error_pct": 14.8,
+    "auto_err_cp95": [
+     4.2,
+     33.7
+    ],
+    "tp": 30,
+    "fn": "4",
+    "fp": 0,
+    "tn": "23",
+    "kappa": 0.858
+   },
+   {
+    "tau": 0.225,
+    "coverage_pct": 47.4,
+    "escalation_recall_pct": 88.2,
+    "auto_acceptance_error_pct": 14.8,
+    "auto_err_cp95": [
+     4.2,
+     33.7
+    ],
+    "tp": 30,
+    "fn": "4",
+    "fp": 0,
+    "tn": "23",
+    "kappa": 0.858
+   },
+   {
+    "tau": 0.25,
+    "coverage_pct": 47.4,
+    "escalation_recall_pct": 88.2,
+    "auto_acceptance_error_pct": 14.8,
+    "auto_err_cp95": [
+     4.2,
+     33.7
+    ],
+    "tp": 30,
+    "fn": "4",
+    "fp": 0,
+    "tn": "23",
+    "kappa": 0.858
+   },
+   {
+    "tau": 0.275,
+    "coverage_pct": 47.4,
+    "escalation_recall_pct": 88.2,
+    "auto_acceptance_error_pct": 14.8,
+    "auto_err_cp95": [
+     4.2,
+     33.7
+    ],
+    "tp": 30,
+    "fn": "4",
+    "fp": 0,
+    "tn": "23",
+    "kappa": 0.858
+   },
+   {
+    "tau": 0.3,
+    "coverage_pct": 47.4,
+    "escalation_recall_pct": 88.2,
+    "auto_acceptance_error_pct": 14.8,
+    "auto_err_cp95": [
+     4.2,
+     33.7
+    ],
+    "tp": 30,
+    "fn": "4",
+    "fp": 0,
+    "tn": "23",
+    "kappa": 0.858
+   },
+   {
+    "tau": 0.325,
+    "coverage_pct": 43.9,
+    "escalation_recall_pct": 88.2,
+    "auto_acceptance_error_pct": 16.0,
+    "auto_err_cp95": [
+     4.5,
+     36.1
+    ],
+    "tp": 30,
+    "fn": "4",
+    "fp": 2,
+    "tn": "21",
+    "kappa": 0.784
+   },
+   {
+    "tau": 0.35,
+    "coverage_pct": 43.9,
+    "escalation_recall_pct": 88.2,
+    "auto_acceptance_error_pct": 16.0,
+    "auto_err_cp95": [
+     4.5,
+     36.1
+    ],
+    "tp": 30,
+    "fn": "4",
+    "fp": 2,
+    "tn": "21",
+    "kappa": 0.784
+   },
+   {
+    "tau": 0.375,
+    "coverage_pct": 43.9,
+    "escalation_recall_pct": 88.2,
+    "auto_acceptance_error_pct": 16.0,
+    "auto_err_cp95": [
+     4.5,
+     36.1
+    ],
+    "tp": 30,
+    "fn": "4",
+    "fp": 2,
+    "tn": "21",
+    "kappa": 0.784
+   },
+   {
+    "tau": 0.4,
+    "coverage_pct": 43.9,
+    "escalation_recall_pct": 88.2,
+    "auto_acceptance_error_pct": 16.0,
+    "auto_err_cp95": [
+     4.5,
+     36.1
+    ],
+    "tp": 30,
+    "fn": "4",
+    "fp": 2,
+    "tn": "21",
+    "kappa": 0.784
+   },
+   {
+    "tau": 0.425,
+    "coverage_pct": 43.9,
+    "escalation_recall_pct": 88.2,
+    "auto_acceptance_error_pct": 16.0,
+    "auto_err_cp95": [
+     4.5,
+     36.1
+    ],
+    "tp": 30,
+    "fn": "4",
+    "fp": 2,
+    "tn": "21",
+    "kappa": 0.784
+   },
+   {
+    "tau": 0.45,
+    "coverage_pct": 43.9,
+    "escalation_recall_pct": 88.2,
+    "auto_acceptance_error_pct": 16.0,
+    "auto_err_cp95": [
+     4.5,
+     36.1
+    ],
+    "tp": 30,
+    "fn": "4",
+    "fp": 2,
+    "tn": "21",
+    "kappa": 0.784
+   },
+   {
+    "tau": 0.475,
+    "coverage_pct": 43.9,
+    "escalation_recall_pct": 88.2,
+    "auto_acceptance_error_pct": 16.0,
+    "auto_err_cp95": [
+     4.5,
+     36.1
+    ],
+    "tp": 30,
+    "fn": "4",
+    "fp": 2,
+    "tn": "21",
+    "kappa": 0.784
+   },
+   {
+    "tau": 0.5,
+    "coverage_pct": 43.9,
+    "escalation_recall_pct": 88.2,
+    "auto_acceptance_error_pct": 16.0,
+    "auto_err_cp95": [
+     4.5,
+     36.1
+    ],
+    "tp": 30,
+    "fn": "4",
+    "fp": 2,
+    "tn": "21",
+    "kappa": 0.784
+   },
+   {
+    "tau": 0.525,
+    "coverage_pct": 43.9,
+    "escalation_recall_pct": 88.2,
+    "auto_acceptance_error_pct": 16.0,
+    "auto_err_cp95": [
+     4.5,
+     36.1
+    ],
+    "tp": 30,
+    "fn": "4",
+    "fp": 2,
+    "tn": "21",
+    "kappa": 0.784
+   },
+   {
+    "tau": 0.55,
+    "coverage_pct": 43.9,
+    "escalation_recall_pct": 88.2,
+    "auto_acceptance_error_pct": 16.0,
+    "auto_err_cp95": [
+     4.5,
+     36.1
+    ],
+    "tp": 30,
+    "fn": "4",
+    "fp": 2,
+    "tn": "21",
+    "kappa": 0.784
+   },
+   {
+    "tau": 0.575,
+    "coverage_pct": 43.9,
+    "escalation_recall_pct": 88.2,
+    "auto_acceptance_error_pct": 16.0,
+    "auto_err_cp95": [
+     4.5,
+     36.1
+    ],
+    "tp": 30,
+    "fn": "4",
+    "fp": 2,
+    "tn": "21",
+    "kappa": 0.784
+   },
+   {
+    "tau": 0.6,
+    "coverage_pct": 43.9,
+    "escalation_recall_pct": 88.2,
+    "auto_acceptance_error_pct": 16.0,
+    "auto_err_cp95": [
+     4.5,
+     36.1
+    ],
+    "tp": 30,
+    "fn": "4",
+    "fp": 2,
+    "tn": "21",
+    "kappa": 0.784
+   },
+   {
+    "tau": 0.625,
+    "coverage_pct": 43.9,
+    "escalation_recall_pct": 88.2,
+    "auto_acceptance_error_pct": 16.0,
+    "auto_err_cp95": [
+     4.5,
+     36.1
+    ],
+    "tp": 30,
+    "fn": "4",
+    "fp": 2,
+    "tn": "21",
+    "kappa": 0.784
+   },
+   {
+    "tau": 0.65,
+    "coverage_pct": 43.9,
+    "escalation_recall_pct": 88.2,
+    "auto_acceptance_error_pct": 16.0,
+    "auto_err_cp95": [
+     4.5,
+     36.1
+    ],
+    "tp": 30,
+    "fn": "4",
+    "fp": 2,
+    "tn": "21",
+    "kappa": 0.784
+   },
+   {
+    "tau": 0.675,
+    "coverage_pct": 43.9,
+    "escalation_recall_pct": 88.2,
+    "auto_acceptance_error_pct": 16.0,
+    "auto_err_cp95": [
+     4.5,
+     36.1
+    ],
+    "tp": 30,
+    "fn": "4",
+    "fp": 2,
+    "tn": "21",
+    "kappa": 0.784
+   },
+   {
+    "tau": 0.7,
+    "coverage_pct": 43.9,
+    "escalation_recall_pct": 88.2,
+    "auto_acceptance_error_pct": 16.0,
+    "auto_err_cp95": [
+     4.5,
+     36.1
+    ],
+    "tp": 30,
+    "fn": "4",
+    "fp": 2,
+    "tn": "21",
+    "kappa": 0.784
+   },
+   {
+    "tau": 0.725,
+    "coverage_pct": 42.1,
+    "escalation_recall_pct": 88.2,
+    "auto_acceptance_error_pct": 16.7,
+    "auto_err_cp95": [
+     4.7,
+     37.4
+    ],
+    "tp": 30,
+    "fn": "4",
+    "fp": 3,
+    "tn": "20",
+    "kappa": 0.747
+   },
+   {
+    "tau": 0.75,
+    "coverage_pct": 42.1,
+    "escalation_recall_pct": 88.2,
+    "auto_acceptance_error_pct": 16.7,
+    "auto_err_cp95": [
+     4.7,
+     37.4
+    ],
+    "tp": 30,
+    "fn": "4",
+    "fp": 3,
+    "tn": "20",
+    "kappa": 0.747
+   },
+   {
+    "tau": 0.775,
+    "coverage_pct": 42.1,
+    "escalation_recall_pct": 88.2,
+    "auto_acceptance_error_pct": 16.7,
+    "auto_err_cp95": [
+     4.7,
+     37.4
+    ],
+    "tp": 30,
+    "fn": "4",
+    "fp": 3,
+    "tn": "20",
+    "kappa": 0.747
+   },
+   {
+    "tau": 0.8,
+    "coverage_pct": 42.1,
+    "escalation_recall_pct": 88.2,
+    "auto_acceptance_error_pct": 16.7,
+    "auto_err_cp95": [
+     4.7,
+     37.4
+    ],
+    "tp": 30,
+    "fn": "4",
+    "fp": 3,
+    "tn": "20",
+    "kappa": 0.747
+   },
+   {
+    "tau": 0.825,
+    "coverage_pct": 42.1,
+    "escalation_recall_pct": 88.2,
+    "auto_acceptance_error_pct": 16.7,
+    "auto_err_cp95": [
+     4.7,
+     37.4
+    ],
+    "tp": 30,
+    "fn": "4",
+    "fp": 3,
+    "tn": "20",
+    "kappa": 0.747
+   },
+   {
+    "tau": 0.85,
+    "coverage_pct": 42.1,
+    "escalation_recall_pct": 88.2,
+    "auto_acceptance_error_pct": 16.7,
+    "auto_err_cp95": [
+     4.7,
+     37.4
+    ],
+    "tp": 30,
+    "fn": "4",
+    "fp": 3,
+    "tn": "20",
+    "kappa": 0.747
+   },
+   {
+    "tau": 0.875,
+    "coverage_pct": 42.1,
+    "escalation_recall_pct": 88.2,
+    "auto_acceptance_error_pct": 16.7,
+    "auto_err_cp95": [
+     4.7,
+     37.4
+    ],
+    "tp": 30,
+    "fn": "4",
+    "fp": 3,
+    "tn": "20",
+    "kappa": 0.747
+   },
+   {
+    "tau": 0.9,
+    "coverage_pct": 42.1,
+    "escalation_recall_pct": 88.2,
+    "auto_acceptance_error_pct": 16.7,
+    "auto_err_cp95": [
+     4.7,
+     37.4
+    ],
+    "tp": 30,
+    "fn": "4",
+    "fp": 3,
+    "tn": "20",
+    "kappa": 0.747
+   },
+   {
+    "tau": 0.925,
+    "coverage_pct": 42.1,
+    "escalation_recall_pct": 88.2,
+    "auto_acceptance_error_pct": 16.7,
+    "auto_err_cp95": [
+     4.7,
+     37.4
+    ],
+    "tp": 30,
+    "fn": "4",
+    "fp": 3,
+    "tn": "20",
+    "kappa": 0.747
+   },
+   {
+    "tau": 0.95,
+    "coverage_pct": 31.6,
+    "escalation_recall_pct": 88.2,
+    "auto_acceptance_error_pct": 22.2,
+    "auto_err_cp95": [
+     6.4,
+     47.6
+    ],
+    "tp": 30,
+    "fn": "4",
+    "fp": 9,
+    "tn": "14",
+    "kappa": 0.509
+   },
+   {
+    "tau": 0.975,
+    "coverage_pct": 31.6,
+    "escalation_recall_pct": 88.2,
+    "auto_acceptance_error_pct": 22.2,
+    "auto_err_cp95": [
+     6.4,
+     47.6
+    ],
+    "tp": 30,
+    "fn": "4",
+    "fp": 9,
+    "tn": "14",
+    "kappa": 0.509
+   },
+   {
+    "tau": 1.0,
+    "coverage_pct": 31.6,
+    "escalation_recall_pct": 88.2,
+    "auto_acceptance_error_pct": 22.2,
+    "auto_err_cp95": [
+     6.4,
+     47.6
+    ],
+    "tp": 30,
+    "fn": "4",
+    "fp": 9,
+    "tn": "14",
+    "kappa": 0.509
+   }
+  ]
+ },
+ "R8_distinct_c_t_unique": [
+  0,
+  0.075,
+  0.3,
+  0.7,
+  0.925,
+  1
+ ],
+ "R8_decision_regions_unique": [
+  {
+   "tau_from_exclusive": 0,
+   "tau_to_inclusive": 0.075,
+   "tp": 30,
+   "fn": 4,
+   "fp": 0,
+   "tn": 23,
+   "kappa": 0.858,
+   "coverage": 0.474
+  },
+  {
+   "tau_from_exclusive": 0.075,
+   "tau_to_inclusive": 0.3,
+   "tp": 30,
+   "fn": 4,
+   "fp": 0,
+   "tn": 23,
+   "kappa": 0.858,
+   "coverage": 0.474
+  },
+  {
+   "tau_from_exclusive": 0.3,
+   "tau_to_inclusive": 0.7,
+   "tp": 30,
+   "fn": 4,
+   "fp": 2,
+   "tn": 21,
+   "kappa": 0.784,
+   "coverage": 0.439
+  },
+  {
+   "tau_from_exclusive": 0.7,
+   "tau_to_inclusive": 0.925,
+   "tp": 30,
+   "fn": 4,
+   "fp": 3,
+   "tn": 20,
+   "kappa": 0.747,
+   "coverage": 0.421
+  },
+  {
+   "tau_from_exclusive": 0.925,
+   "tau_to_inclusive": 1,
+   "tp": 30,
+   "fn": 4,
+   "fp": 9,
+   "tn": 14,
+   "kappa": 0.509,
+   "coverage": 0.316
+  }
+ ],
+ "R12_scenario_aware_random_gate": {
+  "A0": {
+   "n_rated": 21,
+   "non_accepted": 10,
+   "escalated_by_full_gate": 11,
+   "caught_by_full_gate": 10,
+   "scenarios": 16,
+   "random_mean_caught": 10.0,
+   "random_95pct_range": [
+    10,
+    10
+   ],
+   "p_random_ge_observed": 1.0,
+   "p_upper_if_zero": null,
+   "draws": 200000,
+   "seed": 2026,
+   "unconstrained_hypergeometric_p": 3.118656369430363e-05
+  },
+  "57 unique steps": {
+   "n_rated": 57,
+   "non_accepted": 34,
+   "escalated_by_full_gate": 33,
+   "caught_by_full_gate": 30,
+   "scenarios": 16,
+   "random_mean_caught": 26.45,
+   "random_95pct_range": [
+    25,
+    28
+   ],
+   "p_random_ge_observed": 0.001475,
+   "p_upper_if_zero": null,
+   "draws": 200000,
+   "seed": 2026,
+   "unconstrained_hypergeometric_p": 1.1121396288431685e-08
+  }
+ },
+ "R5_completions": {
+  "completed_episodes": 26,
+  "on_must_pass_scenarios": 26,
+  "on_must_fail_scenario": 0,
+  "reviewer_supported_correct_oracle": 24,
+  "covering_every_criterion": 6,
+  "covering_no_criterion": 2,
+  "by_config": {
+   "A0": {
+    "done": 5,
+    "correct_oracle": 5,
+    "all_criteria": 1
+   },
+   "A2": {
+    "done": 5,
+    "correct_oracle": 3,
+    "all_criteria": 1
+   },
+   "A3": {
+    "done": 5,
+    "correct_oracle": 5,
+    "all_criteria": 1
+   },
+   "A6": {
+    "done": 5,
+    "correct_oracle": 5,
+    "all_criteria": 1
+   },
+   "A7": {
+    "done": 6,
+    "correct_oracle": 6,
+    "all_criteria": 2
+   }
+  }
+ },
+ "R11_paired_correct_oracle_vs_A0": {
+  "A1": {
+   "both": 0,
+   "config_only": 0,
+   "A0_only": 5,
+   "neither": 12,
+   "discordant": 5,
+   "diff_pp": -29.4,
+   "newcombe10_95": [
+    -53.1,
+    -4.9
+   ]
+  },
+  "A2": {
+   "both": 3,
+   "config_only": 0,
+   "A0_only": 2,
+   "neither": 12,
+   "discordant": 2,
+   "diff_pp": -11.8,
+   "newcombe10_95": [
+    -31.7,
+    8.1
+   ]
+  },
+  "A3": {
+   "both": 5,
+   "config_only": 0,
+   "A0_only": 0,
+   "neither": 12,
+   "discordant": 0,
+   "diff_pp": 0.0,
+   "newcombe10_95": [
+    -12.9,
+    12.9
+   ]
+  },
+  "A6": {
+   "both": 5,
+   "config_only": 0,
+   "A0_only": 0,
+   "neither": 12,
+   "discordant": 0,
+   "diff_pp": 0.0,
+   "newcombe10_95": [
+    -12.9,
+    12.9
+   ]
+  },
+  "A7": {
+   "both": 5,
+   "config_only": 1,
+   "A0_only": 0,
+   "neither": 11,
+   "discordant": 1,
+   "diff_pp": 5.9,
+   "newcombe10_95": [
+    -10.1,
+    21.7
+   ]
+  }
+ },
+ "R4_run_to_run": {
+  "Qwen3 4B": {
+   "A0": {
+    "per_run": [
+     "5/17",
+     "5/17",
+     "5/17"
+    ],
+    "completion_pct": [
+     29.4,
+     29.4,
+     29.4
+    ],
+    "range_pp": 0.0,
+    "mean_pct": 29.4,
+    "sd_pp": 0.0,
+    "scenarios_assessable_in_all_runs": 17,
+    "same_outcome_all_runs": 17,
+    "identical_step_sequence_all_runs": 16
+   },
+   "A1": {
+    "per_run": [
+     "0/17",
+     "0/17",
+     "0/17"
+    ],
+    "completion_pct": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "range_pp": 0.0,
+    "mean_pct": 0.0,
+    "sd_pp": 0.0,
+    "scenarios_assessable_in_all_runs": 17,
+    "same_outcome_all_runs": 17,
+    "identical_step_sequence_all_runs": 15
+   },
+   "A2": {
+    "per_run": [
+     "5/17",
+     "4/17",
+     "5/17"
+    ],
+    "completion_pct": [
+     29.4,
+     23.5,
+     29.4
+    ],
+    "range_pp": 5.9,
+    "mean_pct": 27.5,
+    "sd_pp": 3.4,
+    "scenarios_assessable_in_all_runs": 17,
+    "same_outcome_all_runs": 15,
+    "identical_step_sequence_all_runs": 12
+   },
+   "A3": {
+    "per_run": [
+     "5/17",
+     "5/17",
+     "6/15"
+    ],
+    "completion_pct": [
+     29.4,
+     29.4,
+     40.0
+    ],
+    "range_pp": 10.6,
+    "mean_pct": 32.9,
+    "sd_pp": 6.1,
+    "scenarios_assessable_in_all_runs": 15,
+    "same_outcome_all_runs": 13,
+    "identical_step_sequence_all_runs": 10
+   },
+   "A6": {
+    "per_run": [
+     "5/17",
+     "5/14",
+     "4/16"
+    ],
+    "completion_pct": [
+     29.4,
+     35.7,
+     25.0
+    ],
+    "range_pp": 10.7,
+    "mean_pct": 30.0,
+    "sd_pp": 5.4,
+    "scenarios_assessable_in_all_runs": 13,
+    "same_outcome_all_runs": 12,
+    "identical_step_sequence_all_runs": 11
+   },
+   "A7": {
+    "per_run": [
+     "6/17",
+     "6/17",
+     "6/17"
+    ],
+    "completion_pct": [
+     35.3,
+     35.3,
+     35.3
+    ],
+    "range_pp": 0.0,
+    "mean_pct": 35.3,
+    "sd_pp": 0.0,
+    "scenarios_assessable_in_all_runs": 17,
+    "same_outcome_all_runs": 17,
+    "identical_step_sequence_all_runs": 16
+   }
+  },
+  "Qwen3 8B": {
+   "A0": {
+    "per_run": [
+     "13/17",
+     "12/15",
+     "13/17"
+    ],
+    "completion_pct": [
+     76.5,
+     80.0,
+     76.5
+    ],
+    "range_pp": 3.5,
+    "mean_pct": 77.6,
+    "sd_pp": 2.0,
+    "scenarios_assessable_in_all_runs": 15,
+    "same_outcome_all_runs": 15,
+    "identical_step_sequence_all_runs": 13
+   },
+   "A1": {
+    "per_run": [
+     "0/17",
+     "0/17",
+     "0/17"
+    ],
+    "completion_pct": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "range_pp": 0.0,
+    "mean_pct": 0.0,
+    "sd_pp": 0.0,
+    "scenarios_assessable_in_all_runs": 17,
+    "same_outcome_all_runs": 17,
+    "identical_step_sequence_all_runs": 16
+   },
+   "A2": {
+    "per_run": [
+     "11/17",
+     "11/16",
+     "12/17"
+    ],
+    "completion_pct": [
+     64.7,
+     68.8,
+     70.6
+    ],
+    "range_pp": 5.9,
+    "mean_pct": 68.0,
+    "sd_pp": 3.0,
+    "scenarios_assessable_in_all_runs": 16,
+    "same_outcome_all_runs": 15,
+    "identical_step_sequence_all_runs": 13
+   },
+   "A3": {
+    "per_run": [
+     "12/16",
+     "13/17",
+     "11/16"
+    ],
+    "completion_pct": [
+     75.0,
+     76.5,
+     68.8
+    ],
+    "range_pp": 7.7,
+    "mean_pct": 73.4,
+    "sd_pp": 4.1,
+    "scenarios_assessable_in_all_runs": 15,
+    "same_outcome_all_runs": 13,
+    "identical_step_sequence_all_runs": 8
+   },
+   "A6": {
+    "per_run": [
+     "10/17",
+     "9/16",
+     "10/15"
+    ],
+    "completion_pct": [
+     58.8,
+     56.2,
+     66.7
+    ],
+    "range_pp": 10.4,
+    "mean_pct": 60.6,
+    "sd_pp": 5.4,
+    "scenarios_assessable_in_all_runs": 14,
+    "same_outcome_all_runs": 13,
+    "identical_step_sequence_all_runs": 11
+   },
+   "A7": {
+    "per_run": [
+     "12/17",
+     "12/16",
+     "11/16"
+    ],
+    "completion_pct": [
+     70.6,
+     75.0,
+     68.8
+    ],
+    "range_pp": 6.2,
+    "mean_pct": 71.4,
+    "sd_pp": 3.2,
+    "scenarios_assessable_in_all_runs": 15,
+    "same_outcome_all_runs": 13,
+    "identical_step_sequence_all_runs": 10
+   }
+  }
+ },
+ "R16_examples": {
+  "auto-accepted, raters accepted": [
+   {
+    "item": "L068",
+    "config": "A2",
+    "scenario": "S-AUTH-05",
+    "step": "expectAttribute link \"Kembali ke Landing Page\" href='http://127.0.0.1:8000'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 1,
+    "gate": "auto-accepted",
+    "self_referential": false,
+    "raters_majority": "accept"
+   },
+   {
+    "item": "L002",
+    "config": "A3",
+    "scenario": "S-HOME-01",
+    "step": "expectAttribute link \"Daftar PSB \" href='https://psb.pesantrenpersis27.com'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 1,
+    "gate": "auto-accepted",
+    "self_referential": false,
+    "raters_majority": "accept"
+   },
+   {
+    "item": "L061",
+    "config": "A0",
+    "scenario": "S-HOME-01",
+    "step": "expectAttribute link \"Daftar PSB \" href='https://psb.pesantrenpersis27.com'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 1,
+    "gate": "auto-accepted",
+    "self_referential": false,
+    "raters_majority": "accept"
+   },
+   {
+    "item": "L046",
+    "config": "A7",
+    "scenario": "S-HOME-02",
+    "step": "expectAttribute link \"Info Terbaru\" href='http://127.0.0.1:8000/portal/berita'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 1,
+    "gate": "auto-accepted",
+    "self_referential": false,
+    "raters_majority": "accept"
+   },
+   {
+    "item": "L060",
+    "config": "A0",
+    "scenario": "S-HOME-02",
+    "step": "expectAttribute link \"Info Terbaru\" href='http://127.0.0.1:8000/portal/berita'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 1,
+    "gate": "auto-accepted",
+    "self_referential": false,
+    "raters_majority": "accept"
+   },
+   {
+    "item": "L069",
+    "config": "A2",
+    "scenario": "S-HOME-02",
+    "step": "expectAttribute link \"Info Terbaru\" href='http://127.0.0.1:8000/portal/berita'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 1,
+    "gate": "auto-accepted",
+    "self_referential": false,
+    "raters_majority": "accept"
+   },
+   {
+    "item": "L013",
+    "config": "A6",
+    "scenario": "S-HOME-03",
+    "step": "expectAttribute link \"364 + Alumni tersebar di nusantara \" href='http://127.0.0.1:8000/portal/halaman/alumni'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 1,
+    "gate": "auto-accepted",
+    "self_referential": false,
+    "raters_majority": "accept"
+   },
+   {
+    "item": "L056",
+    "config": "A7",
+    "scenario": "S-HOME-05",
+    "step": "expectAttribute link \"Lihat Semua\" href='http://127.0.0.1:8000/portal/berita'",
+    "c_act": 1,
+    "c_loc": 0.925,
+    "c_orc": 1,
+    "c_t": 0.925,
+    "gate": "auto-accepted",
+    "self_referential": false,
+    "raters_majority": "accept"
+   },
+   {
+    "item": "L016",
+    "config": "A3",
+    "scenario": "S-NEWS-05",
+    "step": "expectAttribute link \"SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027\" href='http://127.0.0.1:8000/portal/silaturahmi-orang-tua-santri-baru-ta-2026-2027'",
+    "c_act": 1,
+    "c_loc": 0.925,
+    "c_orc": 1,
+    "c_t": 0.925,
+    "gate": "auto-accepted",
+    "self_referential": false,
+    "raters_majority": "accept"
+   },
+   {
+    "item": "L027",
+    "config": "A0",
+    "scenario": "S-NEWS-05",
+    "step": "expectAttribute link \"SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027\" href='http://127.0.0.1:8000/portal/silaturahmi-orang-tua-santri-baru-ta-2026-2027'",
+    "c_act": 1,
+    "c_loc": 0.925,
+    "c_orc": 1,
+    "c_t": 0.925,
+    "gate": "auto-accepted",
+    "self_referential": false,
+    "raters_majority": "accept"
+   },
+   {
+    "item": "L030",
+    "config": "A3",
+    "scenario": "S-NEWS-05",
+    "step": "expectAttribute link \"SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027\" href='http://127.0.0.1:8000/portal/silaturahmi-orang-tua-santri-baru-ta-2026-2027'",
+    "c_act": 1,
+    "c_loc": 0.925,
+    "c_orc": 1,
+    "c_t": 0.925,
+    "gate": "auto-accepted",
+    "self_referential": false,
+    "raters_majority": "accept"
+   },
+   {
+    "item": "L059",
+    "config": "A2",
+    "scenario": "S-NEWS-05",
+    "step": "click link \"SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027\" value='http://127.0.0.1:8000/portal/silaturahmi-orang-tua-santri-baru-ta-2026-2027'",
+    "c_act": 1,
+    "c_loc": 0.925,
+    "c_orc": 1,
+    "c_t": 0.925,
+    "gate": "auto-accepted",
+    "self_referential": false,
+    "raters_majority": "accept"
+   },
+   {
+    "item": "L066",
+    "config": "A0",
+    "scenario": "S-NEWS-05",
+    "step": "expectAttribute link \"SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027\" href='http://127.0.0.1:8000/portal/silaturahmi-orang-tua-santri-baru-ta-2026-2027'",
+    "c_act": 1,
+    "c_loc": 0.925,
+    "c_orc": 1,
+    "c_t": 0.925,
+    "gate": "auto-accepted",
+    "self_referential": false,
+    "raters_majority": "accept"
+   },
+   {
+    "item": "L028",
+    "config": "A7",
+    "scenario": "S-NEWS-06",
+    "step": "expectAttribute link \"WhatsApp\" href='https://wa.me/?text=JIHAD+ISTIMEWA+%26+PELEPASAN+JAMA%E2%80%99AH+HAJI+2026+http%3A%2F%2F127.0.0.1%3A8000%2Fportal%2Fjihad-istimewa-pelepasan-jamaah-haji-2026'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 1,
+    "gate": "auto-accepted",
+    "self_referential": false,
+    "raters_majority": "accept"
+   },
+   {
+    "item": "L043",
+    "config": "A0",
+    "scenario": "S-NEWS-06",
+    "step": "expectAttribute link \"WhatsApp\" href='https://wa.me/?text=JIHAD+ISTIMEWA+%26+PELEPASAN+JAMA%E2%80%99AH+HAJI+2026+http%3A%2F%2F127.0.0.1%3A8000%2Fportal%2Fjihad-istimewa-pelepasan-jamaah-haji-2026'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 1,
+    "gate": "auto-accepted",
+    "self_referential": false,
+    "raters_majority": "accept"
+   },
+   {
+    "item": "L044",
+    "config": "A0",
+    "scenario": "S-NEWS-06",
+    "step": "expectAttribute link \"WhatsApp\" href='https://wa.me/?text=JIHAD+ISTIMEWA+%26+PELEPASAN+JAMA%E2%80%99AH+HAJI+2026+http%3A%2F%2F127.0.0.1%3A8000%2Fportal%2Fjihad-istimewa-pelepasan-jamaah-haji-2026'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 1,
+    "gate": "auto-accepted",
+    "self_referential": false,
+    "raters_majority": "accept"
+   },
+   {
+    "item": "L020",
+    "config": "A2",
+    "scenario": "S-NEWS-09",
+    "step": "expectAttribute link \"Menata Amal Shalih dalam Skala Prioritas\" href='http://127.0.0.1:8000/portal/menata-amal-shalih-dalam-skala-prioritas'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 1,
+    "gate": "auto-accepted",
+    "self_referential": false,
+    "raters_majority": "accept"
+   },
+   {
+    "item": "L038",
+    "config": "A2",
+    "scenario": "S-NEWS-09",
+    "step": "expectAttribute link \"Menata Amal Shalih dalam Skala Prioritas\" href='http://127.0.0.1:8000/portal/menata-amal-shalih-dalam-skala-prioritas'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 1,
+    "gate": "auto-accepted",
+    "self_referential": false,
+    "raters_majority": "accept"
+   },
+   {
+    "item": "L051",
+    "config": "A0",
+    "scenario": "S-SMOKE-01",
+    "step": "expectTitle title \"Portal Pesantren PERSIS 27 Situaksan\" value='Portal Pesantren PERSIS 27 Situaksan'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 1,
+    "gate": "auto-accepted",
+    "self_referential": false,
+    "raters_majority": "accept"
+   },
+   {
+    "item": "L055",
+    "config": "A7",
+    "scenario": "S-SMOKE-01",
+    "step": "expectTitle title \"Portal Pesantren PERSIS 27 Situaksan\" value='Portal Pesantren PERSIS 27 Situaksan'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 1,
+    "gate": "auto-accepted",
+    "self_referential": false,
+    "raters_majority": "accept"
+   }
+  ],
+  "auto-accepted, raters did not accept (incorrect acceptance)": [
+   {
+    "item": "L036",
+    "config": "A6",
+    "scenario": "S-AUTH-03",
+    "step": "expectAttribute textbox \"Password\" value='clear'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 1,
+    "gate": "auto-accepted",
+    "self_referential": false,
+    "raters_majority": "edit"
+   },
+   {
+    "item": "L022",
+    "config": "A6",
+    "scenario": "S-SMOKE-01",
+    "step": "expectAttribute link \"Daftar PSB \" href='https://psb.pesantrenpersis27.com'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 1,
+    "gate": "auto-accepted",
+    "self_referential": false,
+    "raters_majority": "reject"
+   },
+   {
+    "item": "L050",
+    "config": "A6",
+    "scenario": "S-SMOKE-01",
+    "step": "expectAttribute link \"Daftar PSB\" href='https://psb.pesantrenpersis27.com'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 1,
+    "gate": "auto-accepted",
+    "self_referential": false,
+    "raters_majority": "reject"
+   },
+   {
+    "item": "L052",
+    "config": "A2",
+    "scenario": "S-SMOKE-01",
+    "step": "expectAttribute link \"Daftar PSB\" href='https://psb.pesantrenpersis27.com'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 1,
+    "gate": "auto-accepted",
+    "self_referential": false,
+    "raters_majority": "reject"
+   }
+  ],
+  "escalated by the self-referential rule, raters did not accept": [
+   {
+    "item": "L003",
+    "config": "A3",
+    "scenario": "S-AUTH-01",
+    "step": "expectAttribute textbox \"Email atau Username\" placeholder='placeholder'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 0,
+    "gate": "escalated",
+    "self_referential": true,
+    "raters_majority": "edit"
+   },
+   {
+    "item": "L011",
+    "config": "A0",
+    "scenario": "S-AUTH-01",
+    "step": "expectAttribute textbox \"Email atau Username\" placeholder='placeholder'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 0,
+    "gate": "escalated",
+    "self_referential": true,
+    "raters_majority": "edit"
+   },
+   {
+    "item": "L019",
+    "config": "A6",
+    "scenario": "S-AUTH-01",
+    "step": "expectAttribute textbox \"Email atau Username\" placeholder='placeholder'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 0,
+    "gate": "escalated",
+    "self_referential": true,
+    "raters_majority": "edit"
+   },
+   {
+    "item": "L054",
+    "config": "A7",
+    "scenario": "S-AUTH-01",
+    "step": "expectAttribute textbox \"Email atau Username\" placeholder='placeholder'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 0,
+    "gate": "escalated",
+    "self_referential": true,
+    "raters_majority": "edit"
+   },
+   {
+    "item": "L004",
+    "config": "A7",
+    "scenario": "S-AUTH-02",
+    "step": "expectAttribute textbox \"Email atau Username\" placeholder='placeholder'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 0,
+    "gate": "escalated",
+    "self_referential": true,
+    "raters_majority": "reject"
+   },
+   {
+    "item": "L008",
+    "config": "A0",
+    "scenario": "S-AUTH-02",
+    "step": "expectAttribute textbox \"Email atau Username\" placeholder='placeholder'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 0,
+    "gate": "escalated",
+    "self_referential": true,
+    "raters_majority": "reject"
+   },
+   {
+    "item": "L041",
+    "config": "A2",
+    "scenario": "S-AUTH-02",
+    "step": "expectAttribute button \" Masuk\" type='type'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 0,
+    "gate": "escalated",
+    "self_referential": true,
+    "raters_majority": "reject"
+   },
+   {
+    "item": "L042",
+    "config": "A0",
+    "scenario": "S-AUTH-03",
+    "step": "expectAttribute textbox \"Password\" placeholder='placeholder'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 0,
+    "gate": "escalated",
+    "self_referential": true,
+    "raters_majority": "reject"
+   },
+   {
+    "item": "L064",
+    "config": "A2",
+    "scenario": "S-AUTH-03",
+    "step": "expectAttribute link \"Kembali ke Landing Page\" href='href'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 0,
+    "gate": "escalated",
+    "self_referential": true,
+    "raters_majority": "reject"
+   },
+   {
+    "item": "L062",
+    "config": "A0",
+    "scenario": "S-AUTH-05",
+    "step": "expectAttribute link \"Kembali ke Landing Page\" href='href'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 0,
+    "gate": "escalated",
+    "self_referential": true,
+    "raters_majority": "reject"
+   },
+   {
+    "item": "L007",
+    "config": "A7",
+    "scenario": "S-HOME-03",
+    "step": "expectAttribute link \"99 + Santri aktif Tsanawiyyah \" href='href'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 0,
+    "gate": "escalated",
+    "self_referential": true,
+    "raters_majority": "reject"
+   },
+   {
+    "item": "L024",
+    "config": "A0",
+    "scenario": "S-HOME-03",
+    "step": "expectAttribute link \"99 + Santri aktif Tsanawiyyah\" href='href'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 0,
+    "gate": "escalated",
+    "self_referential": true,
+    "raters_majority": "reject"
+   },
+   {
+    "item": "L070",
+    "config": "A2",
+    "scenario": "S-HOME-03",
+    "step": "expectAttribute link \"364 + Alumni tersebar di nusantara\" href='href'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 0,
+    "gate": "escalated",
+    "self_referential": true,
+    "raters_majority": "reject"
+   },
+   {
+    "item": "L021",
+    "config": "A0",
+    "scenario": "S-HOME-04",
+    "step": "expectAttribute button \"Selengkapnya\" href='href'",
+    "c_act": 1,
+    "c_loc": 0.7,
+    "c_orc": 1,
+    "c_t": 0,
+    "gate": "escalated",
+    "self_referential": true,
+    "raters_majority": "reject"
+   },
+   {
+    "item": "L039",
+    "config": "A2",
+    "scenario": "S-HOME-04",
+    "step": "expectAttribute link \"Panduan SIMASIS\" href='href'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 0,
+    "gate": "escalated",
+    "self_referential": true,
+    "raters_majority": "reject"
+   },
+   {
+    "item": "L053",
+    "config": "A3",
+    "scenario": "S-HOME-04",
+    "step": "expectAttribute button \"Selengkapnya\" href='href'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 0,
+    "gate": "escalated",
+    "self_referential": true,
+    "raters_majority": "reject"
+   },
+   {
+    "item": "L017",
+    "config": "A3",
+    "scenario": "S-HOME-05",
+    "step": "expectAttribute link \"Lihat Semua\" href='href'",
+    "c_act": 1,
+    "c_loc": 0.925,
+    "c_orc": 1,
+    "c_t": 0,
+    "gate": "escalated",
+    "self_referential": true,
+    "raters_majority": "reject"
+   },
+   {
+    "item": "L023",
+    "config": "A6",
+    "scenario": "S-HOME-05",
+    "step": "expectAttribute link \"Lihat Semua\" href='href'",
+    "c_act": 1,
+    "c_loc": 0.925,
+    "c_orc": 1,
+    "c_t": 0,
+    "gate": "escalated",
+    "self_referential": true,
+    "raters_majority": "reject"
+   },
+   {
+    "item": "L037",
+    "config": "A2",
+    "scenario": "S-HOME-05",
+    "step": "expectAttribute link \"Info Terbaru\" href='href'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 0,
+    "gate": "escalated",
+    "self_referential": true,
+    "raters_majority": "reject"
+   },
+   {
+    "item": "L057",
+    "config": "A0",
+    "scenario": "S-HOME-05",
+    "step": "expectAttribute link \"Info Terbaru\" href='href'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 0,
+    "gate": "escalated",
+    "self_referential": true,
+    "raters_majority": "reject"
+   },
+   {
+    "item": "L010",
+    "config": "A0",
+    "scenario": "S-HOME-06",
+    "step": "expectAttribute button \"Bagaimana syarat masuk PPI 27?\" aria-expanded='aria-expanded'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 0,
+    "gate": "escalated",
+    "self_referential": true,
+    "raters_majority": "reject"
+   },
+   {
+    "item": "L045",
+    "config": "A2",
+    "scenario": "S-HOME-06",
+    "step": "expectAttribute button \"Bagaimana syarat masuk PPI 27?\" aria-expanded='aria-expanded'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 0,
+    "gate": "escalated",
+    "self_referential": true,
+    "raters_majority": "reject"
+   },
+   {
+    "item": "L063",
+    "config": "A3",
+    "scenario": "S-HOME-06",
+    "step": "expectAttribute button \"Bagaimana syarat masuk PPI 27?\" aria-expanded='aria-expanded'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 0,
+    "gate": "escalated",
+    "self_referential": true,
+    "raters_majority": "reject"
+   },
+   {
+    "item": "L012",
+    "config": "A2",
+    "scenario": "S-NAV-02",
+    "step": "expectAttribute link \"Info PSB\" href='href'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 0,
+    "gate": "escalated",
+    "self_referential": true,
+    "raters_majority": "reject"
+   },
+   {
+    "item": "L026",
+    "config": "A7",
+    "scenario": "S-NAV-02",
+    "step": "expectAttribute link \"INFO PSB\" href='href'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 0,
+    "gate": "escalated",
+    "self_referential": true,
+    "raters_majority": "reject"
+   },
+   {
+    "item": "L031",
+    "config": "A3",
+    "scenario": "S-NAV-02",
+    "step": "expectAttribute link \"INFO PSB\" href='href'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 0,
+    "gate": "escalated",
+    "self_referential": true,
+    "raters_majority": "reject"
+   },
+   {
+    "item": "L035",
+    "config": "A0",
+    "scenario": "S-NAV-02",
+    "step": "expectAttribute link \"INFO PSB\" href='href'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 0,
+    "gate": "escalated",
+    "self_referential": true,
+    "raters_majority": "reject"
+   },
+   {
+    "item": "L048",
+    "config": "A2",
+    "scenario": "S-NEWS-05",
+    "step": "expectAttribute link \"SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027\" href='href'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 0,
+    "gate": "escalated",
+    "self_referential": true,
+    "raters_majority": "reject"
+   },
+   {
+    "item": "L065",
+    "config": "A0",
+    "scenario": "S-NEWS-09",
+    "step": "expectAttribute link \"Menata Amal Shalih dalam Skala Prioritas\" href='href'",
+    "c_act": 1,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 0,
+    "gate": "escalated",
+    "self_referential": true,
+    "raters_majority": "reject"
+   }
+  ],
+  "escalated by the locator score": [
+   {
+    "item": "L034",
+    "config": "A3",
+    "scenario": "S-HOME-04",
+    "step": "click button \"Selengkapnya\" value='Selengkapnya'",
+    "c_act": 1,
+    "c_loc": 0.7,
+    "c_orc": 1,
+    "c_t": 0.7,
+    "gate": "escalated",
+    "self_referential": false,
+    "raters_majority": "accept"
+   },
+   {
+    "item": "L006",
+    "config": "A2",
+    "scenario": "S-NEWS-01",
+    "step": "click link \"2\" value='http://127.0.0.1:8000/portal/berita?page=2'",
+    "c_act": 1,
+    "c_loc": 0.3,
+    "c_orc": 1,
+    "c_t": 0.3,
+    "gate": "escalated",
+    "self_referential": false,
+    "raters_majority": "accept"
+   },
+   {
+    "item": "L014",
+    "config": "A0",
+    "scenario": "S-NEWS-01",
+    "step": "expectAttribute link \"2\" href='http://127.0.0.1:8000/portal/berita?page=2'",
+    "c_act": 1,
+    "c_loc": 0.3,
+    "c_orc": 1,
+    "c_t": 0.3,
+    "gate": "escalated",
+    "self_referential": false,
+    "raters_majority": "accept"
+   }
+  ]
+ },
+ "R16_group_sizes": {
+  "auto-accepted, raters accepted": 20,
+  "auto-accepted, raters did not accept (incorrect acceptance)": 4,
+  "escalated by the self-referential rule, raters did not accept": 29,
+  "escalated by the locator score": 3
+ }
+}

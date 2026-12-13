@@ -113,4 +113,6 @@ function main() {
   console.log('Bagikan ke reviewer: step-sheet.csv, scenario-sheet.csv, shots/, PANDUAN-REVIEWER.md. JANGAN bagikan KEY-jangan-dibagikan.json.');
 }
 
-main();
+// Dipakai ulang oleh export-review-revision.js (kunci deduplikasi yang sama); main() hanya bila dijalankan langsung.
+if (require.main === module) main();
+module.exports = { describe, fingerprint, ASSERTIONS };

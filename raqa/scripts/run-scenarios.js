@@ -15,6 +15,10 @@
 //   --reviewer stub|human                              stub (default, run tanpa pengawasan) atau manusia via terminal
 //   --audit-seed <n> --audit-rate <x>                  undian audit acak yang dapat direproduksi
 //   --screenshots                                      simpan screenshot tiap langkah (bahan rating reviewer)
+//
+// Variabel lingkungan eksperimen revisi (Des 2026; default = perilaku run asli, lihat src/config.js):
+//   RAQA_GATE_MODE full|rule|random|none, RAQA_GATE_RANDOM_RATE, RAQA_GATE_RANDOM_SEED,
+//   RAQA_STOP_RULE repeat|planner|check, RAQA_NORET_NEUTRAL=1. Biasanya di-set oleh run-ablation.js --phase revision.
 const fs = require('fs');
 const path = require('path');
 const { RAQAAgent } = require('../src/agent');
@@ -126,7 +130,9 @@ function parseArgs(argv) {
         screenshot: s.screenshot ? path.relative(outDir, s.screenshot) : null,
         citedUnitsText: s.citedUnitsText, note: s.note ?? null, pattern: s.proposal.pattern, path: s.proposal.path,
         executionFailed: !!s.executionFailed,
+        selfReferential: s.selfReferential ?? null, randomDraw: s.randomDraw ?? null, hint: s.hint ?? null,
       })),
+      stopReason: log.stopReason ?? null, checks: log.checks ?? [],
     });
     console.log(`${scenario.id.padEnd(12)} ${log.done ? 'DONE ' : 'GAGAL'} steps=${llmSteps.length} halusinasi=${hallucinated} ${seconds.toFixed(1)}s ${log.error ? '- ' + log.error : ''}`);
   }
@@ -151,6 +157,13 @@ function parseArgs(argv) {
     maxSteps: args.maxSteps,
     model: CONFIG.llm.model,
     llmTimeoutMs: CONFIG.llm.timeoutMs,
+    // Eksperimen revisi (Des 2026); nilai default = perilaku run asli.
+    gateMode: agent.gateMode,
+    gateRandomRate: agent.gateMode === 'random' ? agent.randomRate : null,
+    gateRandomSeed: agent.gateMode === 'random' ? CONFIG.gate.randomSeed : null,
+    stopRule: agent.stopRule,
+    noRetrievalNeutral: agent.noRetNeutral,
+    stopReasons: results.reduce((a, r) => { const k = r.stopReason ?? 'none'; a[k] = (a[k] || 0) + 1; return a; }, {}),
     scenarios: results.length,
     done: results.filter((r) => r.done).length,
     verdicts: results.reduce((a, r) => { a[r.verdict] = (a[r.verdict] || 0) + 1; return a; }, {}),

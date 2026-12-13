@@ -39,7 +39,21 @@ const CONFIG = Object.freeze({
     // Seed untuk undian audit acak. Sebelumnya Math.random() tanpa seed, sehingga dua run dengan
     // konfigurasi identik bisa berbeda hanya karena undian audit -- merusak perbandingan ablasi.
     auditSeed: Number(process.env.RAQA_AUDIT_SEED || 1),
+    // --- Eksperimen revisi JUITA (Des 2026). Default = perilaku run asli; jangan ubah default. ---
+    // mode: 'full' (c_t < tau -> reviewer; perilaku asli), 'rule' (hanya aturan self-referential -> reviewer),
+    //       'random' (eskalasi acak dengan peluang randomRate, tak bergantung skor), 'none' (tanpa eskalasi skor).
+    //       Audit acak 5% tetap berlaku di SEMUA mode agar keempat lengan hanya berbeda pada aturan eskalasi.
+    mode: process.env.RAQA_GATE_MODE || 'full',
+    randomRate: Number(process.env.RAQA_GATE_RANDOM_RATE || 0),
+    randomSeed: Number(process.env.RAQA_GATE_RANDOM_SEED || 2026),
+    // A1': tanpa retrieval, c_act diberi nilai netral 1 (bukan 0) agar gate tidak otomatis menghukum ketiadaan retrieval.
+    noRetrievalNeutral: process.env.RAQA_NORET_NEUTRAL === '1',
   },
+  // Aturan berhenti. 'repeat' (asli): langkah identik berturut-turut = selesai (PASS).
+  // 'planner': hanya done=true dari planner = selesai; langkah identik = stagnasi (INCOMPLETE).
+  // 'check': saat langkah identik pertama, LLM memeriksa cakupan kriteria (konteks retrieval yang sama);
+  //          tercakup -> PASS, belum -> lanjut dengan petunjuk kriteria yang belum tercakup; pengulangan berikutnya = stagnasi.
+  stopRule: process.env.RAQA_STOP_RULE || 'repeat',
   app: { baseURL: process.env.BASE_URL || 'https://staging.pesantrenpersis27.com' },
   paths: {
     e2eRoot: E2E_ROOT,
@@ -63,5 +77,7 @@ function isExcludedFromCorpus(p) {
 
 const ALL_SOURCES = ['catalog', 'traces', 'defects', 'qa_docs', 'verdicts'];
 const ALL_RETRIEVERS = ['bm25', 'dense'];
+const GATE_MODES = ['full', 'rule', 'random', 'none'];
+const STOP_RULES = ['repeat', 'planner', 'check'];
 
-module.exports = { CONFIG, isExcludedFromCorpus, ALL_SOURCES, ALL_RETRIEVERS };
+module.exports = { CONFIG, isExcludedFromCorpus, ALL_SOURCES, ALL_RETRIEVERS, GATE_MODES, STOP_RULES };
