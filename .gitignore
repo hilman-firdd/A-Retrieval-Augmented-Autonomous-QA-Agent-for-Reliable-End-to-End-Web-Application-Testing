@@ -8,3 +8,5 @@ playwright-report/
 # Berkas kerja penulis yang tidak boleh masuk repo publik (naskah belum terbit, bundle transfer)
 *.bundle
 RAQA_JUITA_Manuscript*.docx
+raqa/runs/rev-*/shots/
+raqa/runs/revfault-*/shots/

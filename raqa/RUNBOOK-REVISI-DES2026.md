@@ -1,6 +1,7 @@
 # Runbook eksperimen revisi JUITA (Desember 2026)
 
-Rencana yang dibekukan: `raqa/PRAREG-REVISI-DES2026.md`. Berkas ini adalah urutan perintah dan log status;
+Rencana yang dibekukan: `raqa/PRAREG-REVISI-DES2026.md`. Deviasi sebelum run (2 penilai + 1 adjudikator, cakupan item)
+dicatat di `raqa/HASIL-HITL-ABLASI.md` bagian 5. Berkas ini adalah urutan perintah dan log status;
 boleh diperbarui (status, hash, catatan), tetapi tidak mengubah rancangan.
 
 ## Status
@@ -64,10 +65,9 @@ Skrip berhenti bila repo aplikasi tidak bersih sebelum mulai atau setelah revert
 
 ```bash
 cd raqa
-node scripts/export-review-revision.js            # raqa/review-rev/paket/ + KEY (jangan dibagikan)
+node scripts/export-review-revision.js --prefixes abl,rev-r1,rev-r2,rev-r3   # raqa/review-rev/paket/ + KEY (jangan dibagikan)
 python3 scripts/rev-xlsx.py build --code N1
 python3 scripts/rev-xlsx.py build --code N2
-python3 scripts/rev-xlsx.py build --code N3
 ```
 
 Kirim ke setiap penilai, **sendiri-sendiri lewat email pribadi**: `Penilaian-N<k>.xlsx`, folder `paket/shots/`,
