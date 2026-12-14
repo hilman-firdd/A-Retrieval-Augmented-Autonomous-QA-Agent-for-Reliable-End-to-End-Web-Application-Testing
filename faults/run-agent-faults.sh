@@ -61,6 +61,14 @@ done
 if [ -n "${DRY_RUN:-}" ]; then echo "DRY_RUN: commit, server, dan semua patch lolos pemeriksaan. Tidak ada run."; exit 0; fi
 
 for F in $FAULTS; do
+  # Dapat dilanjutkan: fault yang semua ulangannya sudah lengkap dilewati tanpa menyentuh aplikasi.
+  done_n=0
+  for k in $(seq 1 "$REP"); do
+    d="$E2E_DIR/raqa/runs/revfault-$F-r$k-R-FULL"
+    [ -f "$d/results.json" ] && [ -f "$d/summary.json" ] && done_n=$((done_n + 1))
+  done
+  if [ "$done_n" -eq "$REP" ]; then echo "$F sudah lengkap ($REP run), dilewati."; continue; fi
+  if [ -n "${RAQA_STOP_FILE:-}" ] && [ -e "$RAQA_STOP_FILE" ]; then echo "Dihentikan atas permintaan sebelum $F."; exit 3; fi
   echo ""; echo "=== FAULT $F : apply ==="
   cd "$APP_DIR" || exit 1
   if [ ! -f "$PATCH_DIR/$F.patch" ]; then echo "Patch $F tidak ada, dilewati (dicatat sebagai tidak dijalankan)." >&2; continue; fi
@@ -71,8 +79,9 @@ for F in $FAULTS; do
   echo "=== FAULT $F : agen R-FULL x$REP ==="
   cd "$E2E_DIR/raqa" || exit 1
   RAQA_FAULT_ID="$F" RAQA_APP_COMMIT="$APP_COMMIT+$F" \
-    node scripts/run-ablation.js --phase revision --configs R-FULL --ids prereg --max-steps 8 --rep "$REP" --prefix "revfault-$F"
+    node scripts/run-ablation.js --phase revision --configs R-FULL --ids prereg --max-steps 8 --rep "$REP" --prefix "revfault-$F" --resume
   RC=$?
+  if [ $RC -eq 3 ] || [ $RC -eq 4 ]; then revert_app; exit $RC; fi   # diminta berhenti (3) atau rem infrastruktur (4)
   [ $RC -ne 0 ] && echo "run-ablation $F keluar dengan kode $RC (lanjut; cek log)." >&2
 
   echo "=== FAULT $F : revert ==="

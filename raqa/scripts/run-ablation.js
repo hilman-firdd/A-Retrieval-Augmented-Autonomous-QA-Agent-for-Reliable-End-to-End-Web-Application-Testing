@@ -18,7 +18,7 @@ const path = require('path');
 const { CONFIGS, resolveEnv } = require('./ablation-configs');
 
 function parseArgs(argv) {
-  const a = { ids: null, only: null, configs: null, maxSteps: 8, repeatA0: 0, prefix: 'abl', phase: 'ablation', rep: 0, resume: false };
+  const a = { ids: null, only: null, configs: null, maxSteps: 8, repeatA0: 0, prefix: 'abl', phase: 'ablation', rep: 0, reps: null, resume: false };
   for (let i = 0; i < argv.length; i += 1) {
     if (argv[i] === '--ids') a.ids = argv[++i];
     else if (argv[i] === '--only') a.only = argv[++i];
@@ -28,6 +28,7 @@ function parseArgs(argv) {
     else if (argv[i] === '--prefix') a.prefix = argv[++i];
     else if (argv[i] === '--phase') a.phase = argv[++i];
     else if (argv[i] === '--rep') a.rep = Number(argv[++i]);
+    else if (argv[i] === '--reps') a.reps = argv[++i].split(',').map(Number); // hanya ulangan tertentu dari --rep
     else if (argv[i] === '--resume') a.resume = true;
     else throw new Error(`Flag tidak dikenal: ${argv[i]}`);
   }
@@ -52,7 +53,7 @@ if (args.configs) {
 const runs = [];
 if (args.rep > 0) {
   // Urutan: ulangan 1 semua konfigurasi, lalu ulangan 2, dst. (bila sesi terputus, setiap ulangan tetap lengkap).
-  for (let k = 1; k <= args.rep; k += 1) for (const c of selected) runs.push({ cfg: c, label: `${args.prefix}-r${k}-${c.id}`, rep: k });
+  for (let k = 1; k <= args.rep; k += 1) for (const c of selected) if (!args.reps || args.reps.includes(k)) runs.push({ cfg: c, label: `${args.prefix}-r${k}-${c.id}`, rep: k });
 } else {
   runs.push(...selected.map((c) => ({ cfg: c, label: `${args.prefix}-${c.id}`, rep: 1 })));
 }
@@ -77,7 +78,7 @@ if (args.resume) {
   }
   console.log(`Lanjutan: ${skipped.length} run sudah lengkap (dilewati), ${interrupted.length} terputus (diulang dari awal), ${runs.length} akan dijalankan.`);
 }
-const stopFile = path.join(runsDir, `${args.prefix}.STOP`);
+const stopFile = process.env.RAQA_STOP_FILE || path.join(runsDir, `${args.prefix}.STOP`);
 const existing = runs.filter(({ label }) => fs.existsSync(path.join(runsDir, label)));
 if (existing.length) {
   throw new Error(`Folder run sudah ada (tidak ditimpa): ${existing.map((r) => r.label).join(', ')}. Pakai --prefix baru atau --configs untuk melanjutkan yang belum.`);
@@ -98,7 +99,7 @@ const envInfo = {
   node: process.version, platform: `${os.type()} ${os.release()} ${os.arch()}`, cpu: `${os.cpus()[0]?.model} x ${os.cpus().length}`,
   memoryGB: Math.round(os.totalmem() / 2 ** 30), baseURL: process.env.BASE_URL || null,
   llmTimeoutMs: process.env.RAQA_LLM_TIMEOUT_MS || null, appCommit: process.env.RAQA_APP_COMMIT || null,
-  fault: process.env.RAQA_FAULT_ID || null,
+  fault: process.env.RAQA_FAULT_ID || null, blockHosts: process.env.RAQA_BLOCK_HOSTS || null,
 };
 const session = { startedAt: new Date().toISOString(), commit, workingTreeDirty: dirty ? dirty.split('\n').length : 0, env: envInfo, restartedInterrupted: interrupted };
 // Bila sesi sebelumnya terputus, manifest lama dilanjutkan (sesi baru ditambahkan ke "sessions"), bukan ditimpa.
@@ -123,6 +124,14 @@ for (const { cfg, label, rep } of runs) {
   const r = spawnSync(process.execPath, cli, { cwd: path.join(__dirname, '..'), stdio: 'inherit', env: { ...process.env, ...experimentDefaults, ...cfgEnv } });
   manifest.runs.push({ label, configId: cfg.id, configLabel: cfg.label, rep, env: cfgEnv, exitCode: r.status, seconds: (Date.now() - t0) / 1000, cli: cli.join(' ') });
   fs.writeFileSync(manifestFile, JSON.stringify(manifest, null, 2));
+  // Rem: bila RAQA_MAX_INFRA diset dan satu run melampauinya, hentikan sesi (run itu tetap disimpan).
+  const limit = Number(process.env.RAQA_MAX_INFRA || 0);
+  const resultsFile = path.join(runsDir, label, 'results.json');
+  const infra = fs.existsSync(resultsFile) ? JSON.parse(fs.readFileSync(resultsFile, 'utf8')).filter((x) => x.infraError).length : null;
+  if (limit && (infra === null || infra > limit)) {
+    console.log(`\nDIHENTIKAN: ${label} ${infra === null ? 'tidak menghasilkan results.json' : `punya ${infra} error infrastruktur (batas ${limit})`}. Periksa jaringan/server.`);
+    process.exit(4);
+  }
 }
 manifest.finishedAt = new Date().toISOString();
 fs.writeFileSync(manifestFile, JSON.stringify(manifest, null, 2));

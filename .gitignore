@@ -10,5 +10,8 @@ playwright-report/
 RAQA_JUITA_Manuscript*.docx
 raqa/runs/rev-*/shots/
 raqa/runs/revfault-*/shots/
+raqa/runs/revb-*/shots/
 raqa/runs/_terputus/
 raqa/runs/*.STOP
+# Paket penilaian (berisi kunci) tidak di-commit sebelum semua rating diterima
+raqa/review-rev-batch*/

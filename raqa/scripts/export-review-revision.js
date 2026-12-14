@@ -113,6 +113,12 @@ function main() {
   const candList = shuffle([...cands.values()], rng).map((it, i) => ({ ...it, itemId: `RF${String(i + 1).padStart(3, '0')}` }));
   const criteriaOf = (id) => catalog.get(id).acceptance_criteria.map((c, j) => `${j + 1}. ${c}`).join('\n');
   const P = path.join(args.outDir, 'paket');
+  // Nama screenshot mengikuti ID item (setelah diacak), agar urutan pengumpulan run tidak terbaca penilai.
+  for (const it of [...stepList, ...candList]) {
+    if (!it.shot) continue;
+    fs.renameSync(path.join(P, 'shots', it.shot), path.join(P, 'shots', `${it.itemId}.png`));
+    it.shot = `${it.itemId}.png`;
+  }
   writeCsv(path.join(P, 'step-sheet.csv'),
     ['item_id', 'goal', 'acceptance_criteria', 'page_url', 'page_title', 'proposed_step', 'screenshot', 'R1_relevance_0_1_2', 'R2_correct_yes_no_unsure', 'R3_decision_accept_edit_reject', 'comment'],
     stepList.map((it) => [it.itemId, catalog.get(it.scenarioId).goal, criteriaOf(it.scenarioId), it.url, it.title, it.plain, it.shot ? `shots/${it.shot}` : '', '', '', '', '']));

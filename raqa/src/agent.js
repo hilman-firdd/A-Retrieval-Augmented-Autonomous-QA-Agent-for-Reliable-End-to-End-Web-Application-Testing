@@ -163,7 +163,11 @@ class RAQAAgent {
       this.checkLlm = new ChatOllama({ model, temperature, seed, numCtx, think, baseUrl: CONFIG.ollama.baseUrl })
         .withStructuredOutput(CompletionCheck, { name: 'CompletionCheck' });
     }
-    this.browser = await chromium.launch({ headless: this.opts.headless !== false });
+    // RAQA_BLOCK_HOSTS=host1,host2: host eksternal dibuat langsung gagal (NOT_FOUND), agar aset yang menggantung
+    // tidak menahan peristiwa load. Kosong (default) = tanpa perubahan.
+    const blocked = (process.env.RAQA_BLOCK_HOSTS || '').split(',').map((h) => h.trim()).filter(Boolean);
+    const args = blocked.length ? [`--host-resolver-rules=${blocked.flatMap((h) => [`MAP ${h} ~NOTFOUND`, `MAP *.${h} ~NOTFOUND`]).join(', ')}`] : [];
+    this.browser = await chromium.launch({ headless: this.opts.headless !== false, args });
     const context = await this.browser.newContext({ baseURL: CONFIG.app.baseURL, locale: 'id-ID', timezoneId: 'Asia/Jakarta' });
     this.page = await context.newPage();
     this.implicitOracle = new ImplicitOracle(this.page);

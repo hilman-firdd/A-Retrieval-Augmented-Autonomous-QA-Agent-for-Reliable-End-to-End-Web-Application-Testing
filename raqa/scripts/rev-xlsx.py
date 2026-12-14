@@ -102,7 +102,7 @@ def build(code):
             if h in cols:
                 for i in range(2, len(rows) + 2):
                     s.cell(row=i, column=j).fill = YELLOW
-                if h in ALLOWED:
+                if h in ALLOWED and rows:  # lembar kosong (mis. fault pada batch 1): tanpa dropdown
                     v = DataValidation(type='list', formula1='"' + ','.join(ALLOWED[h]) + '"', allow_blank=True, showErrorMessage=True,
                                        errorTitle='Nilai di luar rubrik', error='Pilih dari daftar.')
                     s.add_data_validation(v)
