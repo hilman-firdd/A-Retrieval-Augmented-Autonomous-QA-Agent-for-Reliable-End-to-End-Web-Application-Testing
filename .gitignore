@@ -15,3 +15,7 @@ raqa/runs/_terputus/
 raqa/runs/*.STOP
 # Paket penilaian (berisi kunci) tidak di-commit sebelum semua rating diterima
 raqa/review-rev-batch*/
+raqa/review-rev/paket/
+raqa/review-rev/kirim/
+raqa/review-rev/KEY-jangan-dibagikan.json
+raqa/review-rev-fault/

@@ -7,6 +7,11 @@ Bagian 2 (butuh penilaian): mayoritas tiga penilai baru (N1..N3), galat penerima
                             completion check vs penilai, deteksi fault terkonfirmasi, reliabilitas, kesesuaian dengan
                             penilaian asli, langkah 8B, dan endpoint setelah adjudikasi (bila review-rev/adjudication.csv ada).
 
+Tambahan 14 Des 2026 (deviasi, lihat raqa/HASIL-HITL-ABLASI.md bagian 5):
+  --substitute revb        analisis tambahan: lengan yang diulang memakai run revb, lainnya tetap rev
+  --scenario-raters N1,N3  analisis tambahan post hoc: lembar skenario hanya dari kode ini (pasangan identik dihitung sekali)
+Penilaian dibaca dari review-rev/ (batch 2), review-rev-batch1/ (batch 1) dan review-rev-fault/ (lembar fault).
+
 Jalankan dari akar repo:  python3 -I reanalysis/revision_runs_analysis.py [--root .] [--runs DIR] [--rev DIR]
 Keluaran: reanalysis/revision_runs_analysis.json (ditimpa setiap jalan; angka naskah dikutip dari berkas ini).
 """
@@ -18,11 +23,15 @@ ap.add_argument("--root", default=".")
 ap.add_argument("--runs", default=None)
 ap.add_argument("--rev", default=None)
 ap.add_argument("--out", default=None)
+ap.add_argument("--substitute", default=None)
+ap.add_argument("--scenario-raters", default=None)
 A = ap.parse_args()
 ROOT = A.root
 RUNS = A.runs or os.path.join(ROOT, "raqa", "runs")
 REV = A.rev or os.path.join(ROOT, "raqa", "review-rev")
-OUTF = A.out or os.path.join(ROOT, "reanalysis", "revision_runs_analysis.json")
+SUFFIX = (f"_{A.substitute}" if A.substitute else "") + ("_scen-" + A.scenario_raters.replace(",", "") if A.scenario_raters else "")
+OUTF = A.out or os.path.join(ROOT, "reanalysis", f"revision_runs_analysis{SUFFIX}.json")
+REV1, REVF = REV + "-batch1", REV + "-fault"
 ARMS = ["R-FULL", "R-RULE", "R-RAND", "R-NONE", "R-PLANNER", "R-CHECK", "R-A1N"]
 GATE_ARMS, STOP_ARMS = ["R-FULL", "R-RULE", "R-RAND", "R-NONE"], ["R-FULL", "R-PLANNER", "R-CHECK"]
 B, SEED = 10_000, 2026
@@ -36,7 +45,11 @@ OUT = {"note": "Pra-registrasi raqa/PRAREG-REVISI-DES2026.md. Run 4B/8B lama = u
        "part1_runs": {}, "part2_ratings": None}
 
 reps = sorted({int(m.group(1)) for d in os.listdir(RUNS) for m in [re.match(r"^rev-r(\d+)-R-", d)] if m})
-runs = {(arm, k): load(f"rev-r{k}-{arm}") for arm in ARMS for k in reps if exists(f"rev-r{k}-{arm}")}
+def lab_of(arm, k):
+    alt = f"{A.substitute}-r{k}-{arm}" if A.substitute else None
+    return alt if alt and exists(alt) else f"rev-r{k}-{arm}"
+runs = {(arm, k): load(lab_of(arm, k)) for arm in ARMS for k in reps if exists(lab_of(arm, k))}
+OUT["labels_used"] = sorted(lab_of(arm, k) for arm, k in runs)
 
 # ------------------------------------------------------------------ Bagian 1: log run
 def run_stats(res):
@@ -198,13 +211,29 @@ if os.path.exists(adj0f):
     OUT["adjudication_original"]["table_iii_majority_plus_adjudication"] = {c: {m: f"{v[m]}/17" for m in ("pre_registered", "correct_oracle", "all_criteria")} for c, v in sorted(tab.items())}
 
 keyf = os.path.join(REV, "KEY-jangan-dibagikan.json")
-codes = sorted(m.group(1) for f in (os.listdir(os.path.join(REV, "ratings")) if os.path.isdir(os.path.join(REV, "ratings")) else [])
-               for m in [re.match(r"^step-ratings-(N\d)\.csv$", f)] if m)
-if os.path.exists(keyf) and len(codes) >= 3:
-    key = json.load(open(keyf))
-    ST = {c: read(os.path.join(REV, "ratings", f"step-ratings-{c}.csv")) for c in codes}
-    SR = {c: read(os.path.join(REV, "ratings", f"scenario-ratings-{c}.csv")) for c in codes}
-    FR = {c: read(os.path.join(REV, "ratings", f"fault-ratings-{c}.csv")) for c in codes if os.path.exists(os.path.join(REV, "ratings", f"fault-ratings-{c}.csv"))}
+def merged(kind, c):
+    """Gabungan baris penilaian kode c dari semua batch."""
+    out = {}
+    for d in (REV1, REV, REVF):
+        p = os.path.join(d, "ratings", f"{kind}-ratings-{c}.csv")
+        if os.path.exists(p): out.update(read(p))
+    return out
+codes = sorted({m.group(1) for d in (REV1, REV) if os.path.isdir(os.path.join(d, "ratings")) for f in os.listdir(os.path.join(d, "ratings"))
+                for m in [re.match(r"^step-ratings-(N\d)\.csv$", f)] if m})
+key = json.load(open(keyf)) if os.path.exists(keyf) else None
+missing = {}
+if key:
+    for c in codes:
+        n = sum(i["itemId"] not in merged("step", c) for i in key["steps"]) + sum(i["itemId"] not in merged("scenario", c) for i in key["scenarios"])
+        if n: missing[c] = n
+if key and len(codes) >= 3 and not missing:
+    ST = {c: merged("step", c) for c in codes}
+    SR = {c: merged("scenario", c) for c in codes}
+    SCODES = A.scenario_raters.split(",") if A.scenario_raters else codes
+    fkeyf = os.path.join(REVF, "KEY-jangan-dibagikan.json")
+    key["faultCandidates"] = json.load(open(fkeyf))["faultCandidates"] if os.path.exists(fkeyf) else key.get("faultCandidates", [])
+    FR = {c: merged("fault", c) for c in codes}
+    FR = {c: v for c, v in FR.items() if v}
     adjf = os.path.join(REV, "adjudication-new.csv")
     ADJ = read(adjf) if os.path.exists(adjf) else {}
     col = lambda T, iid, c: (T[iid][c] or "").strip().lower() if iid in T else ""
@@ -219,7 +248,7 @@ if os.path.exists(keyf) and len(codes) >= 3:
         if not it: return None
         if adjudicated and it["itemId"] in ADJ and ADJ[it["itemId"]].get("covered_criteria_numbers", "").strip() != "":
             return sorted(int(x) for x in re.split(r"[,\s]+", ADJ[it["itemId"]]["covered_criteria_numbers"].strip()) if x.isdigit())
-        sets = [set(int(x) for x in re.split(r"[,\s]+", col(SR[c], it["itemId"], "covered_criteria_numbers")) if x.isdigit()) for c in codes]
+        sets = [set(int(x) for x in re.split(r"[,\s]+", col(SR[c], it["itemId"], "covered_criteria_numbers")) if x.isdigit()) for c in SCODES]
         return [j + 1 for j in range(it["nCriteria"]) if sum(j + 1 in z for z in sets) >= 2]
 
     def endpoints(lab, r, adjudicated=False):
@@ -239,14 +268,14 @@ if os.path.exists(keyf) and len(codes) >= 3:
         pre = rel == "2"
         return dict(pre_registered=pre, correct_oracle=bool(pre and cor == "yes"), all_criteria=False)
 
-    P2 = {"raters": codes, "arms": {}, "comparisons": {}}
+    P2 = {"raters": codes, "scenario_raters": SCODES, "arms": {}, "comparisons": {}}
     for arm in ARMS:
         ks = [k for k in reps if (arm, k) in runs]
         if not ks: continue
         a = {"auto_accepted_steps": 0, "auto_accepted_judged": 0, "auto_accepted_not_accept": 0, "escalations": 0}
         ep = collections.Counter(); epa = collections.Counter(); n = 0
         for k in ks:
-            lab = f"rev-r{k}-{arm}"
+            lab = lab_of(arm, k)
             for r in runs[(arm, k)]:
                 for i, s in enumerate(r["trace"], 1):
                     if s["gate"] == "auto":
@@ -262,11 +291,11 @@ if os.path.exists(keyf) and len(codes) >= 3:
         if arm == "R-CHECK":
             agree = collections.Counter()
             for k in ks:
-                lab = f"rev-r{k}-{arm}"
+                lab = lab_of(arm, k)
                 for r in runs[(arm, k)]:
                     for chk in r.get("checks") or []:
                         it = scen_of.get((lab, r["id"]))
-                        full = maj([col(SR[c], it["itemId"], "overall_full_partial_none") for c in codes]) if it else None
+                        full = maj([col(SR[c], it["itemId"], "overall_full_partial_none") for c in SCODES]) if it else None
                         agree[(bool(chk["covered"]), full)] += 1
             a["completion_check_vs_raters"] = {f"check_covered={c}|raters_overall={f}": v for (c, f), v in sorted(agree.items(), key=str)}
         P2["arms"][arm] = a
@@ -276,7 +305,7 @@ if os.path.exists(keyf) and len(codes) >= 3:
         out = collections.defaultdict(dict)
         for k in reps:
             if (arm, k) not in runs: continue
-            lab = f"rev-r{k}-{arm}"
+            lab = lab_of(arm, k)
             for r in runs[(arm, k)]:
                 if r.get("infraError"): continue
                 if metric == "auto_errors":
@@ -342,18 +371,19 @@ if os.path.exists(keyf) and len(codes) >= 3:
     auto8 = [it for it in j8 if any(o["prefix"].startswith("abl8b") and o["gate"] == "auto" for o in it["occurrences"])]
     P2["8B"] = dict(unique_steps=len(s8), judged=len(j8), accept=f"{sum(sdec[i['itemId']] == 'accept' for i in j8)}/{len(j8)}",
                     auto_accepted_not_accept=f"{sum(sdec[i['itemId']] != 'accept' for i in auto8)}/{len(auto8)}")
-    rev_labels = [f"rev-r{k}-{arm}" for arm in ARMS for k in reps if (arm, k) in runs]
+    rev_labels = sorted({l for arm in ARMS for k in reps for l in (f"rev-r{k}-{arm}", f"revb-r{k}-{arm}") if exists(l)})
     n_sc, n_st = disputed_sets(key["steps"], key["scenarios"], ST, SR, codes, rev_labels, load, occ)
-    nsheet_sc = read(os.path.join(REV, "paket", "scenario-sheet.csv")); nsheet_st = read(os.path.join(REV, "paket", "step-sheet.csv"))
+    sheet = lambda n: {**read(os.path.join(REV1, "paket", n)), **read(os.path.join(REV, "paket", n))}
+    nsheet_sc = sheet("scenario-sheet.csv"); nsheet_st = sheet("step-sheet.csv")
     rows = [[i, "scenario", nsheet_sc[i]["goal"], nsheet_sc[i]["acceptance_criteria"], nsheet_sc[i]["asserted_steps"],
              anon([SR[c][i]["covered_criteria_numbers"] for c in codes], i), "", "", "", ""] for i in n_sc]
     rows += [[i, "step", nsheet_st[i]["goal"], nsheet_st[i]["acceptance_criteria"], nsheet_st[i]["proposed_step"],
               anon([f"relevance {ST[c][i]['R1_relevance_0_1_2']}, correct {ST[c][i]['R2_correct_yes_no_unsure']}" for c in codes], i), "", "", "", ""] for i in n_st]
-    write_csv_once(os.path.join(REV, "adjudication-sheet-new.csv"), ADJ_HEADER, rows)
+    if not SUFFIX: write_csv_once(os.path.join(REV, "adjudication-sheet-new.csv"), ADJ_HEADER, rows)
     P2["adjudication_new_set"] = {"scenario_items": n_sc, "step_items": n_st}
     OUT["part2_ratings"] = P2
 else:
-    OUT["part2_ratings"] = f"belum ada: butuh {keyf} dan >= 3 berkas step-ratings-N*.csv (ada: {codes})"
+    OUT["part2_ratings"] = f"belum lengkap: butuh KEY batch 2 dan >= 3 penilai yang menilai semua item (penilai: {codes}; item belum dinilai: {missing or 'semua batch 2'})"
 
 json.dump(OUT, open(OUTF, "w"), indent=1, ensure_ascii=False, default=lambda o: dict(o) if isinstance(o, collections.Counter) else str(o))
 print(json.dumps(OUT, indent=1, ensure_ascii=False, default=str)[:6000])
