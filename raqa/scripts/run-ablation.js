@@ -18,7 +18,7 @@ const path = require('path');
 const { CONFIGS, resolveEnv } = require('./ablation-configs');
 
 function parseArgs(argv) {
-  const a = { ids: null, only: null, configs: null, maxSteps: 8, repeatA0: 0, prefix: 'abl', phase: 'ablation', rep: 0 };
+  const a = { ids: null, only: null, configs: null, maxSteps: 8, repeatA0: 0, prefix: 'abl', phase: 'ablation', rep: 0, resume: false };
   for (let i = 0; i < argv.length; i += 1) {
     if (argv[i] === '--ids') a.ids = argv[++i];
     else if (argv[i] === '--only') a.only = argv[++i];
@@ -28,6 +28,7 @@ function parseArgs(argv) {
     else if (argv[i] === '--prefix') a.prefix = argv[++i];
     else if (argv[i] === '--phase') a.phase = argv[++i];
     else if (argv[i] === '--rep') a.rep = Number(argv[++i]);
+    else if (argv[i] === '--resume') a.resume = true;
     else throw new Error(`Flag tidak dikenal: ${argv[i]}`);
   }
   if (!a.ids) throw new Error('Wajib --ids (daftar skenario) atau --ids prereg (baca scenarios/prereg-ablation.json).');
@@ -60,6 +61,23 @@ for (let r = 1; r <= args.repeatA0; r += 1) {
   runs.push({ cfg: a0, label: `${args.prefix}-A0-rep${r}`, rep: r + 1 });
 }
 const runsDir = path.join(__dirname, '..', 'runs');
+// --resume: run yang lengkap (results.json dan summary.json ada) dilewati dan tidak diulang; folder run yang terputus
+// di tengah dipindahkan ke runs/_terputus/ (tidak dihapus), lalu run itu dijalankan dari awal.
+const interrupted = [];
+if (args.resume) {
+  const complete = ({ label }) => ['results.json', 'summary.json'].every((f) => fs.existsSync(path.join(runsDir, label, f)));
+  const skipped = runs.filter(complete).map((r) => r.label);
+  runs.splice(0, runs.length, ...runs.filter((r) => !complete(r)));
+  for (const { label } of runs) {
+    if (!fs.existsSync(path.join(runsDir, label))) continue;
+    const target = path.join(runsDir, '_terputus', `${label}-${new Date().toISOString().replace(/[:.]/g, '')}`);
+    fs.mkdirSync(path.dirname(target), { recursive: true });
+    fs.renameSync(path.join(runsDir, label), target);
+    interrupted.push(label);
+  }
+  console.log(`Lanjutan: ${skipped.length} run sudah lengkap (dilewati), ${interrupted.length} terputus (diulang dari awal), ${runs.length} akan dijalankan.`);
+}
+const stopFile = path.join(runsDir, `${args.prefix}.STOP`);
 const existing = runs.filter(({ label }) => fs.existsSync(path.join(runsDir, label)));
 if (existing.length) {
   throw new Error(`Folder run sudah ada (tidak ditimpa): ${existing.map((r) => r.label).join(', ')}. Pakai --prefix baru atau --configs untuk melanjutkan yang belum.`);
@@ -73,6 +91,7 @@ const manifestFile = path.join(runsDir, `${args.prefix}-manifest.json`);
 // Detail reprodusibilitas (reviewer #14): versi Ollama dan digest model yang benar-benar dipakai.
 const esc = (x) => x.replace(/[.:]/g, '\\$&');
 const envInfo = {
+  ollamaBaseUrl: process.env.OLLAMA_BASE_URL || null, ollamaNumParallel: process.env.RAQA_OLLAMA_NUM_PARALLEL || null,
   ollamaVersion: tryExec('ollama --version'),
   ollamaModel: tryExec(`ollama list | grep -E "^${esc(model)}\\s"`),
   embedModel: tryExec(`ollama list | grep -E "^${esc(process.env.RAQA_EMBED_MODEL || 'nomic-embed-text')}"`),
@@ -81,7 +100,7 @@ const envInfo = {
   llmTimeoutMs: process.env.RAQA_LLM_TIMEOUT_MS || null, appCommit: process.env.RAQA_APP_COMMIT || null,
   fault: process.env.RAQA_FAULT_ID || null,
 };
-const session = { startedAt: new Date().toISOString(), commit, workingTreeDirty: dirty ? dirty.split('\n').length : 0, env: envInfo };
+const session = { startedAt: new Date().toISOString(), commit, workingTreeDirty: dirty ? dirty.split('\n').length : 0, env: envInfo, restartedInterrupted: interrupted };
 // Bila sesi sebelumnya terputus, manifest lama dilanjutkan (sesi baru ditambahkan ke "sessions"), bukan ditimpa.
 const previous = fs.existsSync(manifestFile) ? JSON.parse(fs.readFileSync(manifestFile, 'utf8')) : null;
 const manifest = previous
@@ -89,6 +108,8 @@ const manifest = previous
   : { startedAt: session.startedAt, phase: args.phase, ids: args.ids.split(','), maxSteps: args.maxSteps, rep: args.rep, sessions: [session], runs: [] };
 
 for (const { cfg, label, rep } of runs) {
+  // Berhenti rapi di antara dua run: buat berkas runs/<prefix>.STOP; lanjutkan nanti dengan --resume.
+  if (fs.existsSync(stopFile)) { console.log(`\nDihentikan atas permintaan sebelum ${label}. Lanjutkan dengan --resume.`); process.exit(3); }
   const memDir = fs.mkdtempSync(path.join(os.tmpdir(), `raqa-mem-${label}-`)); // memori kosong per konfigurasi
   const cli = ['scripts/run-scenarios.js', '--label', label, '--ids', args.ids, '--max-steps', String(args.maxSteps),
     '--memory-dir', memDir, '--no-persist', '--reviewer', 'stub', '--screenshots'];
