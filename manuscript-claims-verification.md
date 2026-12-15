@@ -1,7 +1,6 @@
 # Verifikasi klaim naskah JUITA terhadap data di repo
 
-> **Versi revisi (Desember 2026).** Naskah revisi berjudul *"When Completion Is Not Test Adequacy: An LLM Web Testing
-> Agent and Its Escalation Gate"*. Klaim baru dan penomoran tabelnya ada di bagian "Naskah revisi (Desember 2026)" di
+> **Versi revisi (Desember 2026).** Judul final naskah revisi ditentukan penulis dan tidak dicatat di sini. Klaim baru dan penomoran tabelnya ada di bagian "Naskah revisi (Desember 2026)" di
 > akhir berkas ini. Bagian-bagian di bawah memakai penomoran tabel versi Oktober 2026; angkanya tetap berlaku.
 
 Naskah: **"Offline Human Review Reveals Overstated Success and Confidence Signals in an LLM Web Testing Agent"**
