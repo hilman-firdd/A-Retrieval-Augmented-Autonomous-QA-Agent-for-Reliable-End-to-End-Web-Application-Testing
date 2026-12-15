@@ -1,0 +1,3 @@
+code,file_name,sha256,received_at,imported_at,empty_cells_pct,status,consent,decl_worked_alone,decl_no_discussion,decl_no_other_files
+N1,Penilaian-N1.xlsx,949762424a92fccc5c505de147d101aa9b1856dcedd77d23ce69125e98f74cf2,2026-12-15T11:32,2026-12-15T11:32:27,0.0,complete,ya,ya,ya,ya
+N2,Penilaian-N2.xlsx,8524c193c87d4c59daf5e9d2d96e13ecd5ea195d6d148e19144b50c2e3933dc8,2026-12-15T11:32,2026-12-15T11:32:27,0.0,complete,ya,ya,ya,ya

@@ -1,0 +1,51 @@
+{
+  "label": "rev-r3-R-CHECK",
+  "retrieval": true,
+  "sources": [
+    "catalog",
+    "traces",
+    "defects",
+    "qa_docs",
+    "verdicts"
+  ],
+  "retrievers": [
+    "bm25",
+    "dense"
+  ],
+  "corpus": {
+    "catalog": 31,
+    "baseline-runs": 101,
+    "readme": 6
+  },
+  "reviewer": "stub",
+  "persistMemory": false,
+  "memoryDir": "/var/folders/cn/wjs9rhzd4fs4nms594v411v40000gn/T/raqa-mem-rev-r3-R-CHECK-t3mNjr",
+  "auditSeed": 1,
+  "auditRate": 0.05,
+  "tau": 0.8,
+  "seed": 42,
+  "maxSteps": 8,
+  "model": "qwen3:4b",
+  "llmTimeoutMs": 300000,
+  "gateMode": "full",
+  "gateRandomRate": null,
+  "gateRandomSeed": null,
+  "stopRule": "check",
+  "noRetrievalNeutral": false,
+  "stopReasons": {
+    "infra": 7,
+    "stagnation": 2,
+    "rejected": 8
+  },
+  "scenarios": 17,
+  "done": 0,
+  "verdicts": {
+    "INCOMPLETE": 17
+  },
+  "tsrPct": 0,
+  "harPct": 0,
+  "totalSteps": 17,
+  "escalations": 9,
+  "compiledCount": 0,
+  "generatedAt": "2026-12-14T05:57:28.090Z"
+}

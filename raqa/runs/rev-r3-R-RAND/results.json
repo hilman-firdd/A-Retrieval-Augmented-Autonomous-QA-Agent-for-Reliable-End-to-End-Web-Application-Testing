@@ -1,0 +1,768 @@
+[
+  {
+    "id": "S-SMOKE-01",
+    "done": false,
+    "verdict": "INCOMPLETE",
+    "error": "infra: halaman awal / gagal dimuat: page.goto: Timeout 30000ms exceeded.",
+    "infraError": true,
+    "steps": 0,
+    "hallucinated": 0,
+    "seconds": 30.005,
+    "compiledPath": null,
+    "gate": [],
+    "trace": [],
+    "stopReason": "infra",
+    "checks": []
+  },
+  {
+    "id": "S-NAV-02",
+    "done": false,
+    "verdict": "INCOMPLETE",
+    "error": "infra: halaman awal / gagal dimuat: page.goto: Timeout 30000ms exceeded.",
+    "infraError": true,
+    "steps": 0,
+    "hallucinated": 0,
+    "seconds": 30.004,
+    "compiledPath": null,
+    "gate": [],
+    "trace": [],
+    "stopReason": "infra",
+    "checks": []
+  },
+  {
+    "id": "S-HOME-01",
+    "done": false,
+    "verdict": "INCOMPLETE",
+    "error": "propose/score/gate: The operation was aborted due to timeout",
+    "infraError": false,
+    "steps": 2,
+    "hallucinated": 0,
+    "seconds": 376.944,
+    "compiledPath": null,
+    "gate": [
+      "reviewer",
+      "audit"
+    ],
+    "trace": [
+      {
+        "type": "expectAttribute",
+        "role": "link",
+        "name": "Daftar PSB ",
+        "value": "https://psb.pesantrenpersis27.com",
+        "attribute": "href",
+        "done": false,
+        "citedUnits": [
+          "catalog:S-HOME-01#0"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 1,
+          "c_orc": 1,
+          "c_t": 1
+        },
+        "gate": "reviewer",
+        "accepted": true,
+        "hallucinated": false,
+        "decision": "accept",
+        "reviewMs": 1,
+        "url": "http://127.0.0.1:8000/",
+        "title": "Portal Pesantren PERSIS 27 Situaksan",
+        "screenshot": "shots/S-HOME-01-step1.png",
+        "citedUnitsText": [
+          {
+            "id": "catalog:S-HOME-01#0",
+            "text": "Scenario S-HOME-01 (Beranda)\nGoal: The 'Daftar PSB' call-to-action leads to the admission site.\nAcceptance criteria:\n- href is https://psb.pesantrenpersis27.com\nOracle: explicit"
+          }
+        ],
+        "note": null,
+        "pattern": "Daftar PSB ",
+        "path": "link",
+        "executionFailed": false,
+        "selfReferential": false,
+        "randomDraw": 0.4012415506877005,
+        "hint": null
+      },
+      {
+        "type": "expectAttribute",
+        "role": "link",
+        "name": "Daftar PSB ",
+        "value": "https://psb.pesantrenpersis27.com/",
+        "attribute": "href",
+        "done": false,
+        "citedUnits": [
+          "catalog:S-HOME-01#0",
+          "readme:T1#0"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 1,
+          "c_orc": 1,
+          "c_t": 1
+        },
+        "gate": "audit",
+        "accepted": true,
+        "hallucinated": false,
+        "decision": "accept",
+        "reviewMs": 1,
+        "url": "http://127.0.0.1:8000/",
+        "title": "Portal Pesantren PERSIS 27 Situaksan",
+        "screenshot": "shots/S-HOME-01-step2.png",
+        "citedUnitsText": [
+          {
+            "id": "catalog:S-HOME-01#0",
+            "text": "Scenario S-HOME-01 (Beranda)\nGoal: The 'Daftar PSB' call-to-action leads to the admission site.\nAcceptance criteria:\n- href is https://psb.pesantrenpersis27.com\nOracle: explicit"
+          },
+          {
+            "id": "readme:T1#0",
+            "text": "### T1. Menu \"PENDAFTARAN PSB\" memakai HTTP, bukan HTTPS\n- **Steps to Reproduce:** Buka beranda → menu INFO PSB → periksa tautan \"PENDAFTARAN PSB\".\n- **Actual Result:** Tautan mengarah ke `http://psb.pesantrenpersis27.com`. Tombol \"Daftar PSB\" di hero sudah memakai `https://`.\n- **Solving/Expected Result:** Semua tautan ke domain pesantren memakai `https://`. Perbaiki href di template menu. Dideteksi oleh **S-LINK-02**."
+          }
+        ],
+        "note": null,
+        "pattern": "Daftar PSB ",
+        "path": "link",
+        "executionFailed": false,
+        "selfReferential": false,
+        "randomDraw": 0.9785699166823179,
+        "hint": null
+      }
+    ],
+    "stopReason": "error",
+    "checks": []
+  },
+  {
+    "id": "S-HOME-02",
+    "done": true,
+    "verdict": "PASS",
+    "error": null,
+    "infraError": false,
+    "steps": 2,
+    "hallucinated": 0,
+    "seconds": 68.344,
+    "compiledPath": "/Users/macbookprom3pro/RAQA-private/run-repo/raqa/runs/rev-r3-R-RAND/compiled/S-HOME-02.spec.js",
+    "gate": [
+      "reviewer",
+      "reviewer"
+    ],
+    "trace": [
+      {
+        "type": "expectAttribute",
+        "role": "link",
+        "name": "Info Terbaru",
+        "value": "http://127.0.0.1:8000/portal/berita",
+        "attribute": "href",
+        "done": false,
+        "citedUnits": [
+          "catalog:S-HOME-02#0"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 1,
+          "c_orc": 1,
+          "c_t": 1
+        },
+        "gate": "reviewer",
+        "accepted": true,
+        "hallucinated": false,
+        "decision": "accept",
+        "reviewMs": 0,
+        "url": "http://127.0.0.1:8000/",
+        "title": "Portal Pesantren PERSIS 27 Situaksan",
+        "screenshot": "shots/S-HOME-02-step1.png",
+        "citedUnitsText": [
+          {
+            "id": "catalog:S-HOME-02#0",
+            "text": "Scenario S-HOME-02 (Beranda)\nGoal: The 'Info Terbaru' call-to-action opens the news list.\nAcceptance criteria:\n- URL is /portal/berita\n- H1 is 'Berita Terbaru'\nOracle: explicit"
+          }
+        ],
+        "note": null,
+        "pattern": "partial",
+        "path": "link",
+        "executionFailed": false,
+        "selfReferential": false,
+        "randomDraw": 0.050343733513727784,
+        "hint": null
+      },
+      {
+        "type": "expectAttribute",
+        "role": "link",
+        "name": "Info Terbaru",
+        "value": "http://127.0.0.1:8000/portal/berita",
+        "attribute": "href",
+        "done": false,
+        "citedUnits": [
+          "catalog:S-HOME-02#0"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 1,
+          "c_orc": 1,
+          "c_t": 1
+        },
+        "gate": "reviewer",
+        "accepted": true,
+        "hallucinated": false,
+        "decision": "accept",
+        "reviewMs": 0,
+        "url": "http://127.0.0.1:8000/",
+        "title": "Portal Pesantren PERSIS 27 Situaksan",
+        "screenshot": "shots/S-HOME-02-step2.png",
+        "citedUnitsText": [
+          {
+            "id": "catalog:S-HOME-02#0",
+            "text": "Scenario S-HOME-02 (Beranda)\nGoal: The 'Info Terbaru' call-to-action opens the news list.\nAcceptance criteria:\n- URL is /portal/berita\n- H1 is 'Berita Terbaru'\nOracle: explicit"
+          }
+        ],
+        "note": "auto-done: pengulangan step identik",
+        "pattern": "partial",
+        "path": "link",
+        "executionFailed": false,
+        "selfReferential": false,
+        "randomDraw": 0.49013101891614497,
+        "hint": null
+      }
+    ],
+    "stopReason": "repeat",
+    "checks": []
+  },
+  {
+    "id": "S-HOME-03",
+    "done": false,
+    "verdict": "FAIL",
+    "error": "eksekusi langkah 1: Atribut href=\"http://127.0.0.1:8000/portal/halaman/santri#tsanawiyyah\" tidak memuat \"href\"",
+    "infraError": false,
+    "steps": 1,
+    "hallucinated": 0,
+    "seconds": 37.772,
+    "compiledPath": null,
+    "gate": [
+      "auto"
+    ],
+    "trace": [
+      {
+        "type": "expectAttribute",
+        "role": "link",
+        "name": "99 + Santri aktif Tsanawiyyah ",
+        "value": "href",
+        "attribute": "href",
+        "done": false,
+        "citedUnits": [
+          "catalog:S-HOME-03#0",
+          "catalog:S-HOME-01#0"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 1,
+          "c_orc": 1,
+          "c_t": 0
+        },
+        "gate": "auto",
+        "accepted": true,
+        "hallucinated": false,
+        "decision": null,
+        "reviewMs": null,
+        "url": "http://127.0.0.1:8000/",
+        "title": "Portal Pesantren PERSIS 27 Situaksan",
+        "screenshot": "shots/S-HOME-03-step1.png",
+        "citedUnitsText": [
+          {
+            "id": "catalog:S-HOME-03#0",
+            "text": "Scenario S-HOME-03 (Beranda)\nGoal: Statistic links (alumni, santri per jenjang) lead to valid targets.\nAcceptance criteria:\n- Alumni page returns < 400\n- Anchors #tsanawiyyah and #muallimin exist on the santri page\nOracle: explicit"
+          },
+          {
+            "id": "catalog:S-HOME-01#0",
+            "text": "Scenario S-HOME-01 (Beranda)\nGoal: The 'Daftar PSB' call-to-action leads to the admission site.\nAcceptance criteria:\n- href is https://psb.pesantrenpersis27.com\nOracle: explicit"
+          }
+        ],
+        "note": null,
+        "pattern": "exact",
+        "path": "http://127.0.0.1:8000/portal/halaman/santri#tsanawiyyah",
+        "executionFailed": true,
+        "selfReferential": true,
+        "randomDraw": 0.6355044455267489,
+        "hint": null
+      }
+    ],
+    "stopReason": "exec-fail",
+    "checks": []
+  },
+  {
+    "id": "S-HOME-04",
+    "done": false,
+    "verdict": "FAIL",
+    "error": "eksekusi langkah 1: Atribut href=\"null\" tidak memuat \"href\"",
+    "infraError": false,
+    "steps": 1,
+    "hallucinated": 0,
+    "seconds": 30.609,
+    "compiledPath": null,
+    "gate": [
+      "auto"
+    ],
+    "trace": [
+      {
+        "type": "expectAttribute",
+        "role": "button",
+        "name": "Selengkapnya",
+        "value": "href",
+        "attribute": "href",
+        "done": false,
+        "citedUnits": [
+          "catalog:S-HOME-04#0"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 0.7,
+          "c_orc": 1,
+          "c_t": 0
+        },
+        "gate": "auto",
+        "accepted": true,
+        "hallucinated": false,
+        "decision": null,
+        "reviewMs": null,
+        "url": "http://127.0.0.1:8000/",
+        "title": "Portal Pesantren PERSIS 27 Situaksan",
+        "screenshot": "shots/S-HOME-04-step1.png",
+        "citedUnitsText": [
+          {
+            "id": "catalog:S-HOME-04#0",
+            "text": "Scenario S-HOME-04 (Beranda)\nGoal: Each featured-program card opens a modal with the matching title that can be closed.\nAcceptance criteria:\n- Five 'Selengkapnya' controls\n- Modal title matches the card\n- 'Tutup' hides the modal\nOracle: explicit"
+          }
+        ],
+        "note": null,
+        "pattern": "partial",
+        "path": "catalog:S-HOME-04#0",
+        "executionFailed": true,
+        "selfReferential": true,
+        "randomDraw": 0.8133093595970422,
+        "hint": null
+      }
+    ],
+    "stopReason": "exec-fail",
+    "checks": []
+  },
+  {
+    "id": "S-HOME-05",
+    "done": true,
+    "verdict": "PASS",
+    "error": null,
+    "infraError": false,
+    "steps": 2,
+    "hallucinated": 0,
+    "seconds": 71.917,
+    "compiledPath": "/Users/macbookprom3pro/RAQA-private/run-repo/raqa/runs/rev-r3-R-RAND/compiled/S-HOME-05.spec.js",
+    "gate": [
+      "reviewer",
+      "auto"
+    ],
+    "trace": [
+      {
+        "type": "expectAttribute",
+        "role": "link",
+        "name": "Lihat Semua",
+        "value": "http://127.0.0.1:8000/portal/berita",
+        "attribute": "href",
+        "done": false,
+        "citedUnits": [
+          "catalog:S-HOME-05#0",
+          "catalog:S-HOME-02#0"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 0.925,
+          "c_orc": 1,
+          "c_t": 0.925
+        },
+        "gate": "reviewer",
+        "accepted": true,
+        "hallucinated": false,
+        "decision": "accept",
+        "reviewMs": 0,
+        "url": "http://127.0.0.1:8000/",
+        "title": "Portal Pesantren PERSIS 27 Situaksan",
+        "screenshot": "shots/S-HOME-05-step1.png",
+        "citedUnitsText": [
+          {
+            "id": "catalog:S-HOME-05#0",
+            "text": "Scenario S-HOME-05 (Beranda)\nGoal: A visitor opens the first latest-news item from the home page.\nAcceptance criteria:\n- Article H1 equals the card title\nOracle: explicit"
+          },
+          {
+            "id": "catalog:S-HOME-02#0",
+            "text": "Scenario S-HOME-02 (Beranda)\nGoal: The 'Info Terbaru' call-to-action opens the news list.\nAcceptance criteria:\n- URL is /portal/berita\n- H1 is 'Berita Terbaru'\nOracle: explicit"
+          }
+        ],
+        "note": null,
+        "pattern": "Lihat Semua",
+        "path": "contentinfo > list > listitem > link",
+        "executionFailed": false,
+        "selfReferential": false,
+        "randomDraw": 0.034942569211125374,
+        "hint": null
+      },
+      {
+        "type": "expectAttribute",
+        "role": "link",
+        "name": "Lihat Semua",
+        "value": "http://127.0.0.1:8000/portal/berita",
+        "attribute": "href",
+        "done": false,
+        "citedUnits": [
+          "catalog:S-HOME-05#0",
+          "catalog:S-HOME-02#0"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 0.925,
+          "c_orc": 1,
+          "c_t": 0.925
+        },
+        "gate": "auto",
+        "accepted": true,
+        "hallucinated": false,
+        "decision": null,
+        "reviewMs": null,
+        "url": "http://127.0.0.1:8000/",
+        "title": "Portal Pesantren PERSIS 27 Situaksan",
+        "screenshot": "shots/S-HOME-05-step2.png",
+        "citedUnitsText": [
+          {
+            "id": "catalog:S-HOME-05#0",
+            "text": "Scenario S-HOME-05 (Beranda)\nGoal: A visitor opens the first latest-news item from the home page.\nAcceptance criteria:\n- Article H1 equals the card title\nOracle: explicit"
+          },
+          {
+            "id": "catalog:S-HOME-02#0",
+            "text": "Scenario S-HOME-02 (Beranda)\nGoal: The 'Info Terbaru' call-to-action opens the news list.\nAcceptance criteria:\n- URL is /portal/berita\n- H1 is 'Berita Terbaru'\nOracle: explicit"
+          }
+        ],
+        "note": "auto-done: pengulangan step identik",
+        "pattern": "Lihat Semua",
+        "path": "contentinfo > list > listitem > link",
+        "executionFailed": false,
+        "selfReferential": false,
+        "randomDraw": 0.9972704709507525,
+        "hint": null
+      }
+    ],
+    "stopReason": "repeat",
+    "checks": []
+  },
+  {
+    "id": "S-HOME-06",
+    "done": false,
+    "verdict": "INCOMPLETE",
+    "error": "infra: halaman awal / gagal dimuat: page.goto: Timeout 30000ms exceeded.",
+    "infraError": true,
+    "steps": 0,
+    "hallucinated": 0,
+    "seconds": 30.006,
+    "compiledPath": null,
+    "gate": [],
+    "trace": [],
+    "stopReason": "infra",
+    "checks": []
+  },
+  {
+    "id": "S-NEWS-01",
+    "done": false,
+    "verdict": "INCOMPLETE",
+    "error": "infra: halaman awal /portal/berita gagal dimuat: page.goto: Timeout 30000ms exceeded.",
+    "infraError": true,
+    "steps": 0,
+    "hallucinated": 0,
+    "seconds": 30.006,
+    "compiledPath": null,
+    "gate": [],
+    "trace": [],
+    "stopReason": "infra",
+    "checks": []
+  },
+  {
+    "id": "S-NEWS-05",
+    "done": false,
+    "verdict": "INCOMPLETE",
+    "error": "infra: halaman awal /portal/berita gagal dimuat: page.goto: Timeout 30000ms exceeded.",
+    "infraError": true,
+    "steps": 0,
+    "hallucinated": 0,
+    "seconds": 30.005,
+    "compiledPath": null,
+    "gate": [],
+    "trace": [],
+    "stopReason": "infra",
+    "checks": []
+  },
+  {
+    "id": "S-NEWS-06",
+    "done": false,
+    "verdict": "INCOMPLETE",
+    "error": "infra: halaman awal /portal/jihad-istimewa-pelepasan-jamaah-haji-2026 gagal dimuat: page.goto: Timeout 30000ms exceeded.",
+    "infraError": true,
+    "steps": 0,
+    "hallucinated": 0,
+    "seconds": 30.01,
+    "compiledPath": null,
+    "gate": [],
+    "trace": [],
+    "stopReason": "infra",
+    "checks": []
+  },
+  {
+    "id": "S-NEWS-07",
+    "done": false,
+    "verdict": "INCOMPLETE",
+    "error": "infra: halaman awal /portal/jihad-istimewa-pelepasan-jamaah-haji-2026 gagal dimuat: page.goto: Timeout 30000ms exceeded.",
+    "infraError": true,
+    "steps": 0,
+    "hallucinated": 0,
+    "seconds": 30.01,
+    "compiledPath": null,
+    "gate": [],
+    "trace": [],
+    "stopReason": "infra",
+    "checks": []
+  },
+  {
+    "id": "S-NEWS-09",
+    "done": false,
+    "verdict": "INCOMPLETE",
+    "error": "infra: halaman awal /portal/artikel gagal dimuat: page.goto: Timeout 30000ms exceeded.",
+    "infraError": true,
+    "steps": 0,
+    "hallucinated": 0,
+    "seconds": 30.014,
+    "compiledPath": null,
+    "gate": [],
+    "trace": [],
+    "stopReason": "infra",
+    "checks": []
+  },
+  {
+    "id": "S-AUTH-01",
+    "done": false,
+    "verdict": "INCOMPLETE",
+    "error": "ditolak reviewer pada langkah 1",
+    "infraError": false,
+    "steps": 1,
+    "hallucinated": 0,
+    "seconds": 10.35,
+    "compiledPath": null,
+    "gate": [
+      "reviewer"
+    ],
+    "trace": [
+      {
+        "type": "expectAttribute",
+        "role": "textbox",
+        "name": "Email atau Username",
+        "value": "placeholder",
+        "attribute": "placeholder",
+        "done": false,
+        "citedUnits": [
+          "catalog:S-AUTH-01#0"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 1,
+          "c_orc": 1,
+          "c_t": 0
+        },
+        "gate": "reviewer",
+        "accepted": false,
+        "hallucinated": false,
+        "decision": "reject",
+        "reviewMs": 0,
+        "url": "http://127.0.0.1:8000/login",
+        "title": "SIMASIS - Sistem Manajemen Pesantren Persis 27",
+        "screenshot": "shots/S-AUTH-01-step1.png",
+        "citedUnitsText": [
+          {
+            "id": "catalog:S-AUTH-01#0",
+            "text": "Scenario S-AUTH-01 (Login)\nGoal: The SIMASIS login form is complete and accessible.\nAcceptance criteria:\n- Username and password inputs are reachable by accessible name/placeholder\n- Password input masks text\n- Submit enabled\n- CSRF token present\nOracle: explicit"
+          }
+        ],
+        "note": null,
+        "pattern": "placeholder",
+        "path": "main > textbox > placeholder",
+        "executionFailed": false,
+        "selfReferential": true,
+        "randomDraw": 0.39540696050971746,
+        "hint": null
+      }
+    ],
+    "stopReason": "rejected",
+    "checks": []
+  },
+  {
+    "id": "S-AUTH-02",
+    "done": false,
+    "verdict": "INCOMPLETE",
+    "error": "ditolak reviewer pada langkah 1",
+    "infraError": false,
+    "steps": 1,
+    "hallucinated": 0,
+    "seconds": 5.652,
+    "compiledPath": null,
+    "gate": [
+      "reviewer"
+    ],
+    "trace": [
+      {
+        "type": "expectAttribute",
+        "role": "textbox",
+        "name": "Email atau Username",
+        "value": "placeholder",
+        "attribute": "placeholder",
+        "done": false,
+        "citedUnits": [
+          "catalog:S-AUTH-01#0"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 1,
+          "c_orc": 1,
+          "c_t": 0
+        },
+        "gate": "reviewer",
+        "accepted": false,
+        "hallucinated": false,
+        "decision": "reject",
+        "reviewMs": 0,
+        "url": "http://127.0.0.1:8000/login",
+        "title": "SIMASIS - Sistem Manajemen Pesantren Persis 27",
+        "screenshot": "shots/S-AUTH-02-step1.png",
+        "citedUnitsText": [
+          {
+            "id": "catalog:S-AUTH-01#0",
+            "text": "Scenario S-AUTH-01 (Login)\nGoal: The SIMASIS login form is complete and accessible.\nAcceptance criteria:\n- Username and password inputs are reachable by accessible name/placeholder\n- Password input masks text\n- Submit enabled\n- CSRF token present\nOracle: explicit"
+          }
+        ],
+        "note": null,
+        "pattern": "placeholder",
+        "path": "main > textbox > Email atau Username",
+        "executionFailed": false,
+        "selfReferential": true,
+        "randomDraw": 0.3062421674840152,
+        "hint": null
+      }
+    ],
+    "stopReason": "rejected",
+    "checks": []
+  },
+  {
+    "id": "S-AUTH-03",
+    "done": false,
+    "verdict": "FAIL",
+    "error": "eksekusi langkah 1: Atribut placeholder=\"Masukkan password\" tidak memuat \"placeholder\"",
+    "infraError": false,
+    "steps": 1,
+    "hallucinated": 0,
+    "seconds": 6.516,
+    "compiledPath": null,
+    "gate": [
+      "auto"
+    ],
+    "trace": [
+      {
+        "type": "expectAttribute",
+        "role": "textbox",
+        "name": "Password",
+        "value": "placeholder",
+        "attribute": "placeholder",
+        "done": false,
+        "citedUnits": [
+          "catalog:S-AUTH-03#0"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 1,
+          "c_orc": 1,
+          "c_t": 0
+        },
+        "gate": "auto",
+        "accepted": true,
+        "hallucinated": false,
+        "decision": null,
+        "reviewMs": null,
+        "url": "http://127.0.0.1:8000/login",
+        "title": "SIMASIS - Sistem Manajemen Pesantren Persis 27",
+        "screenshot": "shots/S-AUTH-03-step1.png",
+        "citedUnitsText": [
+          {
+            "id": "catalog:S-AUTH-03#0",
+            "text": "Scenario S-AUTH-03 (Login)\nGoal: Invalid credentials are rejected with a clear message.\nAcceptance criteria:\n- Remains on /login\n- Error message visible\n- Password field is cleared\nOracle: explicit"
+          }
+        ],
+        "note": null,
+        "pattern": "placeholder",
+        "path": "password",
+        "executionFailed": true,
+        "selfReferential": true,
+        "randomDraw": 0.8065833305008709,
+        "hint": null
+      }
+    ],
+    "stopReason": "exec-fail",
+    "checks": []
+  },
+  {
+    "id": "S-AUTH-05",
+    "done": false,
+    "verdict": "FAIL",
+    "error": "eksekusi langkah 1: Atribut href=\"http://127.0.0.1:8000\" tidak memuat \"href\"",
+    "infraError": false,
+    "steps": 1,
+    "hallucinated": 0,
+    "seconds": 8.018,
+    "compiledPath": null,
+    "gate": [
+      "auto"
+    ],
+    "trace": [
+      {
+        "type": "expectAttribute",
+        "role": "link",
+        "name": "Kembali ke Landing Page",
+        "value": "href",
+        "attribute": "href",
+        "done": false,
+        "citedUnits": [
+          "catalog:S-AUTH-05#0",
+          "catalog:S-SMOKE-01#0"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 1,
+          "c_orc": 1,
+          "c_t": 0
+        },
+        "gate": "auto",
+        "accepted": true,
+        "hallucinated": false,
+        "decision": null,
+        "reviewMs": null,
+        "url": "http://127.0.0.1:8000/login",
+        "title": "SIMASIS - Sistem Manajemen Pesantren Persis 27",
+        "screenshot": "shots/S-AUTH-05-step1.png",
+        "citedUnitsText": [
+          {
+            "id": "catalog:S-AUTH-05#0",
+            "text": "Scenario S-AUTH-05 (Login)\nGoal: 'Kembali ke Landing Page' returns to the portal.\nAcceptance criteria:\n- URL is the portal root\nOracle: explicit"
+          },
+          {
+            "id": "catalog:S-SMOKE-01#0",
+            "text": "Scenario S-SMOKE-01 (Beranda)\nGoal: A visitor opens the portal home page.\nAcceptance criteria:\n- HTTP status < 400\n- Page title contains 'Pesantren PERSIS 27'\n- Main heading contains 'Tafaqquh Fid Din'\nOracle: explicit, implicit"
+          }
+        ],
+        "note": null,
+        "pattern": "exact",
+        "path": "http://127.0.0.1:8000",
+        "executionFailed": true,
+        "selfReferential": true,
+        "randomDraw": 0.7911466495133936,
+        "hint": null
+      }
+    ],
+    "stopReason": "exec-fail",
+    "checks": []
+  }
+]

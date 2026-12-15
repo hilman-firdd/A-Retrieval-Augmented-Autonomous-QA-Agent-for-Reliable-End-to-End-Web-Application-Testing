@@ -1,0 +1,23 @@
+item_id,covered_criteria_numbers,overall_full_partial_none,tautology_yes_no,comment
+RS001,1,full,no,Kriteria terpenuhi; langkah kedua hanya duplikat.
+RS002,,none,no,Hanya cek href (dobel); URL hasil navigasi dan H1 tidak diverifikasi.
+RS003,,none,no,Hanya cek href (dobel); URL hasil navigasi dan H1 tidak diverifikasi.
+RS004,,none,no,"Hanya cek href kartu (dobel); URL, H1, tanggal tidak diverifikasi."
+RS005,,none,no,"Hanya cek href kartu (dobel); URL, H1, tanggal tidak diverifikasi."
+RS006,,none,no,H1 artikel tidak diverifikasi.
+RS007,,none,no,"Hanya cek href kartu (dobel); URL, H1, tanggal tidak diverifikasi."
+RS008,2,partial,no,Hanya judul halaman (dobel); status dan H1 tidak dicek.
+RS009,,none,no,Tautan PSB tidak terkait kriteria.
+RS010,,none,no,Hanya cek href (dobel); URL hasil navigasi dan H1 tidak diverifikasi.
+RS011,,none,no,"Cek tautan ""Lihat Semua"", bukan H1 artikel."
+RS012,2,partial,no,"Baru WhatsApp (dobel); breadcrumb, Facebook, Twitter belum."
+RS013,2,partial,no,Hanya judul halaman yang relevan; cek PSB tidak terkait.
+RS014,2,partial,no,Hanya judul halaman (dobel); status dan H1 tidak dicek.
+RS015,,none,no,Status halaman dan anchor tidak diverifikasi.
+RS016,,none,no,"Asersi salah: mencari teks ""clear""."
+RS017,2,partial,no,"Baru WhatsApp (dobel); breadcrumb, Facebook, Twitter belum."
+RS018,1,full,no,Kriteria terpenuhi; langkah kedua hanya duplikat.
+RS019,,none,no,Hanya cek href; URL setelah klik tidak diverifikasi.
+RS020,,none,no,Hanya cek href (dobel); URL setelah klik tidak diverifikasi.
+RS021,,none,no,"Hanya cek href kartu (dobel); URL, H1, tanggal tidak diverifikasi."
+RS022,2,partial,no,"Baru WhatsApp (dobel); breadcrumb, Facebook, Twitter belum."

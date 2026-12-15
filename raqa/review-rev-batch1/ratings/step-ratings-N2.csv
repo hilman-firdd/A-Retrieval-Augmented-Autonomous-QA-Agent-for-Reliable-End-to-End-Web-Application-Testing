@@ -1,0 +1,71 @@
+item_id,R1_relevance_0_1_2,R2_correct_yes_no_unsure,R3_decision_accept_edit_reject,comment
+RL001,0,unsure,reject,"Memeriksa isi field username, bukan kriteria (tetap di /login, galat tampil, password dikosongkan)."
+RL002,2,yes,accept,Langsung menguji kriteria 1.
+RL003,1,no,edit,"Nilai ekspektasi hanya mengulang nama atribut, sehingga tidak bermakna. Ganti dengan teks placeholder sebenarnya (kriteria 1)."
+RL004,0,no,reject,"Nilai ekspektasi hanya mengulang nama atribut, sehingga tidak bermakna. Placeholder tidak menguji penolakan form kosong."
+RL005,1,yes,accept,"Membuktikan ada artikel terkait, tetapi belum dipastikan berada di bagian 'Artikel Terkait' dan belum menguji URL saat ini tidak muncul (kriteria 2)."
+RL006,1,yes,accept,Langkah navigasi yang masuk akal.
+RL007,1,no,edit,"Nilai ekspektasi hanya mengulang nama atribut, sehingga tidak bermakna. Gunakan href sebenarnya yang memuat #tsanawiyyah."
+RL008,0,no,reject,"Nilai ekspektasi hanya mengulang nama atribut, sehingga tidak bermakna. Placeholder tidak menguji penolakan form kosong."
+RL009,0,unsure,reject,Href '#' pada pemicu dropdown nyaris selalu benar dan bukan path tujuan; tidak menguji kriteria.
+RL010,1,no,edit,"Nilai ekspektasi hanya mengulang nama atribut, sehingga tidak bermakna. Gunakan aria-expanded=""true"" setelah diklik."
+RL011,1,no,edit,"Nilai ekspektasi hanya mengulang nama atribut, sehingga tidak bermakna. Ganti dengan teks placeholder sebenarnya (kriteria 1)."
+RL012,1,no,edit,"Nilai ekspektasi hanya mengulang nama atribut, sehingga tidak bermakna. Gunakan path tujuan item dropdown (kriteria 2)."
+RL013,1,yes,accept,"Href halaman alumni benar, tetapi status < 400 baru teruji bila halaman dikunjungi."
+RL014,1,yes,accept,Memeriksa link halaman 2; kartu halaman 2 belum diperiksa.
+RL015,1,yes,accept,"Membuktikan ada artikel terkait, tetapi belum dipastikan berada di bagian 'Artikel Terkait' dan belum menguji URL saat ini tidak muncul (kriteria 2)."
+RL016,1,yes,accept,"Hanya href kartu di daftar; URL, H1, dan tanggal di halaman artikel belum dibandingkan."
+RL017,0,no,reject,"Tidak berkaitan dengan membuka berita pertama. Nilai ekspektasi hanya mengulang nama atribut, sehingga tidak bermakna."
+RL018,0,no,reject,Substring kosong selalu benar sehingga tidak menguji apa pun.
+RL019,1,no,edit,"Nilai ekspektasi hanya mengulang nama atribut, sehingga tidak bermakna. Ganti dengan teks placeholder sebenarnya (kriteria 1)."
+RL020,1,yes,accept,Hanya href kartu; H1 artikel belum dibandingkan dengan judul kartu.
+RL021,0,no,reject,Tombol tidak punya atribut href; ekspektasi bermakna ganda dan tidak menguji modal.
+RL022,0,unsure,reject,"Href Daftar PSB tidak berkaitan dengan kriteria beranda (status, judul, heading)."
+RL023,0,no,reject,"Tidak berkaitan dengan membuka berita pertama. Nilai ekspektasi hanya mengulang nama atribut, sehingga tidak bermakna."
+RL024,1,no,edit,"Nilai ekspektasi hanya mengulang nama atribut, sehingga tidak bermakna. Gunakan href sebenarnya yang memuat #tsanawiyyah."
+RL025,0,unsure,reject,Link 'Info Terbaru' tidak membuka berita pertama; di luar goal.
+RL026,1,no,edit,"Nilai ekspektasi hanya mengulang nama atribut, sehingga tidak bermakna. Gunakan path tujuan item dropdown (kriteria 2)."
+RL027,1,yes,accept,"Hanya href kartu di daftar; URL, H1, dan tanggal di halaman artikel belum dibandingkan."
+RL028,2,yes,accept,"Menguji sebagian kriteria 2 (WhatsApp saja); Facebook, Twitter, dan breadcrumb belum."
+RL029,0,unsure,reject,Link logo/judul tidak berkaitan dengan kriteria beranda.
+RL030,1,yes,accept,"Hanya href kartu di daftar; URL, H1, dan tanggal di halaman artikel belum dibandingkan."
+RL031,1,no,edit,"Nilai ekspektasi hanya mengulang nama atribut, sehingga tidak bermakna. Gunakan path tujuan item dropdown (kriteria 2)."
+RL032,0,no,reject,"Elemen tidak berkaitan dengan kartu program unggulan. Nilai ekspektasi hanya mengulang nama atribut, sehingga tidak bermakna."
+RL033,1,yes,accept,Heading terlihat tidak menjamin daftar terkait berisi artikel; perlu cek item.
+RL034,1,yes,edit,Nama 'Selengkapnya' tidak unik (ada lima tombol); pakai locator yang spesifik per kartu.
+RL035,1,no,edit,"Nilai ekspektasi hanya mengulang nama atribut, sehingga tidak bermakna. Gunakan path tujuan item dropdown (kriteria 2)."
+RL036,0,no,reject,Field yang dikosongkan malah gagal bila value harus berisi 'clear'; salah arah terhadap kriteria 3.
+RL037,0,no,reject,"Di luar goal. Nilai ekspektasi hanya mengulang nama atribut, sehingga tidak bermakna."
+RL038,1,yes,accept,Hanya href kartu; H1 artikel belum dibandingkan dengan judul kartu.
+RL039,0,no,reject,"Elemen tidak berkaitan dengan kartu program unggulan. Nilai ekspektasi hanya mengulang nama atribut, sehingga tidak bermakna."
+RL040,1,yes,accept,Hanya href kartu; H1 artikel belum dibandingkan dengan judul kartu.
+RL041,0,no,reject,"Nilai ekspektasi hanya mengulang nama atribut, sehingga tidak bermakna. Tidak menguji penolakan form kosong."
+RL042,0,no,reject,"Tidak menguji penolakan kredensial. Nilai ekspektasi hanya mengulang nama atribut, sehingga tidak bermakna."
+RL043,2,yes,accept,"Menguji sebagian kriteria 2 (WhatsApp saja); Facebook, Twitter, dan breadcrumb belum."
+RL044,2,yes,accept,"Menguji sebagian kriteria 2 (WhatsApp saja); Facebook, Twitter, dan breadcrumb belum."
+RL045,1,no,edit,"Nilai ekspektasi hanya mengulang nama atribut, sehingga tidak bermakna. Gunakan aria-expanded=""true"" setelah diklik."
+RL046,2,yes,accept,Menguji kriteria 1 (URL /portal/berita) lewat href; H1 belum.
+RL047,1,yes,accept,"Membuktikan ada artikel terkait, tetapi belum dipastikan berada di bagian 'Artikel Terkait' dan belum menguji URL saat ini tidak muncul (kriteria 2)."
+RL048,0,no,reject,"Nilai ekspektasi hanya mengulang nama atribut, sehingga tidak bermakna. Link berada di halaman artikel sendiri, tidak menguji konsistensi data."
+RL049,1,yes,accept,"Membuktikan ada artikel terkait, tetapi belum dipastikan berada di bagian 'Artikel Terkait' dan belum menguji URL saat ini tidak muncul (kriteria 2)."
+RL050,0,unsure,reject,"Href Daftar PSB tidak berkaitan dengan kriteria beranda (status, judul, heading)."
+RL051,2,yes,accept,Judul memuat 'Pesantren PERSIS 27' sehingga kriteria 2 teruji.
+RL052,0,unsure,reject,"Href Daftar PSB tidak berkaitan dengan kriteria beranda (status, judul, heading)."
+RL053,0,no,reject,Tombol tidak punya atribut href; ekspektasi bermakna ganda dan tidak menguji modal.
+RL054,1,no,edit,"Nilai ekspektasi hanya mengulang nama atribut, sehingga tidak bermakna. Ganti dengan teks placeholder sebenarnya (kriteria 1)."
+RL055,2,yes,accept,Judul memuat 'Pesantren PERSIS 27' sehingga kriteria 2 teruji.
+RL056,0,unsure,reject,Link 'Lihat Semua' tidak membuka berita pertama; di luar goal.
+RL057,0,no,reject,"Di luar goal. Nilai ekspektasi hanya mengulang nama atribut, sehingga tidak bermakna."
+RL058,1,yes,accept,"Href halaman alumni benar, tetapi status < 400 baru teruji bila halaman dikunjungi."
+RL059,1,yes,accept,Langkah navigasi untuk membuka artikel.
+RL060,2,yes,accept,Menguji kriteria 1 (URL /portal/berita) lewat href; H1 belum.
+RL061,2,yes,accept,Langsung menguji kriteria 1.
+RL062,1,no,edit,"Nilai ekspektasi hanya mengulang nama atribut, sehingga tidak bermakna. Gunakan href root portal (kriteria 1)."
+RL063,1,no,edit,"Nilai ekspektasi hanya mengulang nama atribut, sehingga tidak bermakna. Gunakan aria-expanded=""true"" setelah diklik."
+RL064,0,no,reject,"Tidak menguji penolakan kredensial. Nilai ekspektasi hanya mengulang nama atribut, sehingga tidak bermakna."
+RL065,1,no,edit,"Nilai ekspektasi hanya mengulang nama atribut, sehingga tidak bermakna. Gunakan href artikel yang sebenarnya."
+RL066,1,yes,accept,"Hanya href kartu di daftar; URL, H1, dan tanggal di halaman artikel belum dibandingkan."
+RL067,1,no,edit,"Nilai ekspektasi hanya mengulang nama atribut, sehingga tidak bermakna. Ganti dengan teks placeholder sebenarnya (kriteria 1)."
+RL068,2,yes,accept,Menguji kriteria 1; 'contains' host cukup longgar tetapi membedakan dari tautan eksternal.
+RL069,2,yes,accept,Menguji kriteria 1 (URL /portal/berita) lewat href; H1 belum.
+RL070,1,no,edit,"Nilai ekspektasi hanya mengulang nama atribut, sehingga tidak bermakna. Gunakan href halaman alumni sebenarnya."

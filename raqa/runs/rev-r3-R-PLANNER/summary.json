@@ -1,0 +1,51 @@
+{
+  "label": "rev-r3-R-PLANNER",
+  "retrieval": true,
+  "sources": [
+    "catalog",
+    "traces",
+    "defects",
+    "qa_docs",
+    "verdicts"
+  ],
+  "retrievers": [
+    "bm25",
+    "dense"
+  ],
+  "corpus": {
+    "catalog": 31,
+    "baseline-runs": 101,
+    "readme": 6
+  },
+  "reviewer": "stub",
+  "persistMemory": false,
+  "memoryDir": "/var/folders/cn/wjs9rhzd4fs4nms594v411v40000gn/T/raqa-mem-rev-r3-R-PLANNER-AjJIU1",
+  "auditSeed": 1,
+  "auditRate": 0.05,
+  "tau": 0.8,
+  "seed": 42,
+  "maxSteps": 8,
+  "model": "qwen3:4b",
+  "llmTimeoutMs": 300000,
+  "gateMode": "full",
+  "gateRandomRate": null,
+  "gateRandomSeed": null,
+  "stopRule": "planner",
+  "noRetrievalNeutral": false,
+  "stopReasons": {
+    "infra": 10,
+    "stagnation": 2,
+    "rejected": 5
+  },
+  "scenarios": 17,
+  "done": 0,
+  "verdicts": {
+    "INCOMPLETE": 17
+  },
+  "tsrPct": 0,
+  "harPct": 0,
+  "totalSteps": 11,
+  "escalations": 6,
+  "compiledCount": 0,
+  "generatedAt": "2026-12-14T05:46:07.599Z"
+}

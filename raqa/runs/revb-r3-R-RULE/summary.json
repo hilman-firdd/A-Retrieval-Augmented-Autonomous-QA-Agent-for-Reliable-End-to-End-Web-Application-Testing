@@ -1,0 +1,51 @@
+{
+  "label": "revb-r3-R-RULE",
+  "retrieval": true,
+  "sources": [
+    "catalog",
+    "traces",
+    "defects",
+    "qa_docs",
+    "verdicts"
+  ],
+  "retrievers": [
+    "bm25",
+    "dense"
+  ],
+  "corpus": {
+    "catalog": 31,
+    "baseline-runs": 101,
+    "readme": 6
+  },
+  "reviewer": "stub",
+  "persistMemory": false,
+  "memoryDir": "/var/folders/cn/wjs9rhzd4fs4nms594v411v40000gn/T/raqa-mem-revb-r3-R-RULE-verny3",
+  "auditSeed": 1,
+  "auditRate": 0.05,
+  "tau": 0.8,
+  "seed": 42,
+  "maxSteps": 8,
+  "model": "qwen3:4b",
+  "llmTimeoutMs": 300000,
+  "gateMode": "rule",
+  "gateRandomRate": null,
+  "gateRandomSeed": null,
+  "stopRule": "repeat",
+  "noRetrievalNeutral": false,
+  "stopReasons": {
+    "repeat": 8,
+    "rejected": 9
+  },
+  "scenarios": 17,
+  "done": 8,
+  "verdicts": {
+    "PASS": 8,
+    "INCOMPLETE": 9
+  },
+  "tsrPct": 47.06,
+  "harPct": 0,
+  "totalSteps": 27,
+  "escalations": 11,
+  "compiledCount": 8,
+  "generatedAt": "2026-12-14T07:19:37.968Z"
+}

@@ -1,0 +1,160 @@
+﻿"item_id","goal","acceptance_criteria","page_url","page_title","proposed_step","screenshot","R1_relevance_0_1_2","R2_correct_yes_no_unsure","R3_decision_accept_edit_reject","comment"
+"RL001","Invalid credentials are rejected with a clear message.","1. Remains on /login
+2. Error message visible
+3. Password field is cleared","http://127.0.0.1:8000/login","SIMASIS - Sistem Manajemen Pesantren Persis 27","Check that textbox ""Email atau Username"" has attribute value containing ""email@example.com""","shots/RL001.png","","","",""
+"RL002","The 'Daftar PSB' call-to-action leads to the admission site.","1. href is https://psb.pesantrenpersis27.com","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""Daftar PSB "" has attribute href containing ""https://psb.pesantrenpersis27.com""","shots/RL002.png","","","",""
+"RL003","The SIMASIS login form is complete and accessible.","1. Username and password inputs are reachable by accessible name/placeholder
+2. Password input masks text
+3. Submit enabled
+4. CSRF token present","http://127.0.0.1:8000/login","SIMASIS - Sistem Manajemen Pesantren Persis 27","Check that textbox ""Email atau Username"" has attribute placeholder containing ""placeholder""","shots/RL003.png","","","",""
+"RL004","Submitting an empty login form is rejected.","1. Remains on /login
+2. Browser or server validation shown","http://127.0.0.1:8000/login","SIMASIS - Sistem Manajemen Pesantren Persis 27","Check that textbox ""Email atau Username"" has attribute placeholder containing ""placeholder""","shots/RL004.png","","","",""
+"RL005","Related articles exclude the article being read.","1. Related list is non-empty
+2. Current URL not in related list","http://127.0.0.1:8000/portal/jihad-istimewa-pelepasan-jamaah-haji-2026","JIHAD ISTIMEWA & PELEPASAN JAMA’AH HAJI 2026 - Pesantren Persis 27","Check that link ""SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027"" has attribute href containing ""http://127.0.0.1:8000/portal/silaturahmi-orang-tua-santri-baru-ta-2026-2027""","shots/RL005.png","","","",""
+"RL006","A visitor browses the news list and moves to page 2.","1. Page 1 shows at least one card
+2. Page 2 shows cards not shown on page 1","http://127.0.0.1:8000/portal/berita","Berita Terbaru - Portal Pesantren PERSIS 27","Click link ""2""","shots/RL006.png","","","",""
+"RL007","Statistic links (alumni, santri per jenjang) lead to valid targets.","1. Alumni page returns < 400
+2. Anchors #tsanawiyyah and #muallimin exist on the santri page","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""99 + Santri aktif Tsanawiyyah "" has attribute href containing ""href""","shots/RL007.png","","","",""
+"RL008","Submitting an empty login form is rejected.","1. Remains on /login
+2. Browser or server validation shown","http://127.0.0.1:8000/login","SIMASIS - Sistem Manajemen Pesantren Persis 27","Check that textbox ""Email atau Username"" has attribute placeholder containing ""placeholder""","shots/RL008.png","","","",""
+"RL009","A visitor reaches a page by opening a dropdown menu and clicking an item.","1. Dropdown item becomes visible
+2. URL ends with the item's path
+3. Destination shows a heading","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""SIMASIS"" has attribute href containing ""#""","shots/RL009.png","","","",""
+"RL010","A visitor expands an FAQ question.","1. The corresponding answer is visible","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that button ""Bagaimana syarat masuk PPI 27?"" has attribute aria-expanded containing ""aria-expanded""","shots/RL010.png","","","",""
+"RL011","The SIMASIS login form is complete and accessible.","1. Username and password inputs are reachable by accessible name/placeholder
+2. Password input masks text
+3. Submit enabled
+4. CSRF token present","http://127.0.0.1:8000/login","SIMASIS - Sistem Manajemen Pesantren Persis 27","Check that textbox ""Email atau Username"" has attribute placeholder containing ""placeholder""","shots/RL011.png","","","",""
+"RL012","A visitor reaches a page by opening a dropdown menu and clicking an item.","1. Dropdown item becomes visible
+2. URL ends with the item's path
+3. Destination shows a heading","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""Info PSB"" has attribute href containing ""href""","shots/RL012.png","","","",""
+"RL013","Statistic links (alumni, santri per jenjang) lead to valid targets.","1. Alumni page returns < 400
+2. Anchors #tsanawiyyah and #muallimin exist on the santri page","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""364 + Alumni tersebar di nusantara "" has attribute href containing ""http://127.0.0.1:8000/portal/halaman/alumni""","shots/RL013.png","","","",""
+"RL014","A visitor browses the news list and moves to page 2.","1. Page 1 shows at least one card
+2. Page 2 shows cards not shown on page 1","http://127.0.0.1:8000/portal/berita","Berita Terbaru - Portal Pesantren PERSIS 27","Check that link ""2"" has attribute href containing ""http://127.0.0.1:8000/portal/berita?page=2""","shots/RL014.png","","","",""
+"RL015","Related articles exclude the article being read.","1. Related list is non-empty
+2. Current URL not in related list","http://127.0.0.1:8000/portal/jihad-istimewa-pelepasan-jamaah-haji-2026","JIHAD ISTIMEWA & PELEPASAN JAMA’AH HAJI 2026 - Pesantren Persis 27","Check that link ""SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027"" has attribute href containing ""http://127.0.0.1:8000/portal/silaturahmi-orang-tua-santri-baru-ta-2026-2027""","shots/RL015.png","","","",""
+"RL016","Opening an article from the list shows consistent data.","1. URL equals card href
+2. H1 equals card title
+3. Publication date equals card date","http://127.0.0.1:8000/portal/berita","Berita Terbaru - Portal Pesantren PERSIS 27","Check that link ""SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027"" has attribute href containing ""http://127.0.0.1:8000/portal/silaturahmi-orang-tua-santri-baru-ta-2026-2027""","shots/RL016.png","","","",""
+"RL017","A visitor opens the first latest-news item from the home page.","1. Article H1 equals the card title","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""Lihat Semua"" has attribute href containing ""href""","shots/RL017.png","","","",""
+"RL018","Submitting an empty login form is rejected.","1. Remains on /login
+2. Browser or server validation shown","http://127.0.0.1:8000/login","SIMASIS - Sistem Manajemen Pesantren Persis 27","Check that textbox ""Email atau Username"" has attribute value containing """"","shots/RL018.png","","","",""
+"RL019","The SIMASIS login form is complete and accessible.","1. Username and password inputs are reachable by accessible name/placeholder
+2. Password input masks text
+3. Submit enabled
+4. CSRF token present","http://127.0.0.1:8000/login","SIMASIS - Sistem Manajemen Pesantren Persis 27","Check that textbox ""Email atau Username"" has attribute placeholder containing ""placeholder""","shots/RL019.png","","","",""
+"RL020","A visitor opens a student article from the list.","1. Article H1 equals the card title","http://127.0.0.1:8000/portal/artikel","Artikel Santri - Portal Pesantren PERSIS 27","Check that link ""Menata Amal Shalih dalam Skala Prioritas"" has attribute href containing ""http://127.0.0.1:8000/portal/menata-amal-shalih-dalam-skala-prioritas""","shots/RL020.png","","","",""
+"RL021","Each featured-program card opens a modal with the matching title that can be closed.","1. Five 'Selengkapnya' controls
+2. Modal title matches the card
+3. 'Tutup' hides the modal","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that button ""Selengkapnya"" has attribute href containing ""href""","shots/RL021.png","","","",""
+"RL022","A visitor opens the portal home page.","1. HTTP status < 400
+2. Page title contains 'Pesantren PERSIS 27'
+3. Main heading contains 'Tafaqquh Fid Din'","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""Daftar PSB "" has attribute href containing ""https://psb.pesantrenpersis27.com""","shots/RL022.png","","","",""
+"RL023","A visitor opens the first latest-news item from the home page.","1. Article H1 equals the card title","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""Lihat Semua"" has attribute href containing ""href""","shots/RL023.png","","","",""
+"RL024","Statistic links (alumni, santri per jenjang) lead to valid targets.","1. Alumni page returns < 400
+2. Anchors #tsanawiyyah and #muallimin exist on the santri page","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""99 + Santri aktif Tsanawiyyah"" has attribute href containing ""href""","shots/RL024.png","","","",""
+"RL025","A visitor opens the first latest-news item from the home page.","1. Article H1 equals the card title","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""Info Terbaru"" has attribute href containing ""http://127.0.0.1:8000/portal/berita""","shots/RL025.png","","","",""
+"RL026","A visitor reaches a page by opening a dropdown menu and clicking an item.","1. Dropdown item becomes visible
+2. URL ends with the item's path
+3. Destination shows a heading","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""INFO PSB"" has attribute href containing ""href""","shots/RL026.png","","","",""
+"RL027","Opening an article from the list shows consistent data.","1. URL equals card href
+2. H1 equals card title
+3. Publication date equals card date","http://127.0.0.1:8000/portal/berita","Berita Terbaru - Portal Pesantren PERSIS 27","Check that link ""SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027"" has attribute href containing ""http://127.0.0.1:8000/portal/silaturahmi-orang-tua-santri-baru-ta-2026-2027""","shots/RL027.png","","","",""
+"RL028","Breadcrumb and share links refer to the current article.","1. Breadcrumb has Beranda and Berita
+2. WhatsApp/Facebook/Twitter links contain the article URL","http://127.0.0.1:8000/portal/jihad-istimewa-pelepasan-jamaah-haji-2026","JIHAD ISTIMEWA & PELEPASAN JAMA’AH HAJI 2026 - Pesantren Persis 27","Check that link ""WhatsApp"" has attribute href containing ""https://wa.me/?text=JIHAD+ISTIMEWA+%26+PELEPASAN+JAMA%E2%80%99AH+HAJI+2026+http%3A%2F%2F127.0.0.1%3A8000%2Fportal%2Fjihad-istimewa-pelepasan-jamaah-haji-2026""","shots/RL028.png","","","",""
+"RL029","A visitor opens the portal home page.","1. HTTP status < 400
+2. Page title contains 'Pesantren PERSIS 27'
+3. Main heading contains 'Tafaqquh Fid Din'","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""Portal Pesantren PERSIS 27 Situaksan"" has attribute href containing ""http://127.0.0.1:8000/portal""","shots/RL029.png","","","",""
+"RL030","Opening an article from the list shows consistent data.","1. URL equals card href
+2. H1 equals card title
+3. Publication date equals card date","http://127.0.0.1:8000/portal/berita","Berita Terbaru - Portal Pesantren PERSIS 27","Check that link ""SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027"" has attribute href containing ""http://127.0.0.1:8000/portal/silaturahmi-orang-tua-santri-baru-ta-2026-2027""","shots/RL030.png","","","",""
+"RL031","A visitor reaches a page by opening a dropdown menu and clicking an item.","1. Dropdown item becomes visible
+2. URL ends with the item's path
+3. Destination shows a heading","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""INFO PSB"" has attribute href containing ""href""","shots/RL031.png","","","",""
+"RL032","Each featured-program card opens a modal with the matching title that can be closed.","1. Five 'Selengkapnya' controls
+2. Modal title matches the card
+3. 'Tutup' hides the modal","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""Transaksi Pembelian Tanah 140 m² untuk Perluasan Pesantren PERSIS 27 Situaksan"" has attribute href containing ""href""","shots/RL032.png","","","",""
+"RL033","Related articles exclude the article being read.","1. Related list is non-empty
+2. Current URL not in related list","http://127.0.0.1:8000/portal/jihad-istimewa-pelepasan-jamaah-haji-2026","JIHAD ISTIMEWA & PELEPASAN JAMA’AH HAJI 2026 - Pesantren Persis 27","Check that heading ""Artikel Terkait"" is visible","shots/RL033.png","","","",""
+"RL034","Each featured-program card opens a modal with the matching title that can be closed.","1. Five 'Selengkapnya' controls
+2. Modal title matches the card
+3. 'Tutup' hides the modal","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Click button ""Selengkapnya""","shots/RL034.png","","","",""
+"RL035","A visitor reaches a page by opening a dropdown menu and clicking an item.","1. Dropdown item becomes visible
+2. URL ends with the item's path
+3. Destination shows a heading","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""INFO PSB"" has attribute href containing ""href""","shots/RL035.png","","","",""
+"RL036","Invalid credentials are rejected with a clear message.","1. Remains on /login
+2. Error message visible
+3. Password field is cleared","http://127.0.0.1:8000/login","SIMASIS - Sistem Manajemen Pesantren Persis 27","Check that textbox ""Password"" has attribute value containing ""clear""","shots/RL036.png","","","",""
+"RL037","A visitor opens the first latest-news item from the home page.","1. Article H1 equals the card title","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""Info Terbaru"" has attribute href containing ""href""","shots/RL037.png","","","",""
+"RL038","A visitor opens a student article from the list.","1. Article H1 equals the card title","http://127.0.0.1:8000/portal/artikel","Artikel Santri - Portal Pesantren PERSIS 27","Check that link ""Menata Amal Shalih dalam Skala Prioritas"" has attribute href containing ""http://127.0.0.1:8000/portal/menata-amal-shalih-dalam-skala-prioritas""","shots/RL038.png","","","",""
+"RL039","Each featured-program card opens a modal with the matching title that can be closed.","1. Five 'Selengkapnya' controls
+2. Modal title matches the card
+3. 'Tutup' hides the modal","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""Panduan SIMASIS"" has attribute href containing ""href""","shots/RL039.png","","","",""
+"RL040","A visitor opens a student article from the list.","1. Article H1 equals the card title","http://127.0.0.1:8000/portal/artikel","Artikel Santri - Portal Pesantren PERSIS 27","Check that link ""Menata Amal Shalih dalam Skala Prioritas"" has attribute href containing ""http://127.0.0.1:8000/portal/menata-amal-shalih-dalam-skala-prioritas""","shots/RL040.png","","","",""
+"RL041","Submitting an empty login form is rejected.","1. Remains on /login
+2. Browser or server validation shown","http://127.0.0.1:8000/login","SIMASIS - Sistem Manajemen Pesantren Persis 27","Check that button "" Masuk"" has attribute type containing ""type""","shots/RL041.png","","","",""
+"RL042","Invalid credentials are rejected with a clear message.","1. Remains on /login
+2. Error message visible
+3. Password field is cleared","http://127.0.0.1:8000/login","SIMASIS - Sistem Manajemen Pesantren Persis 27","Check that textbox ""Password"" has attribute placeholder containing ""placeholder""","shots/RL042.png","","","",""
+"RL043","Breadcrumb and share links refer to the current article.","1. Breadcrumb has Beranda and Berita
+2. WhatsApp/Facebook/Twitter links contain the article URL","http://127.0.0.1:8000/portal/jihad-istimewa-pelepasan-jamaah-haji-2026","JIHAD ISTIMEWA & PELEPASAN JAMA’AH HAJI 2026 - Pesantren Persis 27","Check that link ""WhatsApp"" has attribute href containing ""https://wa.me/?text=JIHAD+ISTIMEWA+%26+PELEPASAN+JAMA%E2%80%99AH+HAJI+2026+http%3A%2F%2F127.0.0.1%3A8000%2Fportal%2Fjihad-istimewa-pelepasan-jamaah-haji-2026""","shots/RL043.png","","","",""
+"RL044","Breadcrumb and share links refer to the current article.","1. Breadcrumb has Beranda and Berita
+2. WhatsApp/Facebook/Twitter links contain the article URL","http://127.0.0.1:8000/portal/jihad-istimewa-pelepasan-jamaah-haji-2026","JIHAD ISTIMEWA & PELEPASAN JAMA’AH HAJI 2026 - Pesantren Persis 27","Check that link ""WhatsApp"" has attribute href containing ""https://wa.me/?text=JIHAD+ISTIMEWA+%26+PELEPASAN+JAMA%E2%80%99AH+HAJI+2026+http%3A%2F%2F127.0.0.1%3A8000%2Fportal%2Fjihad-istimewa-pelepasan-jamaah-haji-2026""","shots/RL044.png","","","",""
+"RL045","A visitor expands an FAQ question.","1. The corresponding answer is visible","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that button ""Bagaimana syarat masuk PPI 27?"" has attribute aria-expanded containing ""aria-expanded""","shots/RL045.png","","","",""
+"RL046","The 'Info Terbaru' call-to-action opens the news list.","1. URL is /portal/berita
+2. H1 is 'Berita Terbaru'","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""Info Terbaru"" has attribute href containing ""http://127.0.0.1:8000/portal/berita""","shots/RL046.png","","","",""
+"RL047","Related articles exclude the article being read.","1. Related list is non-empty
+2. Current URL not in related list","http://127.0.0.1:8000/portal/jihad-istimewa-pelepasan-jamaah-haji-2026","JIHAD ISTIMEWA & PELEPASAN JAMA’AH HAJI 2026 - Pesantren Persis 27","Check that link ""SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027"" has attribute href containing ""http://127.0.0.1:8000/portal/silaturahmi-orang-tua-santri-baru-ta-2026-2027""","shots/RL047.png","","","",""
+"RL048","Opening an article from the list shows consistent data.","1. URL equals card href
+2. H1 equals card title
+3. Publication date equals card date","http://127.0.0.1:8000/portal/silaturahmi-orang-tua-santri-baru-ta-2026-2027","SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027 - Pesantren Persis 27","Check that link ""SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027"" has attribute href containing ""href""","shots/RL048.png","","","",""
+"RL049","Related articles exclude the article being read.","1. Related list is non-empty
+2. Current URL not in related list","http://127.0.0.1:8000/portal/jihad-istimewa-pelepasan-jamaah-haji-2026","JIHAD ISTIMEWA & PELEPASAN JAMA’AH HAJI 2026 - Pesantren Persis 27","Check that link ""SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027"" has attribute href containing ""http://127.0.0.1:8000/portal/silaturahmi-orang-tua-santri-baru-ta-2026-2027""","shots/RL049.png","","","",""
+"RL050","A visitor opens the portal home page.","1. HTTP status < 400
+2. Page title contains 'Pesantren PERSIS 27'
+3. Main heading contains 'Tafaqquh Fid Din'","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""Daftar PSB"" has attribute href containing ""https://psb.pesantrenpersis27.com""","shots/RL050.png","","","",""
+"RL051","A visitor opens the portal home page.","1. HTTP status < 400
+2. Page title contains 'Pesantren PERSIS 27'
+3. Main heading contains 'Tafaqquh Fid Din'","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that the page title contains ""Portal Pesantren PERSIS 27 Situaksan""","shots/RL051.png","","","",""
+"RL052","A visitor opens the portal home page.","1. HTTP status < 400
+2. Page title contains 'Pesantren PERSIS 27'
+3. Main heading contains 'Tafaqquh Fid Din'","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""Daftar PSB"" has attribute href containing ""https://psb.pesantrenpersis27.com""","shots/RL052.png","","","",""
+"RL053","Each featured-program card opens a modal with the matching title that can be closed.","1. Five 'Selengkapnya' controls
+2. Modal title matches the card
+3. 'Tutup' hides the modal","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that button ""Selengkapnya"" has attribute href containing ""href""","shots/RL053.png","","","",""
+"RL054","The SIMASIS login form is complete and accessible.","1. Username and password inputs are reachable by accessible name/placeholder
+2. Password input masks text
+3. Submit enabled
+4. CSRF token present","http://127.0.0.1:8000/login","SIMASIS - Sistem Manajemen Pesantren Persis 27","Check that textbox ""Email atau Username"" has attribute placeholder containing ""placeholder""","shots/RL054.png","","","",""
+"RL055","A visitor opens the portal home page.","1. HTTP status < 400
+2. Page title contains 'Pesantren PERSIS 27'
+3. Main heading contains 'Tafaqquh Fid Din'","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that the page title contains ""Portal Pesantren PERSIS 27 Situaksan""","shots/RL055.png","","","",""
+"RL056","A visitor opens the first latest-news item from the home page.","1. Article H1 equals the card title","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""Lihat Semua"" has attribute href containing ""http://127.0.0.1:8000/portal/berita""","shots/RL056.png","","","",""
+"RL057","A visitor opens the first latest-news item from the home page.","1. Article H1 equals the card title","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""Info Terbaru"" has attribute href containing ""href""","shots/RL057.png","","","",""
+"RL058","Statistic links (alumni, santri per jenjang) lead to valid targets.","1. Alumni page returns < 400
+2. Anchors #tsanawiyyah and #muallimin exist on the santri page","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""364 + Alumni tersebar di nusantara "" has attribute href containing ""http://127.0.0.1:8000/portal/halaman/alumni""","shots/RL058.png","","","",""
+"RL059","Opening an article from the list shows consistent data.","1. URL equals card href
+2. H1 equals card title
+3. Publication date equals card date","http://127.0.0.1:8000/portal/berita","Berita Terbaru - Portal Pesantren PERSIS 27","Click link ""SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027""","shots/RL059.png","","","",""
+"RL060","The 'Info Terbaru' call-to-action opens the news list.","1. URL is /portal/berita
+2. H1 is 'Berita Terbaru'","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""Info Terbaru"" has attribute href containing ""http://127.0.0.1:8000/portal/berita""","shots/RL060.png","","","",""
+"RL061","The 'Daftar PSB' call-to-action leads to the admission site.","1. href is https://psb.pesantrenpersis27.com","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""Daftar PSB "" has attribute href containing ""https://psb.pesantrenpersis27.com""","shots/RL061.png","","","",""
+"RL062","'Kembali ke Landing Page' returns to the portal.","1. URL is the portal root","http://127.0.0.1:8000/login","SIMASIS - Sistem Manajemen Pesantren Persis 27","Check that link ""Kembali ke Landing Page"" has attribute href containing ""href""","shots/RL062.png","","","",""
+"RL063","A visitor expands an FAQ question.","1. The corresponding answer is visible","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that button ""Bagaimana syarat masuk PPI 27?"" has attribute aria-expanded containing ""aria-expanded""","shots/RL063.png","","","",""
+"RL064","Invalid credentials are rejected with a clear message.","1. Remains on /login
+2. Error message visible
+3. Password field is cleared","http://127.0.0.1:8000/login","SIMASIS - Sistem Manajemen Pesantren Persis 27","Check that link ""Kembali ke Landing Page"" has attribute href containing ""href""","shots/RL064.png","","","",""
+"RL065","A visitor opens a student article from the list.","1. Article H1 equals the card title","http://127.0.0.1:8000/portal/artikel","Artikel Santri - Portal Pesantren PERSIS 27","Check that link ""Menata Amal Shalih dalam Skala Prioritas"" has attribute href containing ""href""","shots/RL065.png","","","",""
+"RL066","Opening an article from the list shows consistent data.","1. URL equals card href
+2. H1 equals card title
+3. Publication date equals card date","http://127.0.0.1:8000/portal/berita","Berita Terbaru - Portal Pesantren PERSIS 27","Check that link ""SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027"" has attribute href containing ""http://127.0.0.1:8000/portal/silaturahmi-orang-tua-santri-baru-ta-2026-2027""","shots/RL066.png","","","",""
+"RL067","The SIMASIS login form is complete and accessible.","1. Username and password inputs are reachable by accessible name/placeholder
+2. Password input masks text
+3. Submit enabled
+4. CSRF token present","http://127.0.0.1:8000/login","SIMASIS - Sistem Manajemen Pesantren Persis 27","Check that textbox ""Email atau Username"" has attribute placeholder containing ""placeholder""","shots/RL067.png","","","",""
+"RL068","'Kembali ke Landing Page' returns to the portal.","1. URL is the portal root","http://127.0.0.1:8000/login","SIMASIS - Sistem Manajemen Pesantren Persis 27","Check that link ""Kembali ke Landing Page"" has attribute href containing ""http://127.0.0.1:8000""","shots/RL068.png","","","",""
+"RL069","The 'Info Terbaru' call-to-action opens the news list.","1. URL is /portal/berita
+2. H1 is 'Berita Terbaru'","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""Info Terbaru"" has attribute href containing ""http://127.0.0.1:8000/portal/berita""","shots/RL069.png","","","",""
+"RL070","Statistic links (alumni, santri per jenjang) lead to valid targets.","1. Alumni page returns < 400
+2. Anchors #tsanawiyyah and #muallimin exist on the santri page","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""364 + Alumni tersebar di nusantara"" has attribute href containing ""href""","shots/RL070.png","","","",""

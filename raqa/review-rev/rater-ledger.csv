@@ -1,0 +1,4 @@
+code,file_name,sha256,received_at,imported_at,empty_cells_pct,status,consent,decl_worked_alone,decl_no_discussion,decl_no_other_files
+N1,Penilaian-N1.xlsx,cd2c959f0e732edf6848ca3f7e518d0b34a62bf1c58a0218d5345f1144caf5a4,2026-12-15T10:31,2026-12-15T10:31:59,0.0,complete,ya,ya,ya,ya
+N2,Penilaian-N2.xlsx,90b3dbb5d2756a0d340f163531926ada66a99a3758b8b6cf19eaec80c1b86af1,2026-12-15T10:31,2026-12-15T10:31:59,0.0,complete,ya,ya,ya,ya
+N3,Penilaian-N3.xlsx,7613c93ea57af92773c776214350af25623e0a0dd7b8d6c357487ecf6bbd9112,2026-12-15T10:31,2026-12-15T10:31:59,0.0,complete,ya,ya,ya,ya

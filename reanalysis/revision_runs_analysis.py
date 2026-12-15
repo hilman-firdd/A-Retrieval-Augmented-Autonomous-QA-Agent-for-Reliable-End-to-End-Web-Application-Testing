@@ -107,6 +107,13 @@ def maj(vals):
     if not v: return None
     c = collections.Counter(v); b = max(c.values()); t = [k for k in c if c[k] == b]
     return t[0] if len(t) == 1 and b > len(v) / 2 else None
+# Berkas berkode ini tidak dipakai (deviasi 15 Desember 2026).
+EXCLUDED = {"N3": "diisi oleh orang yang sama dengan N1; yang dipakai berkas pertama (N1)"}
+def vote(vals):
+    """Label dari penilai baru: dua penilai harus sama (bukan kosong/unsure); tiga penilai memakai mayoritas."""
+    vals = list(vals)
+    if len(vals) == 2: return vals[0] if vals[0] == vals[1] and vals[0] not in (None, "", "unsure") else None
+    return maj(vals)
 def boot_diff(pairs, B=B, seed=SEED):
     """pairs: {scenario: [(x_full, x_other), ...]} -> selisih rerata (full - other) dan CI bootstrap klaster skenario."""
     sc = sorted(pairs); rng = np.random.default_rng(seed)
@@ -208,6 +215,7 @@ if os.path.exists(adj0f):
                 cor = (AD0[iid]["R2_correct_yes_no_unsure"].strip().lower() if iid in AD0 and AD0[iid]["R2_correct_yes_no_unsure"].strip() else mj("R2_correct_yes_no_unsure")) if iid else None
                 pre = rel == "2"; strict = bool(pre and cor == "yes"); full = False
             t["pre_registered"] += int(pre); t["correct_oracle"] += int(strict); t["all_criteria"] += int(full)
+    OUT["adjudication_original"]["adjudicator"] = "penulis pertama (tidak independen)"
     OUT["adjudication_original"]["table_iii_majority_plus_adjudication"] = {c: {m: f"{v[m]}/17" for m in ("pre_registered", "correct_oracle", "all_criteria")} for c, v in sorted(tab.items())}
 
 keyf = os.path.join(REV, "KEY-jangan-dibagikan.json")
@@ -219,27 +227,29 @@ def merged(kind, c):
         if os.path.exists(p): out.update(read(p))
     return out
 codes = sorted({m.group(1) for d in (REV1, REV) if os.path.isdir(os.path.join(d, "ratings")) for f in os.listdir(os.path.join(d, "ratings"))
-                for m in [re.match(r"^step-ratings-(N\d)\.csv$", f)] if m})
+                for m in [re.match(r"^step-ratings-(N\d)\.csv$", f)] if m and m.group(1) not in EXCLUDED})
 key = json.load(open(keyf)) if os.path.exists(keyf) else None
 missing = {}
 if key:
     for c in codes:
         n = sum(i["itemId"] not in merged("step", c) for i in key["steps"]) + sum(i["itemId"] not in merged("scenario", c) for i in key["scenarios"])
         if n: missing[c] = n
-if key and len(codes) >= 3 and not missing:
+if key and len(codes) >= 2 and not missing:
     ST = {c: merged("step", c) for c in codes}
     SR = {c: merged("scenario", c) for c in codes}
     SCODES = A.scenario_raters.split(",") if A.scenario_raters else codes
+    assert not set(SCODES) & set(EXCLUDED), f"penilai dikeluarkan: {EXCLUDED}"
     fkeyf = os.path.join(REVF, "KEY-jangan-dibagikan.json")
     key["faultCandidates"] = json.load(open(fkeyf))["faultCandidates"] if os.path.exists(fkeyf) else key.get("faultCandidates", [])
     FR = {c: merged("fault", c) for c in codes}
     FR = {c: v for c, v in FR.items() if v}
     adjf = os.path.join(REV, "adjudication-new.csv")
-    ADJ = read(adjf) if os.path.exists(adjf) else {}
+    # Adjudikator yang ada adalah penulis pertama; dengan dua penilai suaranya tidak dipakai.
+    ADJ = read(adjf) if len(codes) >= 3 and os.path.exists(adjf) else {}
     col = lambda T, iid, c: (T[iid][c] or "").strip().lower() if iid in T else ""
-    sdec = {it["itemId"]: maj([col(ST[c], it["itemId"], "R3_decision_accept_edit_reject") for c in codes]) for it in key["steps"]}
-    srel = {it["itemId"]: maj([col(ST[c], it["itemId"], "R1_relevance_0_1_2") for c in codes]) for it in key["steps"]}
-    scor = {it["itemId"]: maj([col(ST[c], it["itemId"], "R2_correct_yes_no_unsure") for c in codes]) for it in key["steps"]}
+    sdec = {it["itemId"]: vote([col(ST[c], it["itemId"], "R3_decision_accept_edit_reject") for c in codes]) for it in key["steps"]}
+    srel = {it["itemId"]: vote([col(ST[c], it["itemId"], "R1_relevance_0_1_2") for c in codes]) for it in key["steps"]}
+    scor = {it["itemId"]: vote([col(ST[c], it["itemId"], "R2_correct_yes_no_unsure") for c in codes]) for it in key["steps"]}
     occ = {(o["label"], it["scenarioId"], o["stepIndex"]): it["itemId"] for it in key["steps"] for o in it["occurrences"]}
     scen_of = {(r["label"], it["scenarioId"]): it for it in key["scenarios"] for r in it["runs"]}
 
@@ -247,7 +257,7 @@ if key and len(codes) >= 3 and not missing:
         it = scen_of.get((lab, sid))
         if not it: return None
         if adjudicated and it["itemId"] in ADJ and ADJ[it["itemId"]].get("covered_criteria_numbers", "").strip() != "":
-            return sorted(int(x) for x in re.split(r"[,\s]+", ADJ[it["itemId"]]["covered_criteria_numbers"].strip()) if x.isdigit())
+            return sorted(int(x) for x in re.split(r"[,\s]+", ADJ[it["itemId"]]["covered_criteria_numbers"].strip()) if x.isdigit() and int(x) > 0)
         sets = [set(int(x) for x in re.split(r"[,\s]+", col(SR[c], it["itemId"], "covered_criteria_numbers")) if x.isdigit()) for c in SCODES]
         return [j + 1 for j in range(it["nCriteria"]) if sum(j + 1 in z for z in sets) >= 2]
 
@@ -268,7 +278,7 @@ if key and len(codes) >= 3 and not missing:
         pre = rel == "2"
         return dict(pre_registered=pre, correct_oracle=bool(pre and cor == "yes"), all_criteria=False)
 
-    P2 = {"raters": codes, "scenario_raters": SCODES, "arms": {}, "comparisons": {}}
+    P2 = {"raters": codes, "excluded_raters": EXCLUDED, "scenario_raters": SCODES, "arms": {}, "comparisons": {}}
     for arm in ARMS:
         ks = [k for k in reps if (arm, k) in runs]
         if not ks: continue
@@ -295,7 +305,7 @@ if key and len(codes) >= 3 and not missing:
                 for r in runs[(arm, k)]:
                     for chk in r.get("checks") or []:
                         it = scen_of.get((lab, r["id"]))
-                        full = maj([col(SR[c], it["itemId"], "overall_full_partial_none") for c in SCODES]) if it else None
+                        full = vote([col(SR[c], it["itemId"], "overall_full_partial_none") for c in SCODES]) if it else None
                         agree[(bool(chk["covered"]), full)] += 1
             a["completion_check_vs_raters"] = {f"check_covered={c}|raters_overall={f}": v for (c, f), v in sorted(agree.items(), key=str)}
         P2["arms"][arm] = a
@@ -324,7 +334,7 @@ if key and len(codes) >= 3 and not missing:
 
     # deteksi fault terkonfirmasi (E1)
     if FR:
-        conf = {it["itemId"]: maj([col(FR[c], it["itemId"], "caused_by_fault_yes_no_unsure") for c in FR]) for it in key["faultCandidates"]}
+        conf = {it["itemId"]: vote([col(FR[c], it["itemId"], "caused_by_fault_yes_no_unsure") for c in FR]) for it in key["faultCandidates"]}
         per = collections.defaultdict(set)
         for it in key["faultCandidates"]:
             if conf[it["itemId"]] == "yes":
@@ -383,7 +393,7 @@ if key and len(codes) >= 3 and not missing:
     P2["adjudication_new_set"] = {"scenario_items": n_sc, "step_items": n_st}
     OUT["part2_ratings"] = P2
 else:
-    OUT["part2_ratings"] = f"belum lengkap: butuh KEY batch 2 dan >= 3 penilai yang menilai semua item (penilai: {codes}; item belum dinilai: {missing or 'semua batch 2'})"
+    OUT["part2_ratings"] = f"belum lengkap: butuh KEY batch 2 dan >= 2 penilai yang menilai semua item (penilai: {codes}; item belum dinilai: {missing or 'semua batch 2'})"
 
 json.dump(OUT, open(OUTF, "w"), indent=1, ensure_ascii=False, default=lambda o: dict(o) if isinstance(o, collections.Counter) else str(o))
 print(json.dumps(OUT, indent=1, ensure_ascii=False, default=str)[:6000])

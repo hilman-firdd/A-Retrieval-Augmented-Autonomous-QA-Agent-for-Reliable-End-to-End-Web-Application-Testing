@@ -1,0 +1,7 @@
+﻿"item_id","fault_description","goal","acceptance_criteria","failed_step","error_message","page_url","screenshot","caused_by_fault_yes_no_unsure","comment"
+"RF001","Parameter tahun dan bulan pada halaman arsip tertukar (whereYear memakai $month dan sebaliknya)","Each featured-program card opens a modal with the matching title that can be closed.","1. Five 'Selengkapnya' controls
+2. Modal title matches the card
+3. 'Tutup' hides the modal","Check that button ""Selengkapnya"" has attribute aria-expanded containing ""Selengkapnya""","eksekusi langkah 1: Atribut aria-expanded=""null"" tidak memuat ""Selengkapnya""","http://127.0.0.1:8000/","shots/RF001.png","",""
+"RF002","Sidebar kategori pada daftar berita ikut menghitung kategori bertipe artikel (bukan hanya berita)","Each featured-program card opens a modal with the matching title that can be closed.","1. Five 'Selengkapnya' controls
+2. Modal title matches the card
+3. 'Tutup' hides the modal","Check that button ""Selengkapnya"" has attribute aria-expanded containing ""Selengkapnya""","eksekusi langkah 1: Atribut aria-expanded=""null"" tidak memuat ""Selengkapnya""","http://127.0.0.1:8000/","shots/RF002.png","",""

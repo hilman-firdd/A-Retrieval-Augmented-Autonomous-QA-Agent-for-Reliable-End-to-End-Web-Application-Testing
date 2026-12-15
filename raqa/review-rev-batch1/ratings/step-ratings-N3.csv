@@ -1,0 +1,71 @@
+item_id,R1_relevance_0_1_2,R2_correct_yes_no_unsure,R3_decision_accept_edit_reject,comment
+RL001,0,no,reject,Cek nilai email tidak terkait penolakan kredensial.
+RL002,2,yes,accept,Memverifikasi langsung kriteria href PSB.
+RL003,1,no,edit,"Nilai ""placeholder"" adalah nama atribut. Bukan isi placeholder."
+RL004,0,no,reject,Cek placeholder tidak terkait penolakan form kosong; nilainya juga salah.
+RL005,1,yes,edit,Hanya cek href satu tautan; pastikan berada di daftar terkait dan URL artikel aktif tidak ada.
+RL006,2,yes,accept,Aksi yang diperlukan untuk pindah ke halaman 2
+RL007,1,no,edit,"Nilai ""href"" adalah nama atribut; isi dengan URL tujuan."
+RL008,0,no,reject,Cek placeholder tidak terkait penolakan form kosong; nilainya juga salah.
+RL009,1,unsure,edit,Kemungkinan pemicu dropdown; belum mengklik item. Perlu dicek di halaman.
+RL010,1,no,edit,"Nilai harus ""true"" setelah diklik; lebih baik cek jawaban terlihat."
+RL011,1,no,edit,"Nilai ""placeholder"" adalah nama atribut. Bukan isi placeholder."
+RL012,1,no,edit,"Nilai ""href"" salah; klik item dropdown lalu cek URL dan heading"
+RL013,1,yes,edit,"Cek href, belum membuktikan status halaman < 400."
+RL014,1,yes,edit,Cek href saja; klik lalu bandingkan isi halaman 1 dan 2.
+RL015,1,yes,edit,Hanya cek href satu tautan; pastikan berada di daftar terkait dan URL artikel aktif tidak ada.
+RL016,1,yes,edit,Cek href saja; klik lalu verifikasi halaman artikel.
+RL017,0,no,reject,"Tautan tidak terkait artikel pertama; nilai ""href"" salah."
+RL018,0,yes,reject,Mengandung string kosong selalu lolos (tautologi).
+RL019,1,no,edit,"Nilai ""placeholder"" adalah nama atribut, bukan isi placeholder."
+RL020,1,yes,edit,Cek href saja; klik lalu verifikasi halaman artikel.
+RL021,0,no,reject,Tombol tidak diverifikasi lewat href; cek modal yang muncul.
+RL022,0,yes,reject,Tautan PSB tidak termasuk kriteria halaman beranda.
+RL023,0,no,reject,"Tautan tidak terkait artikel pertama; nilai ""href"" salah."
+RL024,1,no,edit,"Nilai ""href"" adalah nama atribut; isi dengan URL tujuan."
+RL025,0,yes,reject,Tautan daftar berita tidak memverifikasi H1 artikel pertama.
+RL026,1,no,edit,"Nilai ""href"" salah; klik item dropdown lalu cek URL dan heading."
+RL027,1,yes,edit,Cek href saja; klik lalu verifikasi halaman artikel.
+RL028,2,yes,accept,URL artikel ada di tautan WhatsApp; Facebook/Twitter belum dicek.
+RL029,0,unsure,reject,Tidak terkait kriteria; nilai href perlu dicek di halaman.
+RL030,1,yes,edit,Cek href saja; klik lalu verifikasi halaman artikel.
+RL031,1,no,edit,"Nilai ""href"" salah; klik item dropdown lalu cek URL dan heading."
+RL032,0,no,reject,"Tautan tidak terkait modal program; nilai ""href"" salah."
+RL033,1,yes,edit,Judul bagian terlihat belum membuktikan daftar tidak kosong.
+RL034,2,unsure,edit,"Ada lima kontrol ""Selengkapnya""; locator perlu dibuat spesifik."
+RL035,1,no,edit,"Nilai ""href"" salah; klik item dropdown lalu cek URL dan heading."
+RL036,1,no,edit,"Maksudnya kolom password kosong, bukan berisi ""clear""."
+RL037,0,no,reject,"Tautan tidak terkait artikel pertama; nilai ""href"" salah."
+RL038,1,yes,edit,Cek href saja; klik lalu verifikasi halaman artikel.
+RL039,0,no,reject,"Tautan tidak terkait modal program; nilai ""href"" salah."
+RL040,1,yes,edit,Cek href saja; klik lalu verifikasi halaman artikel.
+RL041,0,no,reject,"Cek atribut type tidak terkait; nilai ""type"" salah."
+RL042,0,no,reject,Cek placeholder password tidak terkait; nilainya salah.
+RL043,2,yes,accept,URL artikel ada di tautan WhatsApp; Facebook/Twitter belum dicek.
+RL044,2,yes,accept,URL artikel ada di tautan WhatsApp; Facebook/Twitter belum dicek.
+RL045,1,no,edit,"Nilai harus ""true"" setelah diklik; lebih baik cek jawaban terlihat."
+RL046,1,yes,edit,Cek href saja; klik lalu verifikasi URL dan H1.
+RL047,1,yes,edit,Hanya cek href satu tautan; pastikan berada di daftar terkait dan URL artikel aktif tidak ada.
+RL048,0,no,reject,"Tidak membandingkan URL, judul, atau tanggal; nilai ""href"" salah."
+RL049,1,yes,edit,Hanya cek href satu tautan; pastikan berada di daftar terkait dan URL artikel aktif tidak ada.
+RL050,0,yes,reject,Tautan PSB tidak termasuk kriteria halaman beranda.
+RL051,2,yes,accept,Memverifikasi kriteria judul halaman.
+RL052,0,yes,reject,Tautan PSB tidak termasuk kriteria halaman beranda.
+RL053,0,no,reject,Tombol tidak diverifikasi lewat href; cek modal yang muncul.
+RL054,1,no,edit,"Nilai ""placeholder"" adalah nama atribut, bukan isi placeholder."
+RL055,2,yes,accept,Memverifikasi kriteria judul halaman.
+RL056,0,yes,reject,Tautan daftar berita tidak memverifikasi H1 artikel pertama.
+RL057,0,no,reject,"Tautan tidak terkait artikel pertama; nilai ""href"" salah."
+RL058,1,yes,edit,"Cek href, belum membuktikan status halaman < 400."
+RL059,2,yes,accept,Aksi membuka artikel dari daftar; perlu diikuti asersi.
+RL060,1,yes,edit,Cek href saja; klik lalu verifikasi URL dan H1.
+RL061,2,yes,accept,Memverifikasi langsung kriteria href PSB.
+RL062,1,no,edit,"Nilai ""href"" salah; klik lalu verifikasi URL root."
+RL063,1,no,edit,"Nilai harus ""true"" setelah diklik; lebih baik cek jawaban terlihat."
+RL064,0,no,reject,"Tautan kembali tidak terkait; nilai ""href"" salah."
+RL065,1,no,edit,"Tautan kembali tidak terkait; nilai ""href"" salah."
+RL066,1,yes,edit,Cek href saja; klik lalu verifikasi halaman artikel.
+RL067,1,no,edit,"Nilai ""placeholder"" adalah nama atribut, bukan isi placeholder."
+RL068,1,yes,edit,Cek href saja dan substring terlalu longgar; klik lalu verifikasi URL root.
+RL069,1,yes,edit,Cek href saja; klik lalu verifikasi URL dan H1.
+RL070,1,no,edit,"Nilai ""href"" adalah nama atribut; isi dengan URL tujuan."

@@ -1,0 +1,16 @@
+item_id,kind,goal,acceptance_criteria,content,ratings_anonymized,covered_criteria_numbers,R1_relevance_0_1_2,R2_correct_yes_no_unsure,reason
+RS010,scenario,The 'Info Terbaru' call-to-action opens the news list.,"1. URL is /portal/berita
+2. H1 is 'Berita Terbaru'","1. Check that link ""Info Terbaru"" has attribute href containing ""http://127.0.0.1:8000/portal/berita""
+2. Check that link ""Info Terbaru"" has attribute href containing ""http://127.0.0.1:8000/portal/berita""",A: 1 | B: 1 | C: (kosong),1,,,"tidak ada alasan yang sesuai, tapi kalo di cek actualnya sudah sesuai dengan yang sekarang. Dan muncul dengan sesuai kontennya"
+RS012,scenario,Breadcrumb and share links refer to the current article.,"1. Breadcrumb has Beranda and Berita
+2. WhatsApp/Facebook/Twitter links contain the article URL","1. Check that link ""WhatsApp"" has attribute href containing ""https://wa.me/?text=JIHAD+ISTIMEWA+%26+PELEPASAN+JAMA%E2%80%99AH+HAJI+2026+http%3A%2F%2F127.0.0.1%3A8000%2Fportal%2Fjihad-istimewa-pelepasan-jamaah-haji-2026""
+2. Check that link ""WhatsApp"" has attribute href containing ""https://wa.me/?text=JIHAD+ISTIMEWA+%26+PELEPASAN+JAMA%E2%80%99AH+HAJI+2026+http%3A%2F%2F127.0.0.1%3A8000%2Fportal%2Fjihad-istimewa-pelepasan-jamaah-haji-2026""",A: (kosong) | B: 2 | C: (kosong),1,,,"tidak ada alasan yang sesuai, tapi kalo di cek actualnya sudah sesuai dengan yang sekarang. Dan muncul dengan sesuai kontennya"
+RS140,scenario,Breadcrumb and share links refer to the current article.,"1. Breadcrumb has Beranda and Berita
+2. WhatsApp/Facebook/Twitter links contain the article URL","1. Check that link ""WhatsApp"" has attribute href containing ""https://wa.me/?text=JIHAD+ISTIMEWA+%26+PELEPASAN+JAMA%E2%80%99AH+HAJI+2026+http%3A%2F%2F127.0.0.1%3A8000%2Fportal%2Fjihad-istimewa-pelepasan-jamaah-haji-2026""
+2. Check that link ""WhatsApp"" has attribute href containing ""https://wa.me/?text=JIHAD+ISTIMEWA+%26+PELEPASAN+JAMA%E2%80%99AH+HAJI+2026+http%3A%2F%2F127.0.0.1%3A8000%2Fportal%2Fjihad-istimewa-pelepasan-jamaah-haji-2026""",A: 2 | B: (kosong) | C: (kosong),1,,,"tidak ada alasan yang sesuai, tapi kalo di cek actualnya sudah sesuai dengan yang sekarang. Dan muncul dengan sesuai kontennya"
+RL001,step,Invalid credentials are rejected with a clear message.,"1. Remains on /login
+2. Error message visible
+3. Password field is cleared","Check that textbox ""Email atau Username"" has attribute value containing ""email@example.com""","A: relevance 0, correct unsure | B: relevance 2, correct yes | C: relevance 0, correct no",,0,,"tidak ada alasan yang sesuai, tapi kalo di cek actualnya sudah sesuai dengan yang sekarang. Dan muncul dengan sesuai kontennya"
+RL042,step,Invalid credentials are rejected with a clear message.,"1. Remains on /login
+2. Error message visible
+3. Password field is cleared","Check that textbox ""Password"" has attribute placeholder containing ""placeholder""","A: relevance 0, correct no | B: relevance 2, correct yes | C: relevance 0, correct no",,0,,"tidak ada alasan yang sesuai, tapi kalo di cek actualnya sudah sesuai dengan yang sekarang. Dan muncul dengan sesuai kontennya"

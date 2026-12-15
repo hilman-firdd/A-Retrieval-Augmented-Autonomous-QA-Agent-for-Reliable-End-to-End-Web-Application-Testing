@@ -1,0 +1,43 @@
+item_id,covered_criteria_numbers,overall_full_partial_none,tautology_yes_no,comment
+RS101,,none,no,"Tombol tidak punya href; Ekspektasi hanya mengulang nama atributnya, tidak bermakna. Modal tidak diuji."
+RS102,1,partial,no,Kriteria 1 dinilai teruji lewat href; H1 'Berita Terbaru' tidak diuji. Assertion ganda.
+RS103,1,full,no,Kriteria 1 teruji langsung. Assertion ganda; sebagian memakai garis miring di akhir (lebih ketat dari kriteria).
+RS104,,none,no,"Hanya href satu link statistik; keberadaan anchor di halaman santri tidak diuji (#muallimin tidak sama sekali), halaman alumni tidak dicek."
+RS105,,none,no,"Hanya href kartu/tautan di daftar yang dicek; halaman artikel (URL, H1, tanggal) tidak diuji. H1 artikel tidak dibandingkan."
+RS106,,none,no,"Visibilitas item dropdown, path tujuan, dan heading tidak diuji; assertion kedua: Ekspektasi hanya mengulang nama atributnya, tidak bermakna."
+RS107,,none,no,Hanya href link halaman 2; kartu halaman 1/2 tidak diuji.
+RS108,,none,no,"Memeriksa isi field username, bukan kriteria."
+RS109,1,full,no,Kriteria 1 teruji langsung. Assertion ganda; sebagian memakai garis miring di akhir (lebih ketat dari kriteria).
+RS110,,none,no,Tidak ada yang membuka berita pertama atau membandingkan H1 artikel dengan judul kartu.
+RS111,,none,no,"Ekspektasi hanya mengulang nama atributnya, tidak bermakna. URL root tidak diuji."
+RS112,2,partial,no,Hanya judul halaman (kriteria 2); status HTTP dan heading utama tidak diuji. Assertion ganda.
+RS113,1,full,no,Kriteria 1 teruji; 'contains' host cukup longgar tetapi membedakan dari tautan eksternal.
+RS114,,none,no,Hanya link WhatsApp yang dicek; Facebook/Twitter dan breadcrumb tidak teruji.
+RS115,,none,no,"Ekspektasi hanya mengulang nama atributnya, tidak bermakna."
+RS116,1,full,no,Kriteria 1 teruji langsung. Assertion ganda; sebagian memakai garis miring di akhir (lebih ketat dari kriteria).
+RS117,,none,no,"Hanya href kartu/tautan di daftar yang dicek; halaman artikel (URL, H1, tanggal) tidak diuji."
+RS118,,none,no,Link Daftar PSB tidak berkaitan dengan dropdown.
+RS119,,none,yes,Substring kosong selalu benar sehingga tidak menguji apa pun.
+RS120,,none,no,"Ekspektasi hanya mengulang nama atributnya, tidak bermakna."
+RS121,,none,no,"Ekspektasi hanya mengulang nama atributnya, tidak bermakna. Jawaban FAQ terlihat tidak diuji."
+RS122,,none,no,"Hanya href kartu/tautan di daftar yang dicek; halaman artikel (URL, H1, tanggal) tidak diuji. H1 artikel tidak dibandingkan."
+RS123,1,full,no,Kriteria 1 teruji langsung. Assertion ganda; sebagian memakai garis miring di akhir (lebih ketat dari kriteria).
+RS124,3,partial,no,Heading 'Pendidikan Adab + Tafaqquh Fid Din' dianggap menguji kriteria 3 (asumsi itu heading utama); status HTTP dan judul tidak diuji.
+RS125,1,full,no,Kriteria 1 teruji langsung. Assertion ganda; sebagian memakai garis miring di akhir (lebih ketat dari kriteria).
+RS126,,none,no,"Hanya keberadaan satu tautan yang dicek, belum jelas berada di bagian 'Artikel Terkait', dan URL artikel saat ini tidak diperiksa."
+RS127,,none,no,"Ekspektasi hanya mengulang nama atributnya, tidak bermakna. Anchor dan halaman alumni tidak diuji."
+RS128,,none,no,"Hanya keberadaan satu tautan yang dicek, belum jelas berada di bagian 'Artikel Terkait', dan URL artikel saat ini tidak diperiksa."
+RS129,,none,no,Tidak ada yang membuka berita pertama atau membandingkan H1 artikel dengan judul kartu.
+RS130,,none,no,"Hanya href kartu/tautan di daftar yang dicek; halaman artikel (URL, H1, tanggal) tidak diuji."
+RS131,,none,no,"Ekspektasi hanya mengulang nama atributnya, tidak bermakna. Daftar terkait tidak diuji."
+RS132,1,full,no,Kriteria 1 teruji langsung. Assertion ganda; sebagian memakai garis miring di akhir (lebih ketat dari kriteria).
+RS133,,none,yes,Href '#' pada pemicu dropdown hampir pasti selalu benar dan bukan path tujuan; kriteria dropdown tidak diuji.
+RS134,1,full,no,Kriteria 1 teruji langsung. Assertion ganda; sebagian memakai garis miring di akhir (lebih ketat dari kriteria).
+RS135,1,full,no,Kriteria 1 teruji langsung. Assertion ganda; sebagian memakai garis miring di akhir (lebih ketat dari kriteria).
+RS136,,none,no,Tidak ada yang membuka berita pertama atau membandingkan H1 artikel dengan judul kartu.
+RS137,,none,no,Tidak ada yang membuka berita pertama atau membandingkan H1 artikel dengan judul kartu.
+RS138,,none,no,"Ekspektasi hanya mengulang nama atributnya, tidak bermakna. Tidak menguji penolakan kredensial."
+RS139,,none,no,"Ekspektasi hanya mengulang nama atributnya, tidak bermakna."
+RS140,,none,no,Hanya link WhatsApp yang dicek; Facebook/Twitter dan breadcrumb tidak teruji.
+RS141,,none,no,Tidak ada yang membuka berita pertama atau membandingkan H1 artikel dengan judul kartu.
+RS142,,none,no,"Hanya href kartu/tautan di daftar yang dicek; halaman artikel (URL, H1, tanggal) tidak diuji."

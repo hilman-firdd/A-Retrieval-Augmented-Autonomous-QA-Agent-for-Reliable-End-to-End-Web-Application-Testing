@@ -1,0 +1,58 @@
+﻿"item_id","goal","acceptance_criteria","page_url","page_title","proposed_step","screenshot","R1_relevance_0_1_2","R2_correct_yes_no_unsure","R3_decision_accept_edit_reject","comment"
+"RL101","A visitor reaches a page by opening a dropdown menu and clicking an item.","1. Dropdown item becomes visible
+2. URL ends with the item's path
+3. Destination shows a heading","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""Daftar PSB "" has attribute href containing ""https://psb.pesantrenpersis27.com/""","shots/RL101.png","","","",""
+"RL102","A visitor reaches a page by opening a dropdown menu and clicking an item.","1. Dropdown item becomes visible
+2. URL ends with the item's path
+3. Destination shows a heading","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""Info PSB"" has attribute href containing ""href""","shots/RL102.png","","","",""
+"RL103","A visitor opens the first latest-news item from the home page.","1. Article H1 equals the card title","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""Info Terbaru"" has attribute href containing ""http://127.0.0.1:8000/portal/berita""","shots/RL103.png","","","",""
+"RL104","A visitor opens the first latest-news item from the home page.","1. Article H1 equals the card title","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""Lihat Semua"" has attribute href containing ""href""","shots/RL104.png","","","",""
+"RL105","Opening an article from the list shows consistent data.","1. URL equals card href
+2. H1 equals card title
+3. Publication date equals card date","http://127.0.0.1:8000/portal/berita","Berita Terbaru - Portal Pesantren PERSIS 27","Check that link ""Gali Potensi dan Ukhuwah Santri, RG-UG Pesantren PERSIS 27 Situaksan Bandung Gelar Perlombaan HIMAM (Hadaf Mahrajān Musābaqāt at-Thullāb) Tahun 2026"" has attribute href containing ""http://127.0.0.1:8000/portal/gali-potensi-dan-ukhuwah-santri-rg-ug-pesantren-persis-27-situaksan-bandung-gelar-perlombaan-himam-2026""","shots/RL105.png","","","",""
+"RL106","A visitor opens a student article from the list.","1. Article H1 equals the card title","http://127.0.0.1:8000/portal/artikel","Artikel Santri - Portal Pesantren PERSIS 27","Check that link ""Jangan-Jangan Negeri Ini Terlalu Pintar, hingga Lupa Menjadi Benar"" has attribute href containing ""http://127.0.0.1:8000/portal/jangan-jangan-negeri-ini-terlalu-pintar-hingga-lupa-menjadi-benar""","shots/RL106.png","","","",""
+"RL107","Breadcrumb and share links refer to the current article.","1. Breadcrumb has Beranda and Berita
+2. WhatsApp/Facebook/Twitter links contain the article URL","http://127.0.0.1:8000/portal/jihad-istimewa-pelepasan-jamaah-haji-2026","JIHAD ISTIMEWA & PELEPASAN JAMA’AH HAJI 2026 - Pesantren Persis 27","Check that link ""WhatsApp"" has attribute href containing ""https://wa.me/?text=JIHAD+ISTIMEWA+%26+PELEPASAN+JAMA%E2%80%99AH+HAJI+2026+http%3A%2F%2F127.0.0.1%3A8000%2Fportal%2Fjihad-istimewa-pelepasan-jamaah-haji-2026""","shots/RL107.png","","","",""
+"RL108","The 'Daftar PSB' call-to-action leads to the admission site.","1. href is https://psb.pesantrenpersis27.com","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""Daftar PSB"" has attribute href containing ""https://psb.pesantrenpersis27.com/""","shots/RL108.png","","","",""
+"RL109","Statistic links (alumni, santri per jenjang) lead to valid targets.","1. Alumni page returns < 400
+2. Anchors #tsanawiyyah and #muallimin exist on the santri page","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""99 + Santri aktif Tsanawiyyah"" has attribute href containing ""http://127.0.0.1:8000/portal/halaman/santri#tsanawiyyah""","shots/RL109.png","","","",""
+"RL110","'Kembali ke Landing Page' returns to the portal.","1. URL is the portal root","http://127.0.0.1:8000/login","SIMASIS - Sistem Manajemen Pesantren Persis 27","Check that link ""Kembali ke Landing Page"" has attribute href containing ""http://127.0.0.1:8000""","shots/RL110.png","","","",""
+"RL111","Statistic links (alumni, santri per jenjang) lead to valid targets.","1. Alumni page returns < 400
+2. Anchors #tsanawiyyah and #muallimin exist on the santri page","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""99 + Santri aktif Tsanawiyyah"" has attribute href containing ""http://127.0.0.1:8000/portal/halaman/santri#tsanawiyyah""","shots/RL111.png","","","",""
+"RL112","A visitor opens the first latest-news item from the home page.","1. Article H1 equals the card title","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""Info Terbaru"" has attribute href containing ""http://127.0.0.1:8000/portal/berita""","shots/RL112.png","","","",""
+"RL113","The 'Info Terbaru' call-to-action opens the news list.","1. URL is /portal/berita
+2. H1 is 'Berita Terbaru'","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""Info Terbaru"" has attribute href containing ""href""","shots/RL113.png","","","",""
+"RL114","The 'Daftar PSB' call-to-action leads to the admission site.","1. href is https://psb.pesantrenpersis27.com","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""Daftar PSB "" has attribute href containing ""https://psb.pesantrenpersis27.com/""","shots/RL114.png","","","",""
+"RL115","The 'Daftar PSB' call-to-action leads to the admission site.","1. href is https://psb.pesantrenpersis27.com","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""Daftar PSB "" has attribute href containing ""https://psb.pesantrenpersis27.com/""","shots/RL115.png","","","",""
+"RL116","The 'Info Terbaru' call-to-action opens the news list.","1. URL is /portal/berita
+2. H1 is 'Berita Terbaru'","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""Info Terbaru"" has attribute href containing ""href""","shots/RL116.png","","","",""
+"RL117","The 'Daftar PSB' call-to-action leads to the admission site.","1. href is https://psb.pesantrenpersis27.com","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""Daftar PSB "" has attribute href containing ""https://psb.pesantrenpersis27.com/""","shots/RL117.png","","","",""
+"RL118","A visitor opens the portal home page.","1. HTTP status < 400
+2. Page title contains 'Pesantren PERSIS 27'
+3. Main heading contains 'Tafaqquh Fid Din'","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that heading ""Pendidikan Adab + Tafaqquh Fid Din"" is visible","shots/RL118.png","","","",""
+"RL119","Related articles exclude the article being read.","1. Related list is non-empty
+2. Current URL not in related list","http://127.0.0.1:8000/portal/jihad-istimewa-pelepasan-jamaah-haji-2026","JIHAD ISTIMEWA & PELEPASAN JAMA’AH HAJI 2026 - Pesantren Persis 27","Check that link ""Gali Potensi dan Ukhuwah Santri, RG-UG Pesantren PERSIS 27 Situaksan Bandung Gelar Perlombaan HIMAM (Hadaf Mahrajān Musābaqāt at-Thullāb) Tahun 2026"" has attribute href containing ""href""","shots/RL119.png","","","",""
+"RL120","Each featured-program card opens a modal with the matching title that can be closed.","1. Five 'Selengkapnya' controls
+2. Modal title matches the card
+3. 'Tutup' hides the modal","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""Penerimaan Santri Baru (PSB) Tahun Ajaran 2027–2028 segara dibuka!"" has attribute href containing ""href""","shots/RL120.png","","","",""
+"RL121","A visitor reaches a page by opening a dropdown menu and clicking an item.","1. Dropdown item becomes visible
+2. URL ends with the item's path
+3. Destination shows a heading","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""SIMASIS"" has attribute href containing ""href""","shots/RL121.png","","","",""
+"RL122","Opening an article from the list shows consistent data.","1. URL equals card href
+2. H1 equals card title
+3. Publication date equals card date","http://127.0.0.1:8000/portal/berita","Berita Terbaru - Portal Pesantren PERSIS 27","Check that link ""Gali Potensi dan Ukhuwah Santri, RG-UG Pesantren PERSIS 27 Situaksan Bandung Gelar Perlombaan HIMAM (Hadaf Mahrajān Musābaqāt at-Thullāb) Tahun 2026"" has attribute href containing ""http://127.0.0.1:8000/portal/gali-potensi-dan-ukhuwah-santri-rg-ug-pesantren-persis-27-situaksan-bandung-gelar-perlombaan-himam-2026""","shots/RL122.png","","","",""
+"RL123","Each featured-program card opens a modal with the matching title that can be closed.","1. Five 'Selengkapnya' controls
+2. Modal title matches the card
+3. 'Tutup' hides the modal","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""Penerimaan Santri Baru (PSB) Tahun Ajaran 2027–2028 segara dibuka!"" has attribute href containing ""href""","shots/RL123.png","","","",""
+"RL124","The SIMASIS login form is complete and accessible.","1. Username and password inputs are reachable by accessible name/placeholder
+2. Password input masks text
+3. Submit enabled
+4. CSRF token present","http://127.0.0.1:8000/login","SIMASIS - Sistem Manajemen Pesantren Persis 27","Check that textbox ""Email atau Username"" has attribute placeholder containing ""placeholder""","shots/RL124.png","","","",""
+"RL125","Related articles exclude the article being read.","1. Related list is non-empty
+2. Current URL not in related list","http://127.0.0.1:8000/portal/jihad-istimewa-pelepasan-jamaah-haji-2026","JIHAD ISTIMEWA & PELEPASAN JAMA’AH HAJI 2026 - Pesantren Persis 27","Check that link ""Gali Potensi dan Ukhuwah Santri, RG-UG Pesantren PERSIS 27 Situaksan Bandung Gelar Perlombaan HIMAM (Hadaf Mahrajān Musābaqāt at-Thullāb) Tahun 2026"" has attribute href containing ""http://127.0.0.1:8000/portal/gali-potensi-dan-ukhuwah-santri-rg-ug-pesantren-persis-27-situaksan-bandung-gelar-perlombaan-himam-2026""","shots/RL125.png","","","",""
+"RL126","A visitor reaches a page by opening a dropdown menu and clicking an item.","1. Dropdown item becomes visible
+2. URL ends with the item's path
+3. Destination shows a heading","http://127.0.0.1:8000/","Portal Pesantren PERSIS 27 Situaksan","Check that link ""Info PSB"" has attribute href containing ""href""","shots/RL126.png","","","",""
+"RL127","Opening an article from the list shows consistent data.","1. URL equals card href
+2. H1 equals card title
+3. Publication date equals card date","http://127.0.0.1:8000/portal/berita","Berita Terbaru - Portal Pesantren PERSIS 27","Check that link ""Gali Potensi dan Ukhuwah Santri, RG-UG Pesantren PERSIS 27 Situaksan Bandung Gelar Perlombaan HIMAM (Hadaf Mahrajān Musābaqāt at-Thullāb) Tahun 2026"" has attribute href containing ""href""","shots/RL127.png","","","",""

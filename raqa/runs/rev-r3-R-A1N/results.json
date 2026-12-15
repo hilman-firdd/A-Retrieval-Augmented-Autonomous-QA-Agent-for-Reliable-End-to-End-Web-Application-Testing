@@ -1,0 +1,611 @@
+[
+  {
+    "id": "S-SMOKE-01",
+    "done": false,
+    "verdict": "INCOMPLETE",
+    "error": "infra: halaman awal / gagal dimuat: page.goto: Timeout 30000ms exceeded.",
+    "infraError": true,
+    "steps": 0,
+    "hallucinated": 0,
+    "seconds": 30.03,
+    "compiledPath": null,
+    "gate": [],
+    "trace": [],
+    "stopReason": "infra",
+    "checks": []
+  },
+  {
+    "id": "S-NAV-02",
+    "done": false,
+    "verdict": "INCOMPLETE",
+    "error": "infra: halaman awal / gagal dimuat: page.goto: Timeout 30000ms exceeded.",
+    "infraError": true,
+    "steps": 0,
+    "hallucinated": 0,
+    "seconds": 30.022,
+    "compiledPath": null,
+    "gate": [],
+    "trace": [],
+    "stopReason": "infra",
+    "checks": []
+  },
+  {
+    "id": "S-HOME-01",
+    "done": true,
+    "verdict": "PASS",
+    "error": null,
+    "infraError": false,
+    "steps": 2,
+    "hallucinated": 0,
+    "seconds": 47.85,
+    "compiledPath": "/Users/macbookprom3pro/RAQA-private/run-repo/raqa/runs/rev-r3-R-A1N/compiled/S-HOME-01.spec.js",
+    "gate": [
+      "auto",
+      "audit"
+    ],
+    "trace": [
+      {
+        "type": "expectAttribute",
+        "role": "link",
+        "name": "Daftar PSB ",
+        "value": "https://psb.pesantrenpersis27.com/",
+        "attribute": "href",
+        "done": false,
+        "citedUnits": [
+          "link:Daftar PSB "
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 1,
+          "c_orc": 1,
+          "c_t": 1
+        },
+        "gate": "auto",
+        "accepted": true,
+        "hallucinated": false,
+        "decision": null,
+        "reviewMs": null,
+        "url": "http://127.0.0.1:8000/",
+        "title": "Portal Pesantren PERSIS 27 Situaksan",
+        "screenshot": "shots/S-HOME-01-step1.png",
+        "citedUnitsText": [],
+        "note": null,
+        "pattern": "exact",
+        "path": "http://127.0.0.1:8000/",
+        "executionFailed": false,
+        "selfReferential": false,
+        "randomDraw": null,
+        "hint": null
+      },
+      {
+        "type": "expectAttribute",
+        "role": "link",
+        "name": "Daftar PSB ",
+        "value": "https://psb.pesantrenpersis27.com/",
+        "attribute": "href",
+        "done": false,
+        "citedUnits": [
+          "link:Daftar PSB "
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 1,
+          "c_orc": 1,
+          "c_t": 1
+        },
+        "gate": "audit",
+        "accepted": true,
+        "hallucinated": false,
+        "decision": "accept",
+        "reviewMs": 0,
+        "url": "http://127.0.0.1:8000/",
+        "title": "Portal Pesantren PERSIS 27 Situaksan",
+        "screenshot": "shots/S-HOME-01-step2.png",
+        "citedUnitsText": [],
+        "note": "auto-done: pengulangan step identik",
+        "pattern": "exact",
+        "path": "http://127.0.0.1:8000/",
+        "executionFailed": false,
+        "selfReferential": false,
+        "randomDraw": null,
+        "hint": null
+      }
+    ],
+    "stopReason": "repeat",
+    "checks": []
+  },
+  {
+    "id": "S-HOME-02",
+    "done": false,
+    "verdict": "INCOMPLETE",
+    "error": "ditolak reviewer pada langkah 1",
+    "infraError": false,
+    "steps": 1,
+    "hallucinated": 0,
+    "seconds": 34.265,
+    "compiledPath": null,
+    "gate": [
+      "reviewer"
+    ],
+    "trace": [
+      {
+        "type": "expectAttribute",
+        "role": "link",
+        "name": "Info Terbaru",
+        "value": "href",
+        "attribute": "href",
+        "done": false,
+        "citedUnits": [
+          "link:Info Terbaru"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 1,
+          "c_orc": 1,
+          "c_t": 0
+        },
+        "gate": "reviewer",
+        "accepted": false,
+        "hallucinated": false,
+        "decision": "reject",
+        "reviewMs": 0,
+        "url": "http://127.0.0.1:8000/",
+        "title": "Portal Pesantren PERSIS 27 Situaksan",
+        "screenshot": "shots/S-HOME-02-step1.png",
+        "citedUnitsText": [],
+        "note": null,
+        "pattern": "partial",
+        "path": "http://127.0.0.1:8000/portal/berita",
+        "executionFailed": false,
+        "selfReferential": true,
+        "randomDraw": null,
+        "hint": null
+      }
+    ],
+    "stopReason": "rejected",
+    "checks": []
+  },
+  {
+    "id": "S-HOME-03",
+    "done": false,
+    "verdict": "INCOMPLETE",
+    "error": "infra: halaman awal / gagal dimuat: page.goto: Timeout 30000ms exceeded.",
+    "infraError": true,
+    "steps": 0,
+    "hallucinated": 0,
+    "seconds": 30.109,
+    "compiledPath": null,
+    "gate": [],
+    "trace": [],
+    "stopReason": "infra",
+    "checks": []
+  },
+  {
+    "id": "S-HOME-04",
+    "done": false,
+    "verdict": "INCOMPLETE",
+    "error": "infra: halaman awal / gagal dimuat: page.goto: Timeout 30000ms exceeded.",
+    "infraError": true,
+    "steps": 0,
+    "hallucinated": 0,
+    "seconds": 30.057,
+    "compiledPath": null,
+    "gate": [],
+    "trace": [],
+    "stopReason": "infra",
+    "checks": []
+  },
+  {
+    "id": "S-HOME-05",
+    "done": true,
+    "verdict": "PASS",
+    "error": null,
+    "infraError": false,
+    "steps": 2,
+    "hallucinated": 0,
+    "seconds": 54.075,
+    "compiledPath": "/Users/macbookprom3pro/RAQA-private/run-repo/raqa/runs/rev-r3-R-A1N/compiled/S-HOME-05.spec.js",
+    "gate": [
+      "auto",
+      "auto"
+    ],
+    "trace": [
+      {
+        "type": "expectAttribute",
+        "role": "link",
+        "name": "Info Terbaru",
+        "value": "http://127.0.0.1:8000/portal/berita",
+        "attribute": "href",
+        "done": false,
+        "citedUnits": [
+          "link:Info Terbaru"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 1,
+          "c_orc": 1,
+          "c_t": 1
+        },
+        "gate": "auto",
+        "accepted": true,
+        "hallucinated": false,
+        "decision": null,
+        "reviewMs": null,
+        "url": "http://127.0.0.1:8000/",
+        "title": "Portal Pesantren PERSIS 27 Situaksan",
+        "screenshot": "shots/S-HOME-05-step1.png",
+        "citedUnitsText": [],
+        "note": null,
+        "pattern": "Info Terbaru",
+        "path": "link",
+        "executionFailed": false,
+        "selfReferential": false,
+        "randomDraw": null,
+        "hint": null
+      },
+      {
+        "type": "expectAttribute",
+        "role": "link",
+        "name": "Info Terbaru",
+        "value": "http://127.0.0.1:8000/portal/berita",
+        "attribute": "href",
+        "done": false,
+        "citedUnits": [
+          "link:Info Terbaru"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 1,
+          "c_orc": 1,
+          "c_t": 1
+        },
+        "gate": "auto",
+        "accepted": true,
+        "hallucinated": false,
+        "decision": null,
+        "reviewMs": null,
+        "url": "http://127.0.0.1:8000/",
+        "title": "Portal Pesantren PERSIS 27 Situaksan",
+        "screenshot": "shots/S-HOME-05-step2.png",
+        "citedUnitsText": [],
+        "note": "auto-done: pengulangan step identik",
+        "pattern": "Info Terbaru",
+        "path": "link",
+        "executionFailed": false,
+        "selfReferential": false,
+        "randomDraw": null,
+        "hint": null
+      }
+    ],
+    "stopReason": "repeat",
+    "checks": []
+  },
+  {
+    "id": "S-HOME-06",
+    "done": false,
+    "verdict": "INCOMPLETE",
+    "error": "infra: halaman awal / gagal dimuat: page.goto: Timeout 30000ms exceeded.",
+    "infraError": true,
+    "steps": 0,
+    "hallucinated": 0,
+    "seconds": 30.009,
+    "compiledPath": null,
+    "gate": [],
+    "trace": [],
+    "stopReason": "infra",
+    "checks": []
+  },
+  {
+    "id": "S-NEWS-01",
+    "done": false,
+    "verdict": "INCOMPLETE",
+    "error": "infra: halaman awal /portal/berita gagal dimuat: page.goto: Timeout 30000ms exceeded.",
+    "infraError": true,
+    "steps": 0,
+    "hallucinated": 0,
+    "seconds": 30.011,
+    "compiledPath": null,
+    "gate": [],
+    "trace": [],
+    "stopReason": "infra",
+    "checks": []
+  },
+  {
+    "id": "S-NEWS-05",
+    "done": false,
+    "verdict": "INCOMPLETE",
+    "error": "infra: halaman awal /portal/berita gagal dimuat: page.goto: Timeout 30000ms exceeded.",
+    "infraError": true,
+    "steps": 0,
+    "hallucinated": 0,
+    "seconds": 30.121,
+    "compiledPath": null,
+    "gate": [],
+    "trace": [],
+    "stopReason": "infra",
+    "checks": []
+  },
+  {
+    "id": "S-NEWS-06",
+    "done": false,
+    "verdict": "INCOMPLETE",
+    "error": "infra: halaman awal /portal/jihad-istimewa-pelepasan-jamaah-haji-2026 gagal dimuat: page.goto: Timeout 30000ms exceeded.",
+    "infraError": true,
+    "steps": 0,
+    "hallucinated": 0,
+    "seconds": 30.076,
+    "compiledPath": null,
+    "gate": [],
+    "trace": [],
+    "stopReason": "infra",
+    "checks": []
+  },
+  {
+    "id": "S-NEWS-07",
+    "done": false,
+    "verdict": "INCOMPLETE",
+    "error": "infra: halaman awal /portal/jihad-istimewa-pelepasan-jamaah-haji-2026 gagal dimuat: page.goto: Timeout 30000ms exceeded.",
+    "infraError": true,
+    "steps": 0,
+    "hallucinated": 0,
+    "seconds": 30.027,
+    "compiledPath": null,
+    "gate": [],
+    "trace": [],
+    "stopReason": "infra",
+    "checks": []
+  },
+  {
+    "id": "S-NEWS-09",
+    "done": false,
+    "verdict": "INCOMPLETE",
+    "error": "infra: halaman awal /portal/artikel gagal dimuat: page.goto: Timeout 30000ms exceeded.",
+    "infraError": true,
+    "steps": 0,
+    "hallucinated": 0,
+    "seconds": 30.021,
+    "compiledPath": null,
+    "gate": [],
+    "trace": [],
+    "stopReason": "infra",
+    "checks": []
+  },
+  {
+    "id": "S-AUTH-01",
+    "done": false,
+    "verdict": "INCOMPLETE",
+    "error": "ditolak reviewer pada langkah 1",
+    "infraError": false,
+    "steps": 1,
+    "hallucinated": 0,
+    "seconds": 6.79,
+    "compiledPath": null,
+    "gate": [
+      "reviewer"
+    ],
+    "trace": [
+      {
+        "type": "expectAttribute",
+        "role": "textbox",
+        "name": "Email atau Username",
+        "value": "placeholder",
+        "attribute": "placeholder",
+        "done": false,
+        "citedUnits": [
+          "main > textbox > placeholder"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 1,
+          "c_orc": 1,
+          "c_t": 0
+        },
+        "gate": "reviewer",
+        "accepted": false,
+        "hallucinated": false,
+        "decision": "reject",
+        "reviewMs": 0,
+        "url": "http://127.0.0.1:8000/login",
+        "title": "SIMASIS - Sistem Manajemen Pesantren Persis 27",
+        "screenshot": "shots/S-AUTH-01-step1.png",
+        "citedUnitsText": [],
+        "note": null,
+        "pattern": "placeholder",
+        "path": "main > textbox > placeholder",
+        "executionFailed": false,
+        "selfReferential": true,
+        "randomDraw": null,
+        "hint": null
+      }
+    ],
+    "stopReason": "rejected",
+    "checks": []
+  },
+  {
+    "id": "S-AUTH-02",
+    "done": true,
+    "verdict": "PASS",
+    "error": null,
+    "infraError": false,
+    "steps": 2,
+    "hallucinated": 0,
+    "seconds": 9.261,
+    "compiledPath": "/Users/macbookprom3pro/RAQA-private/run-repo/raqa/runs/rev-r3-R-A1N/compiled/S-AUTH-02.spec.js",
+    "gate": [
+      "auto",
+      "auto"
+    ],
+    "trace": [
+      {
+        "type": "expectAttribute",
+        "role": "textbox",
+        "name": "Email atau Username",
+        "value": "",
+        "attribute": "value",
+        "done": false,
+        "citedUnits": [
+          "main > textbox 'Email atau Username'"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 1,
+          "c_orc": 1,
+          "c_t": 1
+        },
+        "gate": "auto",
+        "accepted": true,
+        "hallucinated": false,
+        "decision": null,
+        "reviewMs": null,
+        "url": "http://127.0.0.1:8000/login",
+        "title": "SIMASIS - Sistem Manajemen Pesantren Persis 27",
+        "screenshot": "shots/S-AUTH-02-step1.png",
+        "citedUnitsText": [],
+        "note": null,
+        "pattern": "expectAttribute",
+        "path": "main > textbox 'Email atau Username'",
+        "executionFailed": false,
+        "selfReferential": false,
+        "randomDraw": null,
+        "hint": null
+      },
+      {
+        "type": "expectAttribute",
+        "role": "textbox",
+        "name": "Email atau Username",
+        "value": "",
+        "attribute": "value",
+        "done": false,
+        "citedUnits": [
+          "main > textbox 'Email atau Username'"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 1,
+          "c_orc": 1,
+          "c_t": 1
+        },
+        "gate": "auto",
+        "accepted": true,
+        "hallucinated": false,
+        "decision": null,
+        "reviewMs": null,
+        "url": "http://127.0.0.1:8000/login",
+        "title": "SIMASIS - Sistem Manajemen Pesantren Persis 27",
+        "screenshot": "shots/S-AUTH-02-step2.png",
+        "citedUnitsText": [],
+        "note": "auto-done: pengulangan step identik",
+        "pattern": "expectAttribute",
+        "path": "main > textbox 'Email atau Username'",
+        "executionFailed": false,
+        "selfReferential": false,
+        "randomDraw": null,
+        "hint": null
+      }
+    ],
+    "stopReason": "repeat",
+    "checks": []
+  },
+  {
+    "id": "S-AUTH-03",
+    "done": false,
+    "verdict": "FAIL",
+    "error": "eksekusi langkah 1: Atribut value=\"\" tidak memuat \"email@example.com\"",
+    "infraError": false,
+    "steps": 1,
+    "hallucinated": 0,
+    "seconds": 4.835,
+    "compiledPath": null,
+    "gate": [
+      "auto"
+    ],
+    "trace": [
+      {
+        "type": "expectAttribute",
+        "role": "textbox",
+        "name": "Email atau Username",
+        "value": "email@example.com",
+        "attribute": "value",
+        "done": false,
+        "citedUnits": [
+          "main > textbox 'Email atau Username'"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 1,
+          "c_orc": 1,
+          "c_t": 1
+        },
+        "gate": "auto",
+        "accepted": true,
+        "hallucinated": false,
+        "decision": null,
+        "reviewMs": null,
+        "url": "http://127.0.0.1:8000/login",
+        "title": "SIMASIS - Sistem Manajemen Pesantren Persis 27",
+        "screenshot": "shots/S-AUTH-03-step1.png",
+        "citedUnitsText": [],
+        "note": null,
+        "pattern": "exact",
+        "path": "main > textbox 'Email atau Username'",
+        "executionFailed": true,
+        "selfReferential": false,
+        "randomDraw": null,
+        "hint": null
+      }
+    ],
+    "stopReason": "exec-fail",
+    "checks": []
+  },
+  {
+    "id": "S-AUTH-05",
+    "done": false,
+    "verdict": "INCOMPLETE",
+    "error": "ditolak reviewer pada langkah 1",
+    "infraError": false,
+    "steps": 1,
+    "hallucinated": 0,
+    "seconds": 6.321,
+    "compiledPath": null,
+    "gate": [
+      "reviewer"
+    ],
+    "trace": [
+      {
+        "type": "expectAttribute",
+        "role": "link",
+        "name": "Kembali ke Landing Page",
+        "value": "href",
+        "attribute": "href",
+        "done": false,
+        "citedUnits": [
+          "link: Kembali ke Landing Page"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 1,
+          "c_orc": 1,
+          "c_t": 0
+        },
+        "gate": "reviewer",
+        "accepted": false,
+        "hallucinated": false,
+        "decision": "reject",
+        "reviewMs": 0,
+        "url": "http://127.0.0.1:8000/login",
+        "title": "SIMASIS - Sistem Manajemen Pesantren Persis 27",
+        "screenshot": "shots/S-AUTH-05-step1.png",
+        "citedUnitsText": [],
+        "note": null,
+        "pattern": "exact",
+        "path": "http://127.0.0.1:8000",
+        "executionFailed": false,
+        "selfReferential": true,
+        "randomDraw": null,
+        "hint": null
+      }
+    ],
+    "stopReason": "rejected",
+    "checks": []
+  }
+]

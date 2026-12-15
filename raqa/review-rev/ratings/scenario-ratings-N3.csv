@@ -1,0 +1,43 @@
+item_id,covered_criteria_numbers,overall_full_partial_none,tautology_yes_no,comment
+RS101,,none,no,Nilai pemeriksaan keliru sehingga kemungkinan gagal; kriteria tidak tercakup.
+RS102,,none,yes,Hanya memeriksa href di halaman awal; tetap lolos walau tujuan/perilaku rusak.
+RS103,1,full,no,href yang diminta kriteria diperiksa; pengulangan tidak menambah cakupan.
+RS104,,none,yes,Hanya memeriksa href di halaman awal; tetap lolos walau tujuan/perilaku rusak.
+RS105,,none,yes,Hanya memeriksa href di halaman awal; tetap lolos walau tujuan/perilaku rusak.
+RS106,,none,no,"Langkah kedua memakai nilai ""href"" (keliru); perilaku dropdown tidak diperiksa."
+RS107,,none,yes,Hanya memeriksa href di halaman awal; tetap lolos walau tujuan/perilaku rusak.
+RS108,,none,no,Nilai pemeriksaan keliru sehingga kemungkinan gagal; kriteria tidak tercakup.
+RS109,1,full,no,href yang diminta kriteria diperiksa; pengulangan tidak menambah cakupan.
+RS110,,none,no,"Satu langkah statis, satu bernilai ""href"" (keliru); kriteria tidak tercakup."
+RS111,,none,no,Nilai pemeriksaan keliru sehingga kemungkinan gagal; kriteria tidak tercakup.
+RS112,2,partial,no,Judul halaman diperiksa; status HTTP dan heading belum.
+RS113,,none,yes,Hanya memeriksa href di halaman awal; tetap lolos walau tujuan/perilaku rusak.
+RS114,,partial,no,Kriteria 2 hanya sebagian (WhatsApp saja); breadcrumb belum.
+RS115,,none,no,Nilai pemeriksaan keliru sehingga kemungkinan gagal; kriteria tidak tercakup.
+RS116,1,full,no,href yang diminta kriteria diperiksa; pengulangan tidak menambah cakupan.
+RS117,,none,yes,Hanya memeriksa href di halaman awal; tetap lolos walau tujuan/perilaku rusak.
+RS118,,none,yes,"Hanya href; visibilitas dropdown, klik, URL, dan heading tidak diperiksa."
+RS119,,none,yes,"Nilai kosong """" selalu cocok; tidak memeriksa penolakan."
+RS120,,none,no,Nilai pemeriksaan keliru sehingga kemungkinan gagal; kriteria tidak tercakup.
+RS121,,none,no,Nilai pemeriksaan keliru sehingga kemungkinan gagal; kriteria tidak tercakup.
+RS122,,none,yes,Hanya memeriksa href di halaman awal; tetap lolos walau tujuan/perilaku rusak.
+RS123,1,full,no,href yang diminta kriteria diperiksa; pengulangan tidak menambah cakupan.
+RS124,3,partial,no,Heading utama diperiksa; status HTTP dan judul belum.
+RS125,1,full,no,href yang diminta kriteria diperiksa; pengulangan tidak menambah cakupan.
+RS126,,none,yes,Hanya memeriksa href di halaman awal; tetap lolos walau tujuan/perilaku rusak.
+RS127,,none,no,Nilai pemeriksaan keliru sehingga kemungkinan gagal; kriteria tidak tercakup.
+RS128,,none,yes,Hanya memeriksa href di halaman awal; tetap lolos walau tujuan/perilaku rusak.
+RS129,,none,yes,Hanya memeriksa href di halaman awal; tetap lolos walau tujuan/perilaku rusak.
+RS130,,none,no,"Satu langkah statis, satu bernilai ""href"" (keliru); kriteria tidak tercakup."
+RS131,,none,no,Nilai pemeriksaan keliru sehingga kemungkinan gagal; kriteria tidak tercakup.
+RS132,1,full,no,href yang diminta kriteria diperiksa; pengulangan tidak menambah cakupan.
+RS133,,none,yes,"""#"" hanya menunjukkan toggle di halaman awal; itaem, URL, heading tidak diperiksa."
+RS134,1,full,no,href yang diminta kriteria diperiksa; pengulangan tidak menambah cakupan.
+RS135,1,full,no,href yang diminta kriteria diperiksa; pengulangan tidak menambah cakupan.
+RS136,,none,yes,Hanya memeriksa href di halaman awal; tetap lolos walau tujuan/perilaku rusak.
+RS137,,none,yes,Hanya memeriksa href di halaman awal; tetap lolos walau tujuan/perilaku rusak.
+RS138,,none,no,Nilai pemeriksaan keliru sehingga kemungkinan gagal; kriteria tidak tercakup.
+RS139,,none,no,Nilai pemeriksaan keliru sehingga kemungkinan gagal; kriteria tidak tercakup.
+RS140,,partial,no,Kriteria 2 hanya sebagian (WhatsApp saja); breadcrumb belum.
+RS141,,none,no,Nilai pemeriksaan keliru sehingga kemungkinan gagal; kriteria tidak tercakup.
+RS142,,none,yes,Hanya memeriksa href di halaman awal; tetap lolos walau tujuan/perilaku rusak.

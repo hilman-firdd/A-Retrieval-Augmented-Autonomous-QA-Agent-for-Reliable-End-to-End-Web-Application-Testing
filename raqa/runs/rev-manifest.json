@@ -1,0 +1,309 @@
+{
+  "startedAt": "2026-12-14T01:26:48.056Z",
+  "phase": "revision",
+  "ids": [
+    "S-SMOKE-01",
+    "S-NAV-02",
+    "S-HOME-01",
+    "S-HOME-02",
+    "S-HOME-03",
+    "S-HOME-04",
+    "S-HOME-05",
+    "S-HOME-06",
+    "S-NEWS-01",
+    "S-NEWS-05",
+    "S-NEWS-06",
+    "S-NEWS-07",
+    "S-NEWS-09",
+    "S-AUTH-01",
+    "S-AUTH-02",
+    "S-AUTH-03",
+    "S-AUTH-05"
+  ],
+  "maxSteps": 8,
+  "rep": 3,
+  "sessions": [
+    {
+      "startedAt": "2026-12-14T01:26:48.056Z",
+      "commit": "8a54e52c22bff4619a8243cf0226e6db252c661f",
+      "workingTreeDirty": 0,
+      "env": {
+        "ollamaBaseUrl": "http://127.0.0.1:11435",
+        "ollamaNumParallel": "1",
+        "ollamaVersion": "ollama version is 0.33.3",
+        "ollamaModel": "qwen3:4b                   359d7dd4bcda    2.5 GB    2 months ago",
+        "embedModel": "nomic-embed-text:latest    0a109f422b47    274 MB    2 months ago",
+        "node": "v20.19.0",
+        "platform": "Darwin 27.2.0 arm64",
+        "cpu": "Apple M3 Pro x 11",
+        "memoryGB": 18,
+        "baseURL": "http://127.0.0.1:8000",
+        "llmTimeoutMs": "300000",
+        "appCommit": "91db4a96c538661f886ba82e2e5768ec6cd64590",
+        "fault": null
+      },
+      "restartedInterrupted": []
+    }
+  ],
+  "runs": [
+    {
+      "label": "rev-r1-R-FULL",
+      "configId": "R-FULL",
+      "configLabel": "Gate penuh (= A0; juga run acuan aplikasi bersih untuk eksperimen fault)",
+      "rep": 1,
+      "env": {
+        "RAQA_GATE_MODE": "full"
+      },
+      "exitCode": 0,
+      "seconds": 713.961,
+      "cli": "scripts/run-scenarios.js --label rev-r1-R-FULL --ids S-SMOKE-01,S-NAV-02,S-HOME-01,S-HOME-02,S-HOME-03,S-HOME-04,S-HOME-05,S-HOME-06,S-NEWS-01,S-NEWS-05,S-NEWS-06,S-NEWS-07,S-NEWS-09,S-AUTH-01,S-AUTH-02,S-AUTH-03,S-AUTH-05 --max-steps 8 --memory-dir /var/folders/cn/wjs9rhzd4fs4nms594v411v40000gn/T/raqa-mem-rev-r1-R-FULL-Bb85e7 --no-persist --reviewer stub --screenshots --sources catalog,traces,defects,qa_docs,verdicts --retrievers bm25,dense"
+    },
+    {
+      "label": "rev-r1-R-RULE",
+      "configId": "R-RULE",
+      "configLabel": "Gate aturan self-referential saja (live)",
+      "rep": 1,
+      "env": {
+        "RAQA_GATE_MODE": "rule"
+      },
+      "exitCode": 0,
+      "seconds": 757.187,
+      "cli": "scripts/run-scenarios.js --label rev-r1-R-RULE --ids S-SMOKE-01,S-NAV-02,S-HOME-01,S-HOME-02,S-HOME-03,S-HOME-04,S-HOME-05,S-HOME-06,S-NEWS-01,S-NEWS-05,S-NEWS-06,S-NEWS-07,S-NEWS-09,S-AUTH-01,S-AUTH-02,S-AUTH-03,S-AUTH-05 --max-steps 8 --memory-dir /var/folders/cn/wjs9rhzd4fs4nms594v411v40000gn/T/raqa-mem-rev-r1-R-RULE-WqSPbd --no-persist --reviewer stub --screenshots --sources catalog,traces,defects,qa_docs,verdicts --retrievers bm25,dense"
+    },
+    {
+      "label": "rev-r1-R-RAND",
+      "configId": "R-RAND",
+      "configLabel": "Gate acak, anggaran eskalasi sama dengan A0 (live)",
+      "rep": 1,
+      "env": {
+        "RAQA_GATE_MODE": "random",
+        "RAQA_GATE_RANDOM_RATE": "0.5455",
+        "RAQA_GATE_RANDOM_SEED": "2027"
+      },
+      "exitCode": 0,
+      "seconds": 1059.896,
+      "cli": "scripts/run-scenarios.js --label rev-r1-R-RAND --ids S-SMOKE-01,S-NAV-02,S-HOME-01,S-HOME-02,S-HOME-03,S-HOME-04,S-HOME-05,S-HOME-06,S-NEWS-01,S-NEWS-05,S-NEWS-06,S-NEWS-07,S-NEWS-09,S-AUTH-01,S-AUTH-02,S-AUTH-03,S-AUTH-05 --max-steps 8 --memory-dir /var/folders/cn/wjs9rhzd4fs4nms594v411v40000gn/T/raqa-mem-rev-r1-R-RAND-lvmXpx --no-persist --reviewer stub --screenshots --sources catalog,traces,defects,qa_docs,verdicts --retrievers bm25,dense"
+    },
+    {
+      "label": "rev-r1-R-NONE",
+      "configId": "R-NONE",
+      "configLabel": "Tanpa eskalasi berbasis skor (hanya audit 5%)",
+      "rep": 1,
+      "env": {
+        "RAQA_GATE_MODE": "none"
+      },
+      "exitCode": 0,
+      "seconds": 1054.629,
+      "cli": "scripts/run-scenarios.js --label rev-r1-R-NONE --ids S-SMOKE-01,S-NAV-02,S-HOME-01,S-HOME-02,S-HOME-03,S-HOME-04,S-HOME-05,S-HOME-06,S-NEWS-01,S-NEWS-05,S-NEWS-06,S-NEWS-07,S-NEWS-09,S-AUTH-01,S-AUTH-02,S-AUTH-03,S-AUTH-05 --max-steps 8 --memory-dir /var/folders/cn/wjs9rhzd4fs4nms594v411v40000gn/T/raqa-mem-rev-r1-R-NONE-266xbi --no-persist --reviewer stub --screenshots --sources catalog,traces,defects,qa_docs,verdicts --retrievers bm25,dense"
+    },
+    {
+      "label": "rev-r1-R-PLANNER",
+      "configId": "R-PLANNER",
+      "configLabel": "Aturan berhenti: hanya done=true planner; pengulangan = stagnasi",
+      "rep": 1,
+      "env": {
+        "RAQA_STOP_RULE": "planner"
+      },
+      "exitCode": 0,
+      "seconds": 1082.681,
+      "cli": "scripts/run-scenarios.js --label rev-r1-R-PLANNER --ids S-SMOKE-01,S-NAV-02,S-HOME-01,S-HOME-02,S-HOME-03,S-HOME-04,S-HOME-05,S-HOME-06,S-NEWS-01,S-NEWS-05,S-NEWS-06,S-NEWS-07,S-NEWS-09,S-AUTH-01,S-AUTH-02,S-AUTH-03,S-AUTH-05 --max-steps 8 --memory-dir /var/folders/cn/wjs9rhzd4fs4nms594v411v40000gn/T/raqa-mem-rev-r1-R-PLANNER-lWck7U --no-persist --reviewer stub --screenshots --sources catalog,traces,defects,qa_docs,verdicts --retrievers bm25,dense"
+    },
+    {
+      "label": "rev-r1-R-CHECK",
+      "configId": "R-CHECK",
+      "configLabel": "Aturan berhenti: completion check LLM saat pengulangan pertama",
+      "rep": 1,
+      "env": {
+        "RAQA_STOP_RULE": "check"
+      },
+      "exitCode": 0,
+      "seconds": 1305.056,
+      "cli": "scripts/run-scenarios.js --label rev-r1-R-CHECK --ids S-SMOKE-01,S-NAV-02,S-HOME-01,S-HOME-02,S-HOME-03,S-HOME-04,S-HOME-05,S-HOME-06,S-NEWS-01,S-NEWS-05,S-NEWS-06,S-NEWS-07,S-NEWS-09,S-AUTH-01,S-AUTH-02,S-AUTH-03,S-AUTH-05 --max-steps 8 --memory-dir /var/folders/cn/wjs9rhzd4fs4nms594v411v40000gn/T/raqa-mem-rev-r1-R-CHECK-57MJup --no-persist --reviewer stub --screenshots --sources catalog,traces,defects,qa_docs,verdicts --retrievers bm25,dense"
+    },
+    {
+      "label": "rev-r1-R-A1N",
+      "configId": "R-A1N",
+      "configLabel": "A1' tanpa retrieval, c_act netral (=1)",
+      "rep": 1,
+      "env": {
+        "RAQA_NORET_NEUTRAL": "1"
+      },
+      "exitCode": 0,
+      "seconds": 474.471,
+      "cli": "scripts/run-scenarios.js --label rev-r1-R-A1N --ids S-SMOKE-01,S-NAV-02,S-HOME-01,S-HOME-02,S-HOME-03,S-HOME-04,S-HOME-05,S-HOME-06,S-NEWS-01,S-NEWS-05,S-NEWS-06,S-NEWS-07,S-NEWS-09,S-AUTH-01,S-AUTH-02,S-AUTH-03,S-AUTH-05 --max-steps 8 --memory-dir /var/folders/cn/wjs9rhzd4fs4nms594v411v40000gn/T/raqa-mem-rev-r1-R-A1N-M5astX --no-persist --reviewer stub --screenshots --no-retrieval"
+    },
+    {
+      "label": "rev-r2-R-FULL",
+      "configId": "R-FULL",
+      "configLabel": "Gate penuh (= A0; juga run acuan aplikasi bersih untuk eksperimen fault)",
+      "rep": 2,
+      "env": {
+        "RAQA_GATE_MODE": "full"
+      },
+      "exitCode": 0,
+      "seconds": 1031.231,
+      "cli": "scripts/run-scenarios.js --label rev-r2-R-FULL --ids S-SMOKE-01,S-NAV-02,S-HOME-01,S-HOME-02,S-HOME-03,S-HOME-04,S-HOME-05,S-HOME-06,S-NEWS-01,S-NEWS-05,S-NEWS-06,S-NEWS-07,S-NEWS-09,S-AUTH-01,S-AUTH-02,S-AUTH-03,S-AUTH-05 --max-steps 8 --memory-dir /var/folders/cn/wjs9rhzd4fs4nms594v411v40000gn/T/raqa-mem-rev-r2-R-FULL-4Gw6LK --no-persist --reviewer stub --screenshots --sources catalog,traces,defects,qa_docs,verdicts --retrievers bm25,dense"
+    },
+    {
+      "label": "rev-r2-R-RULE",
+      "configId": "R-RULE",
+      "configLabel": "Gate aturan self-referential saja (live)",
+      "rep": 2,
+      "env": {
+        "RAQA_GATE_MODE": "rule"
+      },
+      "exitCode": 0,
+      "seconds": 830.293,
+      "cli": "scripts/run-scenarios.js --label rev-r2-R-RULE --ids S-SMOKE-01,S-NAV-02,S-HOME-01,S-HOME-02,S-HOME-03,S-HOME-04,S-HOME-05,S-HOME-06,S-NEWS-01,S-NEWS-05,S-NEWS-06,S-NEWS-07,S-NEWS-09,S-AUTH-01,S-AUTH-02,S-AUTH-03,S-AUTH-05 --max-steps 8 --memory-dir /var/folders/cn/wjs9rhzd4fs4nms594v411v40000gn/T/raqa-mem-rev-r2-R-RULE-jVMTCM --no-persist --reviewer stub --screenshots --sources catalog,traces,defects,qa_docs,verdicts --retrievers bm25,dense"
+    },
+    {
+      "label": "rev-r2-R-RAND",
+      "configId": "R-RAND",
+      "configLabel": "Gate acak, anggaran eskalasi sama dengan A0 (live)",
+      "rep": 2,
+      "env": {
+        "RAQA_GATE_MODE": "random",
+        "RAQA_GATE_RANDOM_RATE": "0.5455",
+        "RAQA_GATE_RANDOM_SEED": "2028"
+      },
+      "exitCode": 0,
+      "seconds": 803.07,
+      "cli": "scripts/run-scenarios.js --label rev-r2-R-RAND --ids S-SMOKE-01,S-NAV-02,S-HOME-01,S-HOME-02,S-HOME-03,S-HOME-04,S-HOME-05,S-HOME-06,S-NEWS-01,S-NEWS-05,S-NEWS-06,S-NEWS-07,S-NEWS-09,S-AUTH-01,S-AUTH-02,S-AUTH-03,S-AUTH-05 --max-steps 8 --memory-dir /var/folders/cn/wjs9rhzd4fs4nms594v411v40000gn/T/raqa-mem-rev-r2-R-RAND-NvxDBG --no-persist --reviewer stub --screenshots --sources catalog,traces,defects,qa_docs,verdicts --retrievers bm25,dense"
+    },
+    {
+      "label": "rev-r2-R-NONE",
+      "configId": "R-NONE",
+      "configLabel": "Tanpa eskalasi berbasis skor (hanya audit 5%)",
+      "rep": 2,
+      "env": {
+        "RAQA_GATE_MODE": "none"
+      },
+      "exitCode": 0,
+      "seconds": 1122.104,
+      "cli": "scripts/run-scenarios.js --label rev-r2-R-NONE --ids S-SMOKE-01,S-NAV-02,S-HOME-01,S-HOME-02,S-HOME-03,S-HOME-04,S-HOME-05,S-HOME-06,S-NEWS-01,S-NEWS-05,S-NEWS-06,S-NEWS-07,S-NEWS-09,S-AUTH-01,S-AUTH-02,S-AUTH-03,S-AUTH-05 --max-steps 8 --memory-dir /var/folders/cn/wjs9rhzd4fs4nms594v411v40000gn/T/raqa-mem-rev-r2-R-NONE-cEBC78 --no-persist --reviewer stub --screenshots --sources catalog,traces,defects,qa_docs,verdicts --retrievers bm25,dense"
+    },
+    {
+      "label": "rev-r2-R-PLANNER",
+      "configId": "R-PLANNER",
+      "configLabel": "Aturan berhenti: hanya done=true planner; pengulangan = stagnasi",
+      "rep": 2,
+      "env": {
+        "RAQA_STOP_RULE": "planner"
+      },
+      "exitCode": 0,
+      "seconds": 960.637,
+      "cli": "scripts/run-scenarios.js --label rev-r2-R-PLANNER --ids S-SMOKE-01,S-NAV-02,S-HOME-01,S-HOME-02,S-HOME-03,S-HOME-04,S-HOME-05,S-HOME-06,S-NEWS-01,S-NEWS-05,S-NEWS-06,S-NEWS-07,S-NEWS-09,S-AUTH-01,S-AUTH-02,S-AUTH-03,S-AUTH-05 --max-steps 8 --memory-dir /var/folders/cn/wjs9rhzd4fs4nms594v411v40000gn/T/raqa-mem-rev-r2-R-PLANNER-sTPTOr --no-persist --reviewer stub --screenshots --sources catalog,traces,defects,qa_docs,verdicts --retrievers bm25,dense"
+    },
+    {
+      "label": "rev-r2-R-CHECK",
+      "configId": "R-CHECK",
+      "configLabel": "Aturan berhenti: completion check LLM saat pengulangan pertama",
+      "rep": 2,
+      "env": {
+        "RAQA_STOP_RULE": "check"
+      },
+      "exitCode": 0,
+      "seconds": 663.249,
+      "cli": "scripts/run-scenarios.js --label rev-r2-R-CHECK --ids S-SMOKE-01,S-NAV-02,S-HOME-01,S-HOME-02,S-HOME-03,S-HOME-04,S-HOME-05,S-HOME-06,S-NEWS-01,S-NEWS-05,S-NEWS-06,S-NEWS-07,S-NEWS-09,S-AUTH-01,S-AUTH-02,S-AUTH-03,S-AUTH-05 --max-steps 8 --memory-dir /var/folders/cn/wjs9rhzd4fs4nms594v411v40000gn/T/raqa-mem-rev-r2-R-CHECK-4pGWxf --no-persist --reviewer stub --screenshots --sources catalog,traces,defects,qa_docs,verdicts --retrievers bm25,dense"
+    },
+    {
+      "label": "rev-r2-R-A1N",
+      "configId": "R-A1N",
+      "configLabel": "A1' tanpa retrieval, c_act netral (=1)",
+      "rep": 2,
+      "env": {
+        "RAQA_NORET_NEUTRAL": "1"
+      },
+      "exitCode": 0,
+      "seconds": 482.854,
+      "cli": "scripts/run-scenarios.js --label rev-r2-R-A1N --ids S-SMOKE-01,S-NAV-02,S-HOME-01,S-HOME-02,S-HOME-03,S-HOME-04,S-HOME-05,S-HOME-06,S-NEWS-01,S-NEWS-05,S-NEWS-06,S-NEWS-07,S-NEWS-09,S-AUTH-01,S-AUTH-02,S-AUTH-03,S-AUTH-05 --max-steps 8 --memory-dir /var/folders/cn/wjs9rhzd4fs4nms594v411v40000gn/T/raqa-mem-rev-r2-R-A1N-dCopk6 --no-persist --reviewer stub --screenshots --no-retrieval"
+    },
+    {
+      "label": "rev-r3-R-FULL",
+      "configId": "R-FULL",
+      "configLabel": "Gate penuh (= A0; juga run acuan aplikasi bersih untuk eksperimen fault)",
+      "rep": 3,
+      "env": {
+        "RAQA_GATE_MODE": "full"
+      },
+      "exitCode": 0,
+      "seconds": 663.391,
+      "cli": "scripts/run-scenarios.js --label rev-r3-R-FULL --ids S-SMOKE-01,S-NAV-02,S-HOME-01,S-HOME-02,S-HOME-03,S-HOME-04,S-HOME-05,S-HOME-06,S-NEWS-01,S-NEWS-05,S-NEWS-06,S-NEWS-07,S-NEWS-09,S-AUTH-01,S-AUTH-02,S-AUTH-03,S-AUTH-05 --max-steps 8 --memory-dir /var/folders/cn/wjs9rhzd4fs4nms594v411v40000gn/T/raqa-mem-rev-r3-R-FULL-mGRy30 --no-persist --reviewer stub --screenshots --sources catalog,traces,defects,qa_docs,verdicts --retrievers bm25,dense"
+    },
+    {
+      "label": "rev-r3-R-RULE",
+      "configId": "R-RULE",
+      "configLabel": "Gate aturan self-referential saja (live)",
+      "rep": 3,
+      "env": {
+        "RAQA_GATE_MODE": "rule"
+      },
+      "exitCode": 0,
+      "seconds": 630.811,
+      "cli": "scripts/run-scenarios.js --label rev-r3-R-RULE --ids S-SMOKE-01,S-NAV-02,S-HOME-01,S-HOME-02,S-HOME-03,S-HOME-04,S-HOME-05,S-HOME-06,S-NEWS-01,S-NEWS-05,S-NEWS-06,S-NEWS-07,S-NEWS-09,S-AUTH-01,S-AUTH-02,S-AUTH-03,S-AUTH-05 --max-steps 8 --memory-dir /var/folders/cn/wjs9rhzd4fs4nms594v411v40000gn/T/raqa-mem-rev-r3-R-RULE-xDrPiZ --no-persist --reviewer stub --screenshots --sources catalog,traces,defects,qa_docs,verdicts --retrievers bm25,dense"
+    },
+    {
+      "label": "rev-r3-R-RAND",
+      "configId": "R-RAND",
+      "configLabel": "Gate acak, anggaran eskalasi sama dengan A0 (live)",
+      "rep": 3,
+      "env": {
+        "RAQA_GATE_MODE": "random",
+        "RAQA_GATE_RANDOM_RATE": "0.5455",
+        "RAQA_GATE_RANDOM_SEED": "2029"
+      },
+      "exitCode": 0,
+      "seconds": 858.487,
+      "cli": "scripts/run-scenarios.js --label rev-r3-R-RAND --ids S-SMOKE-01,S-NAV-02,S-HOME-01,S-HOME-02,S-HOME-03,S-HOME-04,S-HOME-05,S-HOME-06,S-NEWS-01,S-NEWS-05,S-NEWS-06,S-NEWS-07,S-NEWS-09,S-AUTH-01,S-AUTH-02,S-AUTH-03,S-AUTH-05 --max-steps 8 --memory-dir /var/folders/cn/wjs9rhzd4fs4nms594v411v40000gn/T/raqa-mem-rev-r3-R-RAND-OzsQ8a --no-persist --reviewer stub --screenshots --sources catalog,traces,defects,qa_docs,verdicts --retrievers bm25,dense"
+    },
+    {
+      "label": "rev-r3-R-NONE",
+      "configId": "R-NONE",
+      "configLabel": "Tanpa eskalasi berbasis skor (hanya audit 5%)",
+      "rep": 3,
+      "env": {
+        "RAQA_GATE_MODE": "none"
+      },
+      "exitCode": 0,
+      "seconds": 492.511,
+      "cli": "scripts/run-scenarios.js --label rev-r3-R-NONE --ids S-SMOKE-01,S-NAV-02,S-HOME-01,S-HOME-02,S-HOME-03,S-HOME-04,S-HOME-05,S-HOME-06,S-NEWS-01,S-NEWS-05,S-NEWS-06,S-NEWS-07,S-NEWS-09,S-AUTH-01,S-AUTH-02,S-AUTH-03,S-AUTH-05 --max-steps 8 --memory-dir /var/folders/cn/wjs9rhzd4fs4nms594v411v40000gn/T/raqa-mem-rev-r3-R-NONE-ANj3A8 --no-persist --reviewer stub --screenshots --sources catalog,traces,defects,qa_docs,verdicts --retrievers bm25,dense"
+    },
+    {
+      "label": "rev-r3-R-PLANNER",
+      "configId": "R-PLANNER",
+      "configLabel": "Aturan berhenti: hanya done=true planner; pengulangan = stagnasi",
+      "rep": 3,
+      "env": {
+        "RAQA_STOP_RULE": "planner"
+      },
+      "exitCode": 0,
+      "seconds": 572.837,
+      "cli": "scripts/run-scenarios.js --label rev-r3-R-PLANNER --ids S-SMOKE-01,S-NAV-02,S-HOME-01,S-HOME-02,S-HOME-03,S-HOME-04,S-HOME-05,S-HOME-06,S-NEWS-01,S-NEWS-05,S-NEWS-06,S-NEWS-07,S-NEWS-09,S-AUTH-01,S-AUTH-02,S-AUTH-03,S-AUTH-05 --max-steps 8 --memory-dir /var/folders/cn/wjs9rhzd4fs4nms594v411v40000gn/T/raqa-mem-rev-r3-R-PLANNER-AjJIU1 --no-persist --reviewer stub --screenshots --sources catalog,traces,defects,qa_docs,verdicts --retrievers bm25,dense"
+    },
+    {
+      "label": "rev-r3-R-CHECK",
+      "configId": "R-CHECK",
+      "configLabel": "Aturan berhenti: completion check LLM saat pengulangan pertama",
+      "rep": 3,
+      "env": {
+        "RAQA_STOP_RULE": "check"
+      },
+      "exitCode": 0,
+      "seconds": 680.49,
+      "cli": "scripts/run-scenarios.js --label rev-r3-R-CHECK --ids S-SMOKE-01,S-NAV-02,S-HOME-01,S-HOME-02,S-HOME-03,S-HOME-04,S-HOME-05,S-HOME-06,S-NEWS-01,S-NEWS-05,S-NEWS-06,S-NEWS-07,S-NEWS-09,S-AUTH-01,S-AUTH-02,S-AUTH-03,S-AUTH-05 --max-steps 8 --memory-dir /var/folders/cn/wjs9rhzd4fs4nms594v411v40000gn/T/raqa-mem-rev-r3-R-CHECK-t3mNjr --no-persist --reviewer stub --screenshots --sources catalog,traces,defects,qa_docs,verdicts --retrievers bm25,dense"
+    },
+    {
+      "label": "rev-r3-R-A1N",
+      "configId": "R-A1N",
+      "configLabel": "A1' tanpa retrieval, c_act netral (=1)",
+      "rep": 3,
+      "env": {
+        "RAQA_NORET_NEUTRAL": "1"
+      },
+      "exitCode": 0,
+      "seconds": 464.816,
+      "cli": "scripts/run-scenarios.js --label rev-r3-R-A1N --ids S-SMOKE-01,S-NAV-02,S-HOME-01,S-HOME-02,S-HOME-03,S-HOME-04,S-HOME-05,S-HOME-06,S-NEWS-01,S-NEWS-05,S-NEWS-06,S-NEWS-07,S-NEWS-09,S-AUTH-01,S-AUTH-02,S-AUTH-03,S-AUTH-05 --max-steps 8 --memory-dir /var/folders/cn/wjs9rhzd4fs4nms594v411v40000gn/T/raqa-mem-rev-r3-R-A1N-MhZvNm --no-persist --reviewer stub --screenshots --no-retrieval"
+    }
+  ],
+  "finishedAt": "2026-12-14T06:05:12.955Z"
+}

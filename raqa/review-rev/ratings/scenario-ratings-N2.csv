@@ -1,0 +1,43 @@
+item_id,covered_criteria_numbers,overall_full_partial_none,tautology_yes_no,comment
+RS101,,none,yes,"Nilai ekspektasi hanya nama atribut ('href'/'placeholder'), bukan nilai nyata; tidak menguji kriteria apa pun."
+RS102,1,partial,no,"Assertion diulang identik. H1 ""Berita Terbaru"" tidak diperiksa."
+RS103,1,full,no,Kriteria tunggal teruji. Assertion diulang identik. Slash akhir tidak ada di kriteria.
+RS104,,none,no,"Hanya href tautan Tsanawiyyah (diulang); keberadaan anchor, #muallimin, dan alumni <400 tidak diuji."
+RS105,,none,no,Hanya href kartu (diulang 3x); H1 artikel tidak diperiksa.
+RS106,,none,yes,Daftar PSB bukan item dropdown; Info PSB memakai nilai placeholder.
+RS107,,none,no,"Hanya href tautan ""2""; kartu halaman 1 dan 2 tidak diperiksa."
+RS108,,none,yes,"Memeriksa nilai email yang baru diisi (selalu benar); pesan galat, tetap di /login, password kosong tidak diuji."
+RS109,1,full,no,Assertion diulang identik. Slash akhir tidak ada di kriteria.
+RS110,,none,yes,"Link CTA, bukan kartu berita; langkah kedua memakai nilai placeholder."
+RS111,,none,yes,"Nilai ekspektasi hanya nama atribut ('href'/'placeholder'), bukan nilai nyata; tidak menguji kriteria apa pun."
+RS112,2,partial,no,Judul diperiksa 3x identik; status HTTP dan heading utama tidak diuji.
+RS113,,none,no,Prefiks host terpenuhi oleh tautan internal mana pun; tidak membuktikan tujuan = root.
+RS114,2,partial,no,"Hanya WhatsApp (diulang 3x); Facebook, Twitter, dan breadcrumb tidak diuji."
+RS115,,none,yes,"Nilai ekspektasi hanya nama atribut ('href'/'placeholder'), bukan nilai nyata; tidak menguji kriteria apa pun. Submit form kosong tidak dilakukan."
+RS116,1,full,no,"Langkah 1 tanpa slash (sesuai kriteria), langkah 2-3 dengan slash; redundan."
+RS117,,none,no,"Hanya href kartu (diulang); URL tujuan, H1, dan tanggal tidak diperiksa."
+RS118,,none,no,Daftar PSB bukan item dropdown; tidak berkaitan dengan goal.
+RS119,,none,yes,"Value berisi """" selalu benar; submit kosong dan validasi tidak diuji."
+RS120,,none,yes,"Nilai ekspektasi hanya nama atribut ('href'/'placeholder'), bukan nilai nyata; tidak menguji kriteria apa pun."
+RS121,,none,yes,"aria-expanded berisi ""aria-expanded"" bukan nilai nyata; seharusnya klik lalu cek true/jawaban terlihat."
+RS122,,none,no,Hanya href kartu (diulang); H1 artikel tidak diperiksa.
+RS123,1,full,no,"Assertion diulang identik. (4x); langkah 1 tanpa slash, sisanya dengan slash."
+RS124,3,partial,no,Heading diperiksa 2x identik; status HTTP dan judul halaman tidak diuji.
+RS125,1,full,no,"Langkah 1 tanpa slash, langkah 2 dengan slash; redundan."
+RS126,,none,no,Hanya href tautan artikel lain (diulang 3x); tidak ada pemeriksaan bahwa artikel yang sedang dibaca tidak ada di daftar.
+RS127,,none,yes,"Nilai ekspektasi hanya nama atribut ('href'/'placeholder'), bukan nilai nyata; tidak menguji kriteria apa pun."
+RS128,,none,no,Hanya href tautan artikel lain (diulang); pengecualian artikel saat ini tidak diuji.
+RS129,,none,no,"Link CTA, bukan kartu berita pertama; H1 tidak diperiksa."
+RS130,,none,yes,"Langkah 2 memakai nilai placeholder; langkah 1 hanya href kartu. URL tujuan, H1, tanggal tidak diuji."
+RS131,,none,yes,"Nilai ekspektasi hanya nama atribut ('href'/'placeholder'), bukan nilai nyata; tidak menguji kriteria apa pun."
+RS132,1,full,no,"Langkah 1 tanpa slash, sisanya dengan slash; redundan."
+RS133,,none,no,"href ""#"" pada pemicu dropdown tidak menguji item dropdown, URL tujuan, atau heading."
+RS134,1,full,no,Assertion diulang identik.
+RS135,1,full,no,"Diulang 4x; langkah 1 tanpa slash, sisanya dengan slash."
+RS136,,none,no,Lihat Semua bukan kartu berita pertama; H1 tidak diperiksa.
+RS137,,none,no,"Link CTA, bukan kartu berita pertama; H1 tidak diperiksa."
+RS138,,none,yes,"Nilai ekspektasi hanya nama atribut ('href'/'placeholder'), bukan nilai nyata; tidak menguji kriteria apa pun. Penolakan kredensial tidak diuji."
+RS139,,none,yes,"Nilai ekspektasi hanya nama atribut ('href'/'placeholder'), bukan nilai nyata; tidak menguji kriteria apa pun."
+RS140,2,partial,no,"Hanya WhatsApp (diulang); Facebook, Twitter, dan breadcrumb tidak diuji."
+RS141,,none,yes,"Nilai ekspektasi hanya nama atribut ('href'/'placeholder'), bukan nilai nyata; tidak menguji kriteria apa pun."
+RS142,,none,no,"Hanya href kartu; URL tujuan, H1, dan tanggal tidak diperiksa."

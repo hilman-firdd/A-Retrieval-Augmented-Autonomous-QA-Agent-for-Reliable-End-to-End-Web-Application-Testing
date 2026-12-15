@@ -1,0 +1,3 @@
+item_id,caused_by_fault_yes_no_unsure,comment
+RF001,no,"Langkah meminta aria-expanded tombol 'Selengkapnya' berisi 'Selengkapnya', padahal atributnya null dan nilai wajarnya true/false. Kegagalan berasal dari assertion yang keliru, tidak terkait fault tahun/bulan pada halaman arsip."
+RF002,no,"Langkah meminta aria-expanded tombol 'Selengkapnya' berisi 'Selengkapnya', padahal atributnya null dan nilai wajarnya true/false. Kegagalan berasal dari assertion yang keliru, tidak terkait fault hitungan kategori di sidebar berita."

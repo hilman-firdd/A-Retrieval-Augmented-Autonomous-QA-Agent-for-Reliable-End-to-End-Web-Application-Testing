@@ -1,0 +1,28 @@
+item_id,R1_relevance_0_1_2,R2_correct_yes_no_unsure,R3_decision_accept_edit_reject,comment
+RL101,0,unsure,reject,"Daftar PSB adalah CTA, bukan item dropdown; tidak menguji kriteria dropdown."
+RL102,0,no,reject,"Nilai ekspektasi hanya nama atribut ('href'/'placeholder'), bukan nilai nyata; tidak menguji kriteria apa pun. Info PSB adalah pemicu dropdown."
+RL103,0,unsure,reject,"Info Terbaru adalah CTA ke daftar berita, bukan kartu berita pertama; tidak memeriksa H1 artikel."
+RL104,0,no,reject,"Nilai ekspektasi hanya nama atribut ('href'/'placeholder'), bukan nilai nyata; tidak menguji kriteria apa pun."
+RL105,1,yes,edit,"Hanya memeriksa href kartu (prasyarat). Perlu klik lalu cek URL, H1, dan tanggal sesuai kriteria."
+RL106,1,yes,edit,"Hanya memeriksa href kartu (prasyarat). Perlu klik lalu cek URL, H1, dan tanggal sesuai kriteria."
+RL107,2,yes,accept,Memeriksa tautan WhatsApp memuat URL artikel (kriteria 2). Facebook/Twitter dan breadcrumb perlu langkah terpisah.
+RL108,2,unsure,edit,Kriteria: href https://psb.pesantrenpersis27.com (tanpa slash); ekspektasi memakai slash akhir sehingga lebih rapuh/tidak persis sama. Hapus slash dan spasi di nama link.
+RL109,1,yes,edit,"Hanya memeriksa href tautan, belum membuktikan anchor ada di halaman santri (#tsanawiyyah/#muallimin) atau status alumni <400. Nama link memuat angka (99) yang rapuh."
+RL110,1,yes,edit,"Prefiks host cocok dengan tautan internal mana pun, tidak membuktikan tujuannya root. Pakai href persis atau cek URL setelah klik."
+RL111,1,yes,edit,"Hanya memeriksa href tautan, belum membuktikan anchor ada di halaman santri (#tsanawiyyah/#muallimin) atau status alumni <400. Nama link memuat angka (99) yang rapuh."
+RL112,0,unsure,reject,"Info Terbaru adalah CTA, bukan kartu berita pertama; tidak memeriksa H1 artikel."
+RL113,0,no,reject,"Nilai ekspektasi hanya nama atribut ('href'/'placeholder'), bukan nilai nyata; tidak menguji kriteria apa pun. Seharusnya href memuat /portal/berita lalu cek H1 ""Berita Terbaru""."
+RL114,2,unsure,edit,Kriteria: href https://psb.pesantrenpersis27.com (tanpa slash); ekspektasi memakai slash akhir sehingga lebih rapuh/tidak persis sama. Hapus slash dan spasi di nama link.
+RL115,2,unsure,edit,Kriteria: href https://psb.pesantrenpersis27.com (tanpa slash); ekspektasi memakai slash akhir sehingga lebih rapuh/tidak persis sama. Hapus slash dan spasi di nama link.
+RL116,0,no,reject,"Nilai ekspektasi hanya nama atribut ('href'/'placeholder'), bukan nilai nyata; tidak menguji kriteria apa pun. Seharusnya href memuat /portal/berita."
+RL117,2,unsure,edit,Kriteria: href https://psb.pesantrenpersis27.com (tanpa slash); ekspektasi memakai slash akhir sehingga lebih rapuh/tidak persis sama. Hapus slash dan spasi di nama link.
+RL118,2,yes,accept,"Memeriksa kriteria 3. Catatan: tanda ""+"" pada judul tampak dekoratif, nama aksesibel bisa berbeda; periksa lokator."
+RL119,0,no,reject,"Nilai ekspektasi hanya nama atribut ('href'/'placeholder'), bukan nilai nyata; tidak menguji kriteria apa pun."
+RL120,0,no,reject,"Nilai ekspektasi hanya nama atribut ('href'/'placeholder'), bukan nilai nyata; tidak menguji kriteria apa pun. Link berita, bukan kontrol Selengkapnya/modal."
+RL121,0,no,reject,"Nilai ekspektasi hanya nama atribut ('href'/'placeholder'), bukan nilai nyata; tidak menguji kriteria apa pun. SIMASIS adalah pemicu dropdown."
+RL122,1,yes,edit,"Hanya memeriksa href kartu (prasyarat). Perlu klik lalu cek URL, H1, dan tanggal sesuai kriteria."
+RL123,0,no,reject,"Nilai ekspektasi hanya nama atribut ('href'/'placeholder'), bukan nilai nyata; tidak menguji kriteria apa pun. Link berita, bukan kontrol Selengkapnya/modal."
+RL124,0,no,reject,"Nilai ekspektasi hanya nama atribut ('href'/'placeholder'), bukan nilai nyata; tidak menguji kriteria apa pun. Lebih baik: cek textbox terlihat/placeholder sesungguhnya, password bertipe password, token CSRF ada."
+RL125,1,yes,edit,"Menunjukkan artikel lain ada di daftar terkait, tetapi tidak memeriksa bahwa artikel yang sedang dibaca tidak ada di daftar."
+RL126,0,no,reject,"Nilai ekspektasi hanya nama atribut ('href'/'placeholder'), bukan nilai nyata; tidak menguji kriteria apa pun. Info PSB adalah pemicu dropdown."
+RL127,0,no,reject,"Nilai ekspektasi hanya nama atribut ('href'/'placeholder'), bukan nilai nyata; tidak menguji kriteria apa pun."

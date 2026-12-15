@@ -1,0 +1,24 @@
+item_id,kind,goal,acceptance_criteria,content,ratings_anonymized,covered_criteria_numbers,R1_relevance_0_1_2,R2_correct_yes_no_unsure,reason
+S004,scenario,Opening an article from the list shows consistent data.,"1. URL equals card href
+2. H1 equals card title
+3. Publication date equals card date","1. Check that link ""SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027"" has attribute href containing ""http://127.0.0.1:8000/portal/silaturahmi-orang-tua-santri-baru-ta-2026-2027""
+2. Check that link ""SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027"" has attribute href containing ""http://127.0.0.1:8000/portal/silaturahmi-orang-tua-santri-baru-ta-2026-2027""",A: 1 | B: 1 | C: (kosong),1,,,tidak ada alasan yang konkrit tpi kalo di cek actualnya tidak ada perbedaan dan sudah sesuai
+S005,scenario,Opening an article from the list shows consistent data.,"1. URL equals card href
+2. H1 equals card title
+3. Publication date equals card date","1. Check that link ""SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027"" has attribute href containing ""http://127.0.0.1:8000/portal/silaturahmi-orang-tua-santri-baru-ta-2026-2027""
+2. Check that link ""SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027"" has attribute href containing ""http://127.0.0.1:8000/portal/silaturahmi-orang-tua-santri-baru-ta-2026-2027""",A: (kosong) | B: 1 | C: 1,1,,,tidak ada alasan yang konkrit tpi kalo di cek actualnya tidak ada perbedaan dan sudah sesuai
+S006,scenario,A visitor opens a student article from the list.,1. Article H1 equals the card title,"1. Check that link ""Menata Amal Shalih dalam Skala Prioritas"" has attribute href containing ""http://127.0.0.1:8000/portal/menata-amal-shalih-dalam-skala-prioritas""
+2. Check that link ""Menata Amal Shalih dalam Skala Prioritas"" has attribute href containing ""http://127.0.0.1:8000/portal/menata-amal-shalih-dalam-skala-prioritas""",A: (kosong) | B: 1 | C: (kosong),1,,,tidak ada alasan yang konkrit tpi kalo di cek actualnya tidak ada perbedaan dan sudah sesuai
+S007,scenario,Opening an article from the list shows consistent data.,"1. URL equals card href
+2. H1 equals card title
+3. Publication date equals card date","1. Check that link ""SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027"" has attribute href containing ""http://127.0.0.1:8000/portal/silaturahmi-orang-tua-santri-baru-ta-2026-2027""
+2. Check that link ""SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027"" has attribute href containing ""http://127.0.0.1:8000/portal/silaturahmi-orang-tua-santri-baru-ta-2026-2027""",A: 1 | B: (kosong) | C: 1,1,,,tidak ada alasan yang konkrit tpi kalo di cek actualnya tidak ada perbedaan dan sudah sesuai
+S020,scenario,'Kembali ke Landing Page' returns to the portal.,1. URL is the portal root,"1. Check that link ""Kembali ke Landing Page"" has attribute href containing ""http://127.0.0.1:8000""
+2. Check that link ""Kembali ke Landing Page"" has attribute href containing ""http://127.0.0.1:8000""",A: 1 | B: (kosong) | C: 1,1,,,tidak ada alasan yang konkrit tpi kalo di cek actualnya tidak ada perbedaan dan sudah sesuai
+S021,scenario,Opening an article from the list shows consistent data.,"1. URL equals card href
+2. H1 equals card title
+3. Publication date equals card date","1. Check that link ""SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027"" has attribute href containing ""http://127.0.0.1:8000/portal/silaturahmi-orang-tua-santri-baru-ta-2026-2027""
+2. Check that link ""SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027"" has attribute href containing ""http://127.0.0.1:8000/portal/silaturahmi-orang-tua-santri-baru-ta-2026-2027""",A: 1 | B: (kosong) | C: 1,1,,,tidak ada alasan yang konkrit tpi kalo di cek actualnya tidak ada perbedaan dan sudah sesuai
+L036,step,Invalid credentials are rejected with a clear message.,"1. Remains on /login
+2. Error message visible
+3. Password field is cleared","Check that textbox ""Password"" has attribute value containing ""clear""","A: relevance 2, correct no | B: relevance 1, correct no | C: relevance 2, correct no",,0,yes,tidak ada alasan yang konkrit tpi kalo di cek actualnya tidak ada perbedaan dan sudah sesuai

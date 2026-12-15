@@ -1,0 +1,41 @@
+{
+  "label": "rev-r3-R-A1N",
+  "retrieval": false,
+  "sources": [],
+  "retrievers": [],
+  "corpus": {},
+  "reviewer": "stub",
+  "persistMemory": false,
+  "memoryDir": "/var/folders/cn/wjs9rhzd4fs4nms594v411v40000gn/T/raqa-mem-rev-r3-R-A1N-MhZvNm",
+  "auditSeed": 1,
+  "auditRate": 0.05,
+  "tau": 0.8,
+  "seed": 42,
+  "maxSteps": 8,
+  "model": "qwen3:4b",
+  "llmTimeoutMs": 300000,
+  "gateMode": "full",
+  "gateRandomRate": null,
+  "gateRandomSeed": null,
+  "stopRule": "repeat",
+  "noRetrievalNeutral": true,
+  "stopReasons": {
+    "infra": 10,
+    "repeat": 3,
+    "rejected": 3,
+    "exec-fail": 1
+  },
+  "scenarios": 17,
+  "done": 3,
+  "verdicts": {
+    "INCOMPLETE": 13,
+    "PASS": 3,
+    "FAIL": 1
+  },
+  "tsrPct": 17.65,
+  "harPct": 0,
+  "totalSteps": 10,
+  "escalations": 4,
+  "compiledCount": 3,
+  "generatedAt": "2026-12-14T06:05:12.894Z"
+}

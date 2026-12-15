@@ -1,0 +1,28 @@
+item_id,R1_relevance_0_1_2,R2_correct_yes_no_unsure,R3_decision_accept_edit_reject,comment
+RL101,1,yes,edit,"Hanya href; tidak membuka dropdown. Belum pasti ""Daftar PSB"" adalah item dropdown."
+RL102,1,no,edit,"Elemen sesuai, tetapi nilai ""href"" keliru (nama atribut, bukan URL)."
+RL103,1,yes,edit,Hanya memeriksa href; perlu klik dan verifikasi halaman tujuan.
+RL104,0,no,reject,"""Lihat Semua"" bukan item berita pertama; nilai ""href"" keliru."
+RL105,1,yes,edit,Hanya memeriksa href; perlu klik dan verifikasi halaman tujuan.
+RL106,1,yes,edit,Hanya memeriksa href; perlu klik dan verifikasi halaman tujuan.
+RL107,2,yes,accept,"Memeriksa URL artikel di tautan WhatsApp; Facebook, Twitter, breadcrumb belum."
+RL108,2,yes,accept,Memeriksa langsung href yang diminta kriteria.
+RL109,1,yes,edit,Hanya memeriksa href; perlu klik dan verifikasi halaman tujuan.
+RL110,1,yes,edit,"Tidak mengklik; ""contains"" URL root juga lolos untuk URL internal lain."
+RL111,1,yes,edit,Hanya memeriksa href; perlu klik dan verifikasi halaman tujuan.
+RL112,1,yes,edit,Hanya memeriksa href; perlu klik dan verifikasi halaman tujuan.
+RL113,1,no,edit,"Elemen sesuai, tetapi nilai ""href"" keliru (nama atribut, bukan URL)."
+RL114,2,yes,accept,Memeriksa langsung href yang diminta kriteria.
+RL115,2,yes,accept,Memeriksa langsung href yang diminta kriteria.
+RL116,1,no,edit,"Elemen sesuai, tetapi nilai ""href"" keliru (nama atribut, bukan URL)."
+RL117,2,yes,accept,Memeriksa langsung href yang diminta kriteria.
+RL118,2,yes,accept,Memeriksa langsung heading utama (kriteria 3).
+RL119,1,no,edit,"Elemen sesuai, tetapi nilai ""href"" keliru (nama atribut, bukan URL)."
+RL120,0,no,reject,"Tautan pengumuman, bukan kartu program/modal; nilai ""href"" keliru."
+RL121,1,no,edit,"Elemen sesuai, tetapi nilai ""href"" keliru (nama atribut, bukan URL)."
+RL122,1,yes,edit,Hanya memeriksa href; perlu klik dan verifikasi halaman tujuan.
+RL123,0,no,reject,"Tautan pengumuman, bukan kartu program/modal; nilai ""href"" keliru."
+RL124,1,no,edit,"Elemen sesuai, tetapi placeholder berisi kata ""placeholder"" tampak keliru."
+RL125,1,yes,edit,Tidak membatasi ke daftar terkait dan tidak memeriksa URL saat ini dikecualikan.
+RL126,1,no,edit,"Elemen sesuai, tetapi nilai ""href"" keliru (nama atribut, bukan URL)."
+RL127,1,no,edit,"Elemen sesuai, tetapi nilai ""href"" keliru (nama atribut, bukan URL)."

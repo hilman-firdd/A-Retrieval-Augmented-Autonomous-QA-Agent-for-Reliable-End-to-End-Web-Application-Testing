@@ -1,0 +1,3135 @@
+{
+  "generatedAt": "2026-12-14T01:31:41.905Z",
+  "seed": 2026,
+  "prefixes": [
+    "abl"
+  ],
+  "labels": [
+    "abl-A0",
+    "abl-A1",
+    "abl-A2",
+    "abl-A3",
+    "abl-A6",
+    "abl-A7"
+  ],
+  "cleanLabels": [],
+  "faultLabels": [],
+  "cleanFailScenarios": [],
+  "steps": [
+    {
+      "itemId": "RL001",
+      "scenarioId": "S-AUTH-03",
+      "plain": "Check that textbox \"Email atau Username\" has attribute value containing \"email@example.com\"",
+      "fingerprint": "[\"expectAttribute\",\"textbox\",\"Email atau Username\",\"value\",\"email@example.com\",\"exact\",\"main > textbox 'Email atau Username'\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A1",
+          "configId": "A1",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL002",
+      "scenarioId": "S-HOME-01",
+      "plain": "Check that link \"Daftar PSB \" has attribute href containing \"https://psb.pesantrenpersis27.com\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"Daftar PSB \",\"href\",\"https://psb.pesantrenpersis27.com\",\"href\",\"catalog:S-HOME-01#0\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A3",
+          "configId": "A3",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": null,
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        }
+      ]
+    },
+    {
+      "itemId": "RL003",
+      "scenarioId": "S-AUTH-01",
+      "plain": "Check that textbox \"Email atau Username\" has attribute placeholder containing \"placeholder\"",
+      "fingerprint": "[\"expectAttribute\",\"textbox\",\"Email atau Username\",\"placeholder\",\"placeholder\",\"placeholder\",\"catalog:S-AUTH-01#0\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A3",
+          "configId": "A3",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL004",
+      "scenarioId": "S-AUTH-02",
+      "plain": "Check that textbox \"Email atau Username\" has attribute placeholder containing \"placeholder\"",
+      "fingerprint": "[\"expectAttribute\",\"textbox\",\"Email atau Username\",\"placeholder\",\"placeholder\",\"partial\",\"main > textbox > /placeholder\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A7",
+          "configId": "A7",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL005",
+      "scenarioId": "S-NEWS-07",
+      "plain": "Check that link \"SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027\" has attribute href containing \"http://127.0.0.1:8000/portal/silaturahmi-orang-tua-santri-baru-ta-2026-2027\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027\",\"href\",\"http://127.0.0.1:8000/portal/silaturahmi-orang-tua-santri-baru-ta-2026-2027\",\"SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027\",\"article > heading > link\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A2",
+          "configId": "A2",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0.07500000000000001,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL006",
+      "scenarioId": "S-NEWS-01",
+      "plain": "Click link \"2\"",
+      "fingerprint": "[\"click\",\"link\",\"2\",\"href\",\"http://127.0.0.1:8000/portal/berita?page=2\",\"link\",\"navigation > list > listitem > link\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A2",
+          "configId": "A2",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0.3,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL007",
+      "scenarioId": "S-HOME-03",
+      "plain": "Check that link \"99 + Santri aktif Tsanawiyyah \" has attribute href containing \"href\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"99 + Santri aktif Tsanawiyyah \",\"href\",\"href\",\"exact\",\"http://127.0.0.1:8000/portal/halaman/santri#tsanawiyyah\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A7",
+          "configId": "A7",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL008",
+      "scenarioId": "S-AUTH-02",
+      "plain": "Check that textbox \"Email atau Username\" has attribute placeholder containing \"placeholder\"",
+      "fingerprint": "[\"expectAttribute\",\"textbox\",\"Email atau Username\",\"placeholder\",\"placeholder\",\"placeholder\",\"main > textbox > Email atau Username\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A0",
+          "configId": "A0",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A3",
+          "configId": "A3",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A6",
+          "configId": "A6",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "audit",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL009",
+      "scenarioId": "S-NAV-02",
+      "plain": "Check that link \"SIMASIS\" has attribute href containing \"#\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"SIMASIS\",\"href\",\"#\",\"SIMASIS\",\"navigation > list > listitem > link\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A1",
+          "configId": "A1",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "audit",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL010",
+      "scenarioId": "S-HOME-06",
+      "plain": "Check that button \"Bagaimana syarat masuk PPI 27?\" has attribute aria-expanded containing \"aria-expanded\"",
+      "fingerprint": "[\"expectAttribute\",\"button\",\"Bagaimana syarat masuk PPI 27?\",\"aria-expanded\",\"aria-expanded\",\"partial\",\"contentinfo > list > listitem > link\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A0",
+          "configId": "A0",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A1",
+          "configId": "A1",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A6",
+          "configId": "A6",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A7",
+          "configId": "A7",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL011",
+      "scenarioId": "S-AUTH-01",
+      "plain": "Check that textbox \"Email atau Username\" has attribute placeholder containing \"placeholder\"",
+      "fingerprint": "[\"expectAttribute\",\"textbox\",\"Email atau Username\",\"placeholder\",\"placeholder\",\"placeholder\",\"main > textbox > placeholder\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A0",
+          "configId": "A0",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A1",
+          "configId": "A1",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL012",
+      "scenarioId": "S-NAV-02",
+      "plain": "Check that link \"Info PSB\" has attribute href containing \"href\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"Info PSB\",\"href\",\"href\",\"Info PSB\",\"navigation > list > listitem > link\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A2",
+          "configId": "A2",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL013",
+      "scenarioId": "S-HOME-03",
+      "plain": "Check that link \"364 + Alumni tersebar di nusantara \" has attribute href containing \"http://127.0.0.1:8000/portal/halaman/alumni\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"364 + Alumni tersebar di nusantara \",\"href\",\"http://127.0.0.1:8000/portal/halaman/alumni\",\"364 + Alumni tersebar di nusantara \",\"link\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A6",
+          "configId": "A6",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL014",
+      "scenarioId": "S-NEWS-01",
+      "plain": "Check that link \"2\" has attribute href containing \"http://127.0.0.1:8000/portal/berita?page=2\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"2\",\"href\",\"http://127.0.0.1:8000/portal/berita?page=2\",\"2\",\"navigation > list > listitem > link\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A0",
+          "configId": "A0",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0.3,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A1",
+          "configId": "A1",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A3",
+          "configId": "A3",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0.3,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A6",
+          "configId": "A6",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0.3,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A7",
+          "configId": "A7",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0.3,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL015",
+      "scenarioId": "S-NEWS-07",
+      "plain": "Check that link \"SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027\" has attribute href containing \"http://127.0.0.1:8000/portal/silaturahmi-orang-tua-santri-baru-ta-2026-2027\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027\",\"href\",\"http://127.0.0.1:8000/portal/silaturahmi-orang-tua-santri-baru-ta-2026-2027\",\"text\",\"article > heading > heading 'Artikel Terkait' > img > text\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A6",
+          "configId": "A6",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0.075,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL016",
+      "scenarioId": "S-NEWS-05",
+      "plain": "Check that link \"SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027\" has attribute href containing \"http://127.0.0.1:8000/portal/silaturahmi-orang-tua-santri-baru-ta-2026-2027\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027\",\"href\",\"http://127.0.0.1:8000/portal/silaturahmi-orang-tua-santri-baru-ta-2026-2027\",\"partial\",\"link\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A3",
+          "configId": "A3",
+          "model": "qwen3:4b",
+          "stepIndex": 2,
+          "gate": "auto",
+          "c_t": 0.925,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": "auto-done: pengulangan step identik",
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A6",
+          "configId": "A6",
+          "model": "qwen3:4b",
+          "stepIndex": 2,
+          "gate": "auto",
+          "c_t": 0.925,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": "auto-done: pengulangan step identik",
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        }
+      ]
+    },
+    {
+      "itemId": "RL017",
+      "scenarioId": "S-HOME-05",
+      "plain": "Check that link \"Lihat Semua\" has attribute href containing \"href\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"Lihat Semua\",\"href\",\"href\",\"Lihat Semua\",\"contentinfo > list > listitem > link\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A3",
+          "configId": "A3",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL018",
+      "scenarioId": "S-AUTH-02",
+      "plain": "Check that textbox \"Email atau Username\" has attribute value containing \"\"",
+      "fingerprint": "[\"expectAttribute\",\"textbox\",\"Email atau Username\",\"value\",\"\",\"expectAttribute\",\"main > textbox 'Email atau Username'\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A1",
+          "configId": "A1",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL019",
+      "scenarioId": "S-AUTH-01",
+      "plain": "Check that textbox \"Email atau Username\" has attribute placeholder containing \"placeholder\"",
+      "fingerprint": "[\"expectAttribute\",\"textbox\",\"Email atau Username\",\"placeholder\",\"placeholder\",\"partial\",\"main > textbox 'Email atau Username' > /placeholder\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A6",
+          "configId": "A6",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL020",
+      "scenarioId": "S-NEWS-09",
+      "plain": "Check that link \"Menata Amal Shalih dalam Skala Prioritas\" has attribute href containing \"http://127.0.0.1:8000/portal/menata-amal-shalih-dalam-skala-prioritas\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"Menata Amal Shalih dalam Skala Prioritas\",\"href\",\"http://127.0.0.1:8000/portal/menata-amal-shalih-dalam-skala-prioritas\",\"partial\",\"link\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A2",
+          "configId": "A2",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": null,
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        }
+      ]
+    },
+    {
+      "itemId": "RL021",
+      "scenarioId": "S-HOME-04",
+      "plain": "Check that button \"Selengkapnya\" has attribute href containing \"href\"",
+      "fingerprint": "[\"expectAttribute\",\"button\",\"Selengkapnya\",\"href\",\"href\",\"partial\",\"catalog:S-HOME-04#0\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A0",
+          "configId": "A0",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A6",
+          "configId": "A6",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A7",
+          "configId": "A7",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL022",
+      "scenarioId": "S-SMOKE-01",
+      "plain": "Check that link \"Daftar PSB \" has attribute href containing \"https://psb.pesantrenpersis27.com\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"Daftar PSB \",\"href\",\"https://psb.pesantrenpersis27.com\",\"Daftar PSB \",\"link\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A6",
+          "configId": "A6",
+          "model": "qwen3:4b",
+          "stepIndex": 2,
+          "gate": "audit",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": "accept",
+          "note": null,
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        }
+      ]
+    },
+    {
+      "itemId": "RL023",
+      "scenarioId": "S-HOME-05",
+      "plain": "Check that link \"Lihat Semua\" has attribute href containing \"href\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"Lihat Semua\",\"href\",\"href\",\"partial\",\"http://127.0.0.1:8000/portal/berita\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A6",
+          "configId": "A6",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL024",
+      "scenarioId": "S-HOME-03",
+      "plain": "Check that link \"99 + Santri aktif Tsanawiyyah\" has attribute href containing \"href\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"99 + Santri aktif Tsanawiyyah\",\"href\",\"href\",\"partial\",\"http://127.0.0.1:8000/portal/halaman/santri#tsanawiyyah\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A0",
+          "configId": "A0",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A6",
+          "configId": "A6",
+          "model": "qwen3:4b",
+          "stepIndex": 2,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL025",
+      "scenarioId": "S-HOME-05",
+      "plain": "Check that link \"Info Terbaru\" has attribute href containing \"http://127.0.0.1:8000/portal/berita\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"Info Terbaru\",\"href\",\"http://127.0.0.1:8000/portal/berita\",\"Info Terbaru\",\"link\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A1",
+          "configId": "A1",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL026",
+      "scenarioId": "S-NAV-02",
+      "plain": "Check that link \"INFO PSB\" has attribute href containing \"href\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"INFO PSB\",\"href\",\"href\",\"href\",\"navigation > list > listitem > link\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A7",
+          "configId": "A7",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL027",
+      "scenarioId": "S-NEWS-05",
+      "plain": "Check that link \"SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027\" has attribute href containing \"http://127.0.0.1:8000/portal/silaturahmi-orang-tua-santri-baru-ta-2026-2027\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027\",\"href\",\"http://127.0.0.1:8000/portal/silaturahmi-orang-tua-santri-baru-ta-2026-2027\",\"exact\",\"link\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A0",
+          "configId": "A0",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "auto",
+          "c_t": 0.925,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": null,
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A6",
+          "configId": "A6",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "auto",
+          "c_t": 0.925,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": null,
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A7",
+          "configId": "A7",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "auto",
+          "c_t": 0.925,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": null,
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        }
+      ]
+    },
+    {
+      "itemId": "RL028",
+      "scenarioId": "S-NEWS-06",
+      "plain": "Check that link \"WhatsApp\" has attribute href containing \"https://wa.me/?text=JIHAD+ISTIMEWA+%26+PELEPASAN+JAMA%E2%80%99AH+HAJI+2026+http%3A%2F%2F127.0.0.1%3A8000%2Fportal%2Fjihad-istimewa-pelepasan-jamaah-haji-2026\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"WhatsApp\",\"href\",\"https://wa.me/?text=JIHAD+ISTIMEWA+%26+PELEPASAN+JAMA%E2%80%99AH+HAJI+2026+http%3A%2F%2F127.0.0.1%3A8000%2Fportal%2Fjihad-istimewa-pelepasan-jamaah-haji-2026\",\"partial\",\"link\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A7",
+          "configId": "A7",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": null,
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        }
+      ]
+    },
+    {
+      "itemId": "RL029",
+      "scenarioId": "S-SMOKE-01",
+      "plain": "Check that link \"Portal Pesantren PERSIS 27 Situaksan\" has attribute href containing \"http://127.0.0.1:8000/portal\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"Portal Pesantren PERSIS 27 Situaksan\",\"href\",\"http://127.0.0.1:8000/portal\",\"exact\",\"navigation > link\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A1",
+          "configId": "A1",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL030",
+      "scenarioId": "S-NEWS-05",
+      "plain": "Check that link \"SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027\" has attribute href containing \"http://127.0.0.1:8000/portal/silaturahmi-orang-tua-santri-baru-ta-2026-2027\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027\",\"href\",\"http://127.0.0.1:8000/portal/silaturahmi-orang-tua-santri-baru-ta-2026-2027\",\"partial\",\"heading\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A3",
+          "configId": "A3",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "auto",
+          "c_t": 0.925,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": null,
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A7",
+          "configId": "A7",
+          "model": "qwen3:4b",
+          "stepIndex": 2,
+          "gate": "auto",
+          "c_t": 0.925,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": "auto-done: pengulangan step identik",
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        }
+      ]
+    },
+    {
+      "itemId": "RL031",
+      "scenarioId": "S-NAV-02",
+      "plain": "Check that link \"INFO PSB\" has attribute href containing \"href\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"INFO PSB\",\"href\",\"href\",\"partial\",\"http://127.0.0.1:8000/portal/halaman/info-psb\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A3",
+          "configId": "A3",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A6",
+          "configId": "A6",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL032",
+      "scenarioId": "S-HOME-04",
+      "plain": "Check that link \"Transaksi Pembelian Tanah 140 m² untuk Perluasan Pesantren PERSIS 27 Situaksan\" has attribute href containing \"href\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"Transaksi Pembelian Tanah 140 m² untuk Perluasan Pesantren PERSIS 27 Situaksan\",\"href\",\"href\",\"exact\",\"http://127.0.0.1:8000/portal/transaksi-pembelian-tanah-140-m2-untuk-perluasan-pesantren-persis-27-situaksan\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A1",
+          "configId": "A1",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL033",
+      "scenarioId": "S-NEWS-07",
+      "plain": "Check that heading \"Artikel Terkait\" is visible",
+      "fingerprint": "[\"expectVisible\",\"heading\",\"Artikel Terkait\",\"level\",\"Artikel Terkait\",\"Artikel Terkait\",\"article > heading\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A1",
+          "configId": "A1",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL034",
+      "scenarioId": "S-HOME-04",
+      "plain": "Click button \"Selengkapnya\"",
+      "fingerprint": "[\"click\",\"button\",\"Selengkapnya\",\"aria-expanded\",\"Selengkapnya\",\"partial\",\"button\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A3",
+          "configId": "A3",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0.7,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": "accept",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL035",
+      "scenarioId": "S-NAV-02",
+      "plain": "Check that link \"INFO PSB\" has attribute href containing \"href\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"INFO PSB\",\"href\",\"href\",\"INFO PSB\",\"navigation > list > listitem > link\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A0",
+          "configId": "A0",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL036",
+      "scenarioId": "S-AUTH-03",
+      "plain": "Check that textbox \"Password\" has attribute value containing \"clear\"",
+      "fingerprint": "[\"expectAttribute\",\"textbox\",\"Password\",\"value\",\"clear\",\"expectVisible\",\"password\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A6",
+          "configId": "A6",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": null,
+          "executionFailed": true,
+          "runDone": false,
+          "runVerdict": "FAIL"
+        }
+      ]
+    },
+    {
+      "itemId": "RL037",
+      "scenarioId": "S-HOME-05",
+      "plain": "Check that link \"Info Terbaru\" has attribute href containing \"href\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"Info Terbaru\",\"href\",\"href\",\"partial\",\"http://127.0.0.1:8000/portal/berita\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A2",
+          "configId": "A2",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL038",
+      "scenarioId": "S-NEWS-09",
+      "plain": "Check that link \"Menata Amal Shalih dalam Skala Prioritas\" has attribute href containing \"http://127.0.0.1:8000/portal/menata-amal-shalih-dalam-skala-prioritas\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"Menata Amal Shalih dalam Skala Prioritas\",\"href\",\"http://127.0.0.1:8000/portal/menata-amal-shalih-dalam-skala-prioritas\",\"partial\",\"page\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A2",
+          "configId": "A2",
+          "model": "qwen3:4b",
+          "stepIndex": 2,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": "auto-done: pengulangan step identik",
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        }
+      ]
+    },
+    {
+      "itemId": "RL039",
+      "scenarioId": "S-HOME-04",
+      "plain": "Check that link \"Panduan SIMASIS\" has attribute href containing \"href\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"Panduan SIMASIS\",\"href\",\"href\",\"Panduan SIMASIS\",\"contentinfo > list > listitem > link\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A2",
+          "configId": "A2",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL040",
+      "scenarioId": "S-NEWS-09",
+      "plain": "Check that link \"Menata Amal Shalih dalam Skala Prioritas\" has attribute href containing \"http://127.0.0.1:8000/portal/menata-amal-shalih-dalam-skala-prioritas\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"Menata Amal Shalih dalam Skala Prioritas\",\"href\",\"http://127.0.0.1:8000/portal/menata-amal-shalih-dalam-skala-prioritas\",\"exact\",\"link\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A1",
+          "configId": "A1",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL041",
+      "scenarioId": "S-AUTH-02",
+      "plain": "Check that button \" Masuk\" has attribute type containing \"type\"",
+      "fingerprint": "[\"expectAttribute\",\"button\",\" Masuk\",\"type\",\"type\",\"submit\",\"button\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A2",
+          "configId": "A2",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL042",
+      "scenarioId": "S-AUTH-03",
+      "plain": "Check that textbox \"Password\" has attribute placeholder containing \"placeholder\"",
+      "fingerprint": "[\"expectAttribute\",\"textbox\",\"Password\",\"placeholder\",\"placeholder\",\"placeholder\",\"password\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A0",
+          "configId": "A0",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A3",
+          "configId": "A3",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A7",
+          "configId": "A7",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL043",
+      "scenarioId": "S-NEWS-06",
+      "plain": "Check that link \"WhatsApp\" has attribute href containing \"https://wa.me/?text=JIHAD+ISTIMEWA+%26+PELEPASAN+JAMA%E2%80%99AH+HAJI+2026+http%3A%2F%2F127.0.0.1%3A8000%2Fportal%2Fjihad-istimewa-pelepasan-jamaah-haji-2026\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"WhatsApp\",\"href\",\"https://wa.me/?text=JIHAD+ISTIMEWA+%26+PELEPASAN+JAMA%E2%80%99AH+HAJI+2026+http%3A%2F%2F127.0.0.1%3A8000%2Fportal%2Fjihad-istimewa-pelepasan-jamaah-haji-2026\",\"WhatsApp\",\"link\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A0",
+          "configId": "A0",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": null,
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A1",
+          "configId": "A1",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A2",
+          "configId": "A2",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": null,
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A2",
+          "configId": "A2",
+          "model": "qwen3:4b",
+          "stepIndex": 2,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": "auto-done: pengulangan step identik",
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A3",
+          "configId": "A3",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": null,
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A6",
+          "configId": "A6",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": null,
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A6",
+          "configId": "A6",
+          "model": "qwen3:4b",
+          "stepIndex": 2,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": "auto-done: pengulangan step identik",
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A7",
+          "configId": "A7",
+          "model": "qwen3:4b",
+          "stepIndex": 2,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": "auto-done: pengulangan step identik",
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        }
+      ]
+    },
+    {
+      "itemId": "RL044",
+      "scenarioId": "S-NEWS-06",
+      "plain": "Check that link \"WhatsApp\" has attribute href containing \"https://wa.me/?text=JIHAD+ISTIMEWA+%26+PELEPASAN+JAMA%E2%80%99AH+HAJI+2026+http%3A%2F%2F127.0.0.1%3A8000%2Fportal%2Fjihad-istimewa-pelepasan-jamaah-haji-2026\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"WhatsApp\",\"href\",\"https://wa.me/?text=JIHAD+ISTIMEWA+%26+PELEPASAN+JAMA%E2%80%99AH+HAJI+2026+http%3A%2F%2F127.0.0.1%3A8000%2Fportal%2Fjihad-istimewa-pelepasan-jamaah-haji-2026\",\"https://wa.me/?text=JIHAD+ISTIMEWA+%26+PELEPASAN+JAMA%E2%80%99AH+HAJI+2026+http%3A%2F%2F127.0.0.1%3A8000%2Fportal%2Fjihad-istimewa-pelepasan-jamaah-haji-2026\",\"article > link > WhatsApp\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A0",
+          "configId": "A0",
+          "model": "qwen3:4b",
+          "stepIndex": 2,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": "auto-done: pengulangan step identik",
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A3",
+          "configId": "A3",
+          "model": "qwen3:4b",
+          "stepIndex": 2,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": "auto-done: pengulangan step identik",
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        }
+      ]
+    },
+    {
+      "itemId": "RL045",
+      "scenarioId": "S-HOME-06",
+      "plain": "Check that button \"Bagaimana syarat masuk PPI 27?\" has attribute aria-expanded containing \"aria-expanded\"",
+      "fingerprint": "[\"expectAttribute\",\"button\",\"Bagaimana syarat masuk PPI 27?\",\"aria-expanded\",\"aria-expanded\",\"Bagaimana syarat masuk PPI 27?\",\"contentinfo > list > listitem > link\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A2",
+          "configId": "A2",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL046",
+      "scenarioId": "S-HOME-02",
+      "plain": "Check that link \"Info Terbaru\" has attribute href containing \"http://127.0.0.1:8000/portal/berita\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"Info Terbaru\",\"href\",\"http://127.0.0.1:8000/portal/berita\",\"exact\",\"link\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A7",
+          "configId": "A7",
+          "model": "qwen3:4b",
+          "stepIndex": 2,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": "auto-done: pengulangan step identik",
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        }
+      ]
+    },
+    {
+      "itemId": "RL047",
+      "scenarioId": "S-NEWS-07",
+      "plain": "Check that link \"SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027\" has attribute href containing \"http://127.0.0.1:8000/portal/silaturahmi-orang-tua-santri-baru-ta-2026-2027\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027\",\"href\",\"http://127.0.0.1:8000/portal/silaturahmi-orang-tua-santri-baru-ta-2026-2027\",\"partial\",\"article > heading > link > text\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A7",
+          "configId": "A7",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0.075,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL048",
+      "scenarioId": "S-NEWS-05",
+      "plain": "Check that link \"SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027\" has attribute href containing \"href\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027\",\"href\",\"href\",\"SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027\",\"article > heading > link\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A2",
+          "configId": "A2",
+          "model": "qwen3:4b",
+          "stepIndex": 2,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL049",
+      "scenarioId": "S-NEWS-07",
+      "plain": "Check that link \"SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027\" has attribute href containing \"http://127.0.0.1:8000/portal/silaturahmi-orang-tua-santri-baru-ta-2026-2027\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027\",\"href\",\"http://127.0.0.1:8000/portal/silaturahmi-orang-tua-santri-baru-ta-2026-2027\",\"exact\",\"article > heading > heading [level=3] > link\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A0",
+          "configId": "A0",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0.075,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A3",
+          "configId": "A3",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0.075,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL050",
+      "scenarioId": "S-SMOKE-01",
+      "plain": "Check that link \"Daftar PSB\" has attribute href containing \"https://psb.pesantrenpersis27.com\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"Daftar PSB\",\"href\",\"https://psb.pesantrenpersis27.com\",\"partial\",\"link\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A6",
+          "configId": "A6",
+          "model": "qwen3:4b",
+          "stepIndex": 3,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": null,
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A6",
+          "configId": "A6",
+          "model": "qwen3:4b",
+          "stepIndex": 4,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": "auto-done: pengulangan step identik",
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        }
+      ]
+    },
+    {
+      "itemId": "RL051",
+      "scenarioId": "S-SMOKE-01",
+      "plain": "Check that the page title contains \"Portal Pesantren PERSIS 27 Situaksan\"",
+      "fingerprint": "[\"expectTitle\",\"title\",\"Portal Pesantren PERSIS 27 Situaksan\",\"title\",\"Portal Pesantren PERSIS 27 Situaksan\",\"title\",\"page\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A0",
+          "configId": "A0",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": null,
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A0",
+          "configId": "A0",
+          "model": "qwen3:4b",
+          "stepIndex": 2,
+          "gate": "audit",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": "accept",
+          "note": "auto-done: pengulangan step identik",
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A3",
+          "configId": "A3",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": null,
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A3",
+          "configId": "A3",
+          "model": "qwen3:4b",
+          "stepIndex": 2,
+          "gate": "audit",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": "accept",
+          "note": "auto-done: pengulangan step identik",
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A6",
+          "configId": "A6",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": null,
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A7",
+          "configId": "A7",
+          "model": "qwen3:4b",
+          "stepIndex": 2,
+          "gate": "audit",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": "accept",
+          "note": "auto-done: pengulangan step identik",
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        }
+      ]
+    },
+    {
+      "itemId": "RL052",
+      "scenarioId": "S-SMOKE-01",
+      "plain": "Check that link \"Daftar PSB\" has attribute href containing \"https://psb.pesantrenpersis27.com\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"Daftar PSB\",\"href\",\"https://psb.pesantrenpersis27.com\",\"Daftar PSB\",\"link\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A2",
+          "configId": "A2",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": null,
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A2",
+          "configId": "A2",
+          "model": "qwen3:4b",
+          "stepIndex": 2,
+          "gate": "audit",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": "accept",
+          "note": "auto-done: pengulangan step identik",
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        }
+      ]
+    },
+    {
+      "itemId": "RL053",
+      "scenarioId": "S-HOME-04",
+      "plain": "Check that button \"Selengkapnya\" has attribute href containing \"href\"",
+      "fingerprint": "[\"expectAttribute\",\"button\",\"Selengkapnya\",\"href\",\"href\",\"button\",\"button\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A3",
+          "configId": "A3",
+          "model": "qwen3:4b",
+          "stepIndex": 2,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL054",
+      "scenarioId": "S-AUTH-01",
+      "plain": "Check that textbox \"Email atau Username\" has attribute placeholder containing \"placeholder\"",
+      "fingerprint": "[\"expectAttribute\",\"textbox\",\"Email atau Username\",\"placeholder\",\"placeholder\",\"placeholder\",\"main > textbox > Email atau Username\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A7",
+          "configId": "A7",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL055",
+      "scenarioId": "S-SMOKE-01",
+      "plain": "Check that the page title contains \"Portal Pesantren PERSIS 27 Situaksan\"",
+      "fingerprint": "[\"expectTitle\",\"title\",\"Portal Pesantren PERSIS 27 Situaksan\",\"title\",\"Portal Pesantren PERSIS 27 Situaksan\",\"title\",\"http://127.0.0.1:8000/\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A7",
+          "configId": "A7",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": null,
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        }
+      ]
+    },
+    {
+      "itemId": "RL056",
+      "scenarioId": "S-HOME-05",
+      "plain": "Check that link \"Lihat Semua\" has attribute href containing \"http://127.0.0.1:8000/portal/berita\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"Lihat Semua\",\"href\",\"http://127.0.0.1:8000/portal/berita\",\"Lihat Semua\",\"contentinfo > list > listitem > link\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A7",
+          "configId": "A7",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "auto",
+          "c_t": 0.925,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL057",
+      "scenarioId": "S-HOME-05",
+      "plain": "Check that link \"Info Terbaru\" has attribute href containing \"href\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"Info Terbaru\",\"href\",\"href\",\"exact\",\"http://127.0.0.1:8000/portal/berita\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A0",
+          "configId": "A0",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A7",
+          "configId": "A7",
+          "model": "qwen3:4b",
+          "stepIndex": 2,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL058",
+      "scenarioId": "S-HOME-03",
+      "plain": "Check that link \"364 + Alumni tersebar di nusantara \" has attribute href containing \"http://127.0.0.1:8000/portal/halaman/alumni\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"364 + Alumni tersebar di nusantara \",\"href\",\"http://127.0.0.1:8000/portal/halaman/alumni\",\"partial\",\"link\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A1",
+          "configId": "A1",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL059",
+      "scenarioId": "S-NEWS-05",
+      "plain": "Click link \"SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027\"",
+      "fingerprint": "[\"click\",\"link\",\"SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027\",\"href\",\"http://127.0.0.1:8000/portal/silaturahmi-orang-tua-santri-baru-ta-2026-2027\",\"partial\",\"link\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A2",
+          "configId": "A2",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "auto",
+          "c_t": 0.925,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL060",
+      "scenarioId": "S-HOME-02",
+      "plain": "Check that link \"Info Terbaru\" has attribute href containing \"http://127.0.0.1:8000/portal/berita\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"Info Terbaru\",\"href\",\"http://127.0.0.1:8000/portal/berita\",\"partial\",\"link\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A0",
+          "configId": "A0",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": null,
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A0",
+          "configId": "A0",
+          "model": "qwen3:4b",
+          "stepIndex": 2,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": "auto-done: pengulangan step identik",
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A2",
+          "configId": "A2",
+          "model": "qwen3:4b",
+          "stepIndex": 2,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": "auto-done: pengulangan step identik",
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A3",
+          "configId": "A3",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": null,
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A3",
+          "configId": "A3",
+          "model": "qwen3:4b",
+          "stepIndex": 2,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": "auto-done: pengulangan step identik",
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A6",
+          "configId": "A6",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": null,
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A6",
+          "configId": "A6",
+          "model": "qwen3:4b",
+          "stepIndex": 2,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": "auto-done: pengulangan step identik",
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A7",
+          "configId": "A7",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": null,
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        }
+      ]
+    },
+    {
+      "itemId": "RL061",
+      "scenarioId": "S-HOME-01",
+      "plain": "Check that link \"Daftar PSB \" has attribute href containing \"https://psb.pesantrenpersis27.com\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"Daftar PSB \",\"href\",\"https://psb.pesantrenpersis27.com\",\"Daftar PSB \",\"link\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A0",
+          "configId": "A0",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": null,
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A0",
+          "configId": "A0",
+          "model": "qwen3:4b",
+          "stepIndex": 2,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": "auto-done: pengulangan step identik",
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A1",
+          "configId": "A1",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A2",
+          "configId": "A2",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": null,
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A2",
+          "configId": "A2",
+          "model": "qwen3:4b",
+          "stepIndex": 2,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": "auto-done: pengulangan step identik",
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A3",
+          "configId": "A3",
+          "model": "qwen3:4b",
+          "stepIndex": 2,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": "auto-done: pengulangan step identik",
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A6",
+          "configId": "A6",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": null,
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A6",
+          "configId": "A6",
+          "model": "qwen3:4b",
+          "stepIndex": 2,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": "auto-done: pengulangan step identik",
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A7",
+          "configId": "A7",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": null,
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A7",
+          "configId": "A7",
+          "model": "qwen3:4b",
+          "stepIndex": 2,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": "auto-done: pengulangan step identik",
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        }
+      ]
+    },
+    {
+      "itemId": "RL062",
+      "scenarioId": "S-AUTH-05",
+      "plain": "Check that link \"Kembali ke Landing Page\" has attribute href containing \"href\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"Kembali ke Landing Page\",\"href\",\"href\",\"exact\",\"http://127.0.0.1:8000\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A0",
+          "configId": "A0",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A1",
+          "configId": "A1",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A2",
+          "configId": "A2",
+          "model": "qwen3:4b",
+          "stepIndex": 2,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A3",
+          "configId": "A3",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A6",
+          "configId": "A6",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL063",
+      "scenarioId": "S-HOME-06",
+      "plain": "Check that button \"Bagaimana syarat masuk PPI 27?\" has attribute aria-expanded containing \"aria-expanded\"",
+      "fingerprint": "[\"expectAttribute\",\"button\",\"Bagaimana syarat masuk PPI 27?\",\"aria-expanded\",\"aria-expanded\",\"partial\",\"contentinfo > list > listitem > link > button\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A3",
+          "configId": "A3",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL064",
+      "scenarioId": "S-AUTH-03",
+      "plain": "Check that link \"Kembali ke Landing Page\" has attribute href containing \"href\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"Kembali ke Landing Page\",\"href\",\"href\",\"http://127.0.0.1:8000\",\"main > link\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A2",
+          "configId": "A2",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL065",
+      "scenarioId": "S-NEWS-09",
+      "plain": "Check that link \"Menata Amal Shalih dalam Skala Prioritas\" has attribute href containing \"href\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"Menata Amal Shalih dalam Skala Prioritas\",\"href\",\"href\",\"exact\",\"http://127.0.0.1:8000/portal/menata-amal-shalih-dalam-skala-prioritas\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A0",
+          "configId": "A0",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A3",
+          "configId": "A3",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A6",
+          "configId": "A6",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A7",
+          "configId": "A7",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL066",
+      "scenarioId": "S-NEWS-05",
+      "plain": "Check that link \"SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027\" has attribute href containing \"http://127.0.0.1:8000/portal/silaturahmi-orang-tua-santri-baru-ta-2026-2027\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027\",\"href\",\"http://127.0.0.1:8000/portal/silaturahmi-orang-tua-santri-baru-ta-2026-2027\",\"SILATURAHMI ORANG TUA SANTRI BARU TA. 2026-2027\",\"catalog:S-NEWS-09#0\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A0",
+          "configId": "A0",
+          "model": "qwen3:4b",
+          "stepIndex": 2,
+          "gate": "auto",
+          "c_t": 0.925,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": "auto-done: pengulangan step identik",
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        }
+      ]
+    },
+    {
+      "itemId": "RL067",
+      "scenarioId": "S-AUTH-01",
+      "plain": "Check that textbox \"Email atau Username\" has attribute placeholder containing \"placeholder\"",
+      "fingerprint": "[\"expectAttribute\",\"textbox\",\"Email atau Username\",\"placeholder\",\"placeholder\",\"Masukkan email atau username\",\"textbox\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A2",
+          "configId": "A2",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    },
+    {
+      "itemId": "RL068",
+      "scenarioId": "S-AUTH-05",
+      "plain": "Check that link \"Kembali ke Landing Page\" has attribute href containing \"http://127.0.0.1:8000\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"Kembali ke Landing Page\",\"href\",\"http://127.0.0.1:8000\",\"partial\",\"link\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A2",
+          "configId": "A2",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "audit",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": "accept",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A7",
+          "configId": "A7",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "audit",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": "accept",
+          "note": null,
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A7",
+          "configId": "A7",
+          "model": "qwen3:4b",
+          "stepIndex": 2,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": "auto-done: pengulangan step identik",
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        }
+      ]
+    },
+    {
+      "itemId": "RL069",
+      "scenarioId": "S-HOME-02",
+      "plain": "Check that link \"Info Terbaru\" has attribute href containing \"http://127.0.0.1:8000/portal/berita\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"Info Terbaru\",\"href\",\"http://127.0.0.1:8000/portal/berita\",\"Info Terbaru\",\"link\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A1",
+          "configId": "A1",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A2",
+          "configId": "A2",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "auto",
+          "c_t": 1,
+          "selfReferential": null,
+          "accepted": true,
+          "decision": null,
+          "note": null,
+          "executionFailed": false,
+          "runDone": true,
+          "runVerdict": "PASS"
+        }
+      ]
+    },
+    {
+      "itemId": "RL070",
+      "scenarioId": "S-HOME-03",
+      "plain": "Check that link \"364 + Alumni tersebar di nusantara\" has attribute href containing \"href\"",
+      "fingerprint": "[\"expectAttribute\",\"link\",\"364 + Alumni tersebar di nusantara\",\"href\",\"href\",\"partial\",\"http://127.0.0.1:8000/portal/halaman/alumni\"]",
+      "occurrences": [
+        {
+          "prefix": "abl",
+          "label": "abl-A2",
+          "configId": "A2",
+          "model": "qwen3:4b",
+          "stepIndex": 1,
+          "gate": "reviewer",
+          "c_t": 0,
+          "selfReferential": null,
+          "accepted": false,
+          "decision": "reject",
+          "note": null,
+          "executionFailed": false,
+          "runDone": false,
+          "runVerdict": "INCOMPLETE"
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "itemId": "RS001",
+      "scenarioId": "S-HOME-01",
+      "nCriteria": 1,
+      "runs": [
+        {
+          "prefix": "abl",
+          "label": "abl-A0",
+          "configId": "A0",
+          "model": "qwen3:4b",
+          "done": true,
+          "verdict": "PASS",
+          "stopReason": null
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A2",
+          "configId": "A2",
+          "model": "qwen3:4b",
+          "done": true,
+          "verdict": "PASS",
+          "stopReason": null
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A6",
+          "configId": "A6",
+          "model": "qwen3:4b",
+          "done": true,
+          "verdict": "PASS",
+          "stopReason": null
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A7",
+          "configId": "A7",
+          "model": "qwen3:4b",
+          "done": true,
+          "verdict": "PASS",
+          "stopReason": null
+        }
+      ]
+    },
+    {
+      "itemId": "RS002",
+      "scenarioId": "S-HOME-02",
+      "nCriteria": 2,
+      "runs": [
+        {
+          "prefix": "abl",
+          "label": "abl-A2",
+          "configId": "A2",
+          "model": "qwen3:4b",
+          "done": true,
+          "verdict": "PASS",
+          "stopReason": null
+        }
+      ]
+    },
+    {
+      "itemId": "RS003",
+      "scenarioId": "S-HOME-02",
+      "nCriteria": 2,
+      "runs": [
+        {
+          "prefix": "abl",
+          "label": "abl-A7",
+          "configId": "A7",
+          "model": "qwen3:4b",
+          "done": true,
+          "verdict": "PASS",
+          "stopReason": null
+        }
+      ]
+    },
+    {
+      "itemId": "RS004",
+      "scenarioId": "S-NEWS-05",
+      "nCriteria": 3,
+      "runs": [
+        {
+          "prefix": "abl",
+          "label": "abl-A7",
+          "configId": "A7",
+          "model": "qwen3:4b",
+          "done": true,
+          "verdict": "PASS",
+          "stopReason": null
+        }
+      ]
+    },
+    {
+      "itemId": "RS005",
+      "scenarioId": "S-NEWS-05",
+      "nCriteria": 3,
+      "runs": [
+        {
+          "prefix": "abl",
+          "label": "abl-A3",
+          "configId": "A3",
+          "model": "qwen3:4b",
+          "done": true,
+          "verdict": "PASS",
+          "stopReason": null
+        }
+      ]
+    },
+    {
+      "itemId": "RS006",
+      "scenarioId": "S-NEWS-09",
+      "nCriteria": 1,
+      "runs": [
+        {
+          "prefix": "abl",
+          "label": "abl-A2",
+          "configId": "A2",
+          "model": "qwen3:4b",
+          "done": true,
+          "verdict": "PASS",
+          "stopReason": null
+        }
+      ]
+    },
+    {
+      "itemId": "RS007",
+      "scenarioId": "S-NEWS-05",
+      "nCriteria": 3,
+      "runs": [
+        {
+          "prefix": "abl",
+          "label": "abl-A6",
+          "configId": "A6",
+          "model": "qwen3:4b",
+          "done": true,
+          "verdict": "PASS",
+          "stopReason": null
+        }
+      ]
+    },
+    {
+      "itemId": "RS008",
+      "scenarioId": "S-SMOKE-01",
+      "nCriteria": 3,
+      "runs": [
+        {
+          "prefix": "abl",
+          "label": "abl-A7",
+          "configId": "A7",
+          "model": "qwen3:4b",
+          "done": true,
+          "verdict": "PASS",
+          "stopReason": null
+        }
+      ]
+    },
+    {
+      "itemId": "RS009",
+      "scenarioId": "S-SMOKE-01",
+      "nCriteria": 3,
+      "runs": [
+        {
+          "prefix": "abl",
+          "label": "abl-A2",
+          "configId": "A2",
+          "model": "qwen3:4b",
+          "done": true,
+          "verdict": "PASS",
+          "stopReason": null
+        }
+      ]
+    },
+    {
+      "itemId": "RS010",
+      "scenarioId": "S-HOME-02",
+      "nCriteria": 2,
+      "runs": [
+        {
+          "prefix": "abl",
+          "label": "abl-A0",
+          "configId": "A0",
+          "model": "qwen3:4b",
+          "done": true,
+          "verdict": "PASS",
+          "stopReason": null
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A3",
+          "configId": "A3",
+          "model": "qwen3:4b",
+          "done": true,
+          "verdict": "PASS",
+          "stopReason": null
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A6",
+          "configId": "A6",
+          "model": "qwen3:4b",
+          "done": true,
+          "verdict": "PASS",
+          "stopReason": null
+        }
+      ]
+    },
+    {
+      "itemId": "RS011",
+      "scenarioId": "S-HOME-05",
+      "nCriteria": 1,
+      "runs": [
+        {
+          "prefix": "abl",
+          "label": "abl-A7",
+          "configId": "A7",
+          "model": "qwen3:4b",
+          "done": false,
+          "verdict": "INCOMPLETE",
+          "stopReason": null
+        }
+      ]
+    },
+    {
+      "itemId": "RS012",
+      "scenarioId": "S-NEWS-06",
+      "nCriteria": 2,
+      "runs": [
+        {
+          "prefix": "abl",
+          "label": "abl-A2",
+          "configId": "A2",
+          "model": "qwen3:4b",
+          "done": true,
+          "verdict": "PASS",
+          "stopReason": null
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A6",
+          "configId": "A6",
+          "model": "qwen3:4b",
+          "done": true,
+          "verdict": "PASS",
+          "stopReason": null
+        }
+      ]
+    },
+    {
+      "itemId": "RS013",
+      "scenarioId": "S-SMOKE-01",
+      "nCriteria": 3,
+      "runs": [
+        {
+          "prefix": "abl",
+          "label": "abl-A6",
+          "configId": "A6",
+          "model": "qwen3:4b",
+          "done": true,
+          "verdict": "PASS",
+          "stopReason": null
+        }
+      ]
+    },
+    {
+      "itemId": "RS014",
+      "scenarioId": "S-SMOKE-01",
+      "nCriteria": 3,
+      "runs": [
+        {
+          "prefix": "abl",
+          "label": "abl-A0",
+          "configId": "A0",
+          "model": "qwen3:4b",
+          "done": true,
+          "verdict": "PASS",
+          "stopReason": null
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A3",
+          "configId": "A3",
+          "model": "qwen3:4b",
+          "done": true,
+          "verdict": "PASS",
+          "stopReason": null
+        }
+      ]
+    },
+    {
+      "itemId": "RS015",
+      "scenarioId": "S-HOME-03",
+      "nCriteria": 2,
+      "runs": [
+        {
+          "prefix": "abl",
+          "label": "abl-A6",
+          "configId": "A6",
+          "model": "qwen3:4b",
+          "done": false,
+          "verdict": "INCOMPLETE",
+          "stopReason": null
+        }
+      ]
+    },
+    {
+      "itemId": "RS016",
+      "scenarioId": "S-AUTH-03",
+      "nCriteria": 3,
+      "runs": [
+        {
+          "prefix": "abl",
+          "label": "abl-A6",
+          "configId": "A6",
+          "model": "qwen3:4b",
+          "done": false,
+          "verdict": "FAIL",
+          "stopReason": null
+        }
+      ]
+    },
+    {
+      "itemId": "RS017",
+      "scenarioId": "S-NEWS-06",
+      "nCriteria": 2,
+      "runs": [
+        {
+          "prefix": "abl",
+          "label": "abl-A0",
+          "configId": "A0",
+          "model": "qwen3:4b",
+          "done": true,
+          "verdict": "PASS",
+          "stopReason": null
+        },
+        {
+          "prefix": "abl",
+          "label": "abl-A3",
+          "configId": "A3",
+          "model": "qwen3:4b",
+          "done": true,
+          "verdict": "PASS",
+          "stopReason": null
+        }
+      ]
+    },
+    {
+      "itemId": "RS018",
+      "scenarioId": "S-HOME-01",
+      "nCriteria": 1,
+      "runs": [
+        {
+          "prefix": "abl",
+          "label": "abl-A3",
+          "configId": "A3",
+          "model": "qwen3:4b",
+          "done": true,
+          "verdict": "PASS",
+          "stopReason": null
+        }
+      ]
+    },
+    {
+      "itemId": "RS019",
+      "scenarioId": "S-AUTH-05",
+      "nCriteria": 1,
+      "runs": [
+        {
+          "prefix": "abl",
+          "label": "abl-A2",
+          "configId": "A2",
+          "model": "qwen3:4b",
+          "done": false,
+          "verdict": "INCOMPLETE",
+          "stopReason": null
+        }
+      ]
+    },
+    {
+      "itemId": "RS020",
+      "scenarioId": "S-AUTH-05",
+      "nCriteria": 1,
+      "runs": [
+        {
+          "prefix": "abl",
+          "label": "abl-A7",
+          "configId": "A7",
+          "model": "qwen3:4b",
+          "done": true,
+          "verdict": "PASS",
+          "stopReason": null
+        }
+      ]
+    },
+    {
+      "itemId": "RS021",
+      "scenarioId": "S-NEWS-05",
+      "nCriteria": 3,
+      "runs": [
+        {
+          "prefix": "abl",
+          "label": "abl-A0",
+          "configId": "A0",
+          "model": "qwen3:4b",
+          "done": true,
+          "verdict": "PASS",
+          "stopReason": null
+        }
+      ]
+    },
+    {
+      "itemId": "RS022",
+      "scenarioId": "S-NEWS-06",
+      "nCriteria": 2,
+      "runs": [
+        {
+          "prefix": "abl",
+          "label": "abl-A7",
+          "configId": "A7",
+          "model": "qwen3:4b",
+          "done": true,
+          "verdict": "PASS",
+          "stopReason": null
+        }
+      ]
+    }
+  ],
+  "faultCandidates": []
+}

@@ -1,0 +1,23 @@
+item_id,covered_criteria_numbers,overall_full_partial_none,tautology_yes_no,comment
+RS001,1,full,no,Kriteria 1 teruji langsung. Assertion kedua duplikat.
+RS002,1,partial,no,Kriteria 1 dinilai teruji lewat href link; H1 'Berita Terbaru' tidak diuji. Assertion ganda.
+RS003,1,partial,no,Sama seperti RS002.
+RS004,,none,no,"Tidak ada assertion yang membuka halaman artikel; hanya href kartu yang dicek, jadi URL halaman, H1, dan tanggal tidak teruji."
+RS005,,none,no,"Tidak ada assertion yang membuka halaman artikel; hanya href kartu yang dicek, jadi URL halaman, H1, dan tanggal tidak teruji."
+RS006,,none,no,Hanya href kartu yang dicek; H1 artikel tidak diuji.
+RS007,,none,no,"Tidak ada assertion yang membuka halaman artikel; hanya href kartu yang dicek, jadi URL halaman, H1, dan tanggal tidak teruji."
+RS008,2,partial,no,Hanya judul halaman (kriteria 2) yang diuji; status HTTP dan heading utama tidak. Assertion ganda tidak menambah cakupan.
+RS009,,none,no,Assertion Daftar PSB tidak berkaitan dengan kriteria beranda.
+RS010,1,partial,no,Sama seperti RS002.
+RS011,,none,no,"Yang dicek link 'Lihat Semua', bukan item berita pertama; H1 artikel tidak diuji."
+RS012,,none,no,Hanya link WhatsApp yang dicek; Facebook/Twitter dan breadcrumb tidak teruji.
+RS013,2,partial,no,Hanya judul halaman (kriteria 2) yang diuji; assertion Daftar PSB tidak berkaitan dengan goal.
+RS014,2,partial,no,Hanya judul halaman (kriteria 2) yang diuji; status HTTP dan heading utama tidak. Assertion ganda tidak menambah cakupan.
+RS015,,none,no,"Hanya href link alumni yang dicek, bukan status halaman; anchor #tsanawiyyah/#muallimin tidak diuji."
+RS016,,none,no,Ekspektasi value Password berisi 'clear' salah arah: field yang dikosongkan malah gagal. Tidak menguji tetap di /login atau pesan galat.
+RS017,,none,no,Hanya link WhatsApp yang dicek; Facebook/Twitter dan breadcrumb tidak teruji.
+RS018,1,full,no,Kriteria 1 teruji langsung. Assertion kedua duplikat.
+RS019,1,full,no,"Href 'contains' host cukup longgar (URL internal apa pun lolos), tetapi tetap membedakan dari tautan eksternal."
+RS020,1,full,no,Sama seperti RS019; assertion ganda.
+RS021,,none,no,"Tidak ada assertion yang membuka halaman artikel; hanya href kartu yang dicek, jadi URL halaman, H1, dan tanggal tidak teruji."
+RS022,,none,no,Hanya link WhatsApp yang dicek; Facebook/Twitter dan breadcrumb tidak teruji.

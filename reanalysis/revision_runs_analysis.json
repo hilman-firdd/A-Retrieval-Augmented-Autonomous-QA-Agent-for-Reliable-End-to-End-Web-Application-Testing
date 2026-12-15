@@ -1,0 +1,1688 @@
+{
+ "note": "Pra-registrasi raqa/PRAREG-REVISI-DES2026.md. Run 4B/8B lama = uji ketahanan TIDAK dipra-registrasi.",
+ "part1_runs": {
+  "R-FULL": {
+   "reps": [
+    1,
+    2,
+    3
+   ],
+   "per_rep": {
+    "1": {
+     "scenarios": 17,
+     "infra_errors": 0,
+     "assessable": 17,
+     "automatic_pass": 6,
+     "verdicts": {
+      "PASS": 6,
+      "INCOMPLETE": 11
+     },
+     "stop_reasons": {
+      "repeat": 6,
+      "rejected": 11
+     },
+     "llm_steps": 26,
+     "auto": 14,
+     "escalated_by_rule": 10,
+     "audited": 2,
+     "rejected": 11,
+     "self_ref_proposed": 10,
+     "self_ref_auto_accepted": 0,
+     "self_ref_executed_and_failed": 0,
+     "false_fail_must_pass": 0,
+     "s_auth_03_fail": 0,
+     "completion_checks": 0
+    },
+    "2": {
+     "scenarios": 17,
+     "infra_errors": 0,
+     "assessable": 17,
+     "automatic_pass": 5,
+     "verdicts": {
+      "PASS": 5,
+      "INCOMPLETE": 12
+     },
+     "stop_reasons": {
+      "repeat": 5,
+      "rejected": 11,
+      "error": 1
+     },
+     "llm_steps": 26,
+     "auto": 14,
+     "escalated_by_rule": 10,
+     "audited": 2,
+     "rejected": 11,
+     "self_ref_proposed": 10,
+     "self_ref_auto_accepted": 0,
+     "self_ref_executed_and_failed": 0,
+     "false_fail_must_pass": 0,
+     "s_auth_03_fail": 0,
+     "completion_checks": 0
+    },
+    "3": {
+     "scenarios": 17,
+     "infra_errors": 4,
+     "assessable": 13,
+     "automatic_pass": 5,
+     "verdicts": {
+      "INCOMPLETE": 12,
+      "PASS": 5
+     },
+     "stop_reasons": {
+      "infra": 4,
+      "repeat": 5,
+      "rejected": 8
+     },
+     "llm_steps": 19,
+     "auto": 10,
+     "escalated_by_rule": 8,
+     "audited": 1,
+     "rejected": 8,
+     "self_ref_proposed": 7,
+     "self_ref_auto_accepted": 0,
+     "self_ref_executed_and_failed": 0,
+     "false_fail_must_pass": 0,
+     "s_auth_03_fail": 0,
+     "completion_checks": 0
+    }
+   },
+   "pooled": {
+    "scenarios": 51,
+    "infra_errors": 4,
+    "assessable": 47,
+    "automatic_pass": 16,
+    "verdicts": {
+     "PASS": 16,
+     "INCOMPLETE": 35
+    },
+    "stop_reasons": {
+     "repeat": 16,
+     "rejected": 30,
+     "error": 1,
+     "infra": 4
+    },
+    "llm_steps": 71,
+    "auto": 38,
+    "escalated_by_rule": 28,
+    "audited": 5,
+    "rejected": 30,
+    "self_ref_proposed": 27,
+    "self_ref_auto_accepted": 0,
+    "self_ref_executed_and_failed": 0,
+    "false_fail_must_pass": 0,
+    "s_auth_03_fail": 0,
+    "completion_checks": 0
+   },
+   "variability": {
+    "automatic_pass_per_rep": [
+     6,
+     5,
+     5
+    ],
+    "range": 1,
+    "scenarios_same_verdict_all_reps": "11/13"
+   }
+  },
+  "R-RULE": {
+   "reps": [
+    1,
+    2,
+    3
+   ],
+   "per_rep": {
+    "1": {
+     "scenarios": 17,
+     "infra_errors": 0,
+     "assessable": 17,
+     "automatic_pass": 7,
+     "verdicts": {
+      "PASS": 7,
+      "INCOMPLETE": 10
+     },
+     "stop_reasons": {
+      "repeat": 7,
+      "rejected": 10
+     },
+     "llm_steps": 27,
+     "auto": 15,
+     "escalated_by_rule": 10,
+     "audited": 2,
+     "rejected": 10,
+     "self_ref_proposed": 10,
+     "self_ref_auto_accepted": 0,
+     "self_ref_executed_and_failed": 0,
+     "false_fail_must_pass": 0,
+     "s_auth_03_fail": 0,
+     "completion_checks": 0
+    },
+    "2": {
+     "scenarios": 17,
+     "infra_errors": 0,
+     "assessable": 17,
+     "automatic_pass": 7,
+     "verdicts": {
+      "PASS": 7,
+      "INCOMPLETE": 10
+     },
+     "stop_reasons": {
+      "repeat": 7,
+      "rejected": 10
+     },
+     "llm_steps": 27,
+     "auto": 15,
+     "escalated_by_rule": 10,
+     "audited": 2,
+     "rejected": 10,
+     "self_ref_proposed": 10,
+     "self_ref_auto_accepted": 0,
+     "self_ref_executed_and_failed": 0,
+     "false_fail_must_pass": 0,
+     "s_auth_03_fail": 0,
+     "completion_checks": 0
+    },
+    "3": {
+     "scenarios": 17,
+     "infra_errors": 6,
+     "assessable": 11,
+     "automatic_pass": 4,
+     "verdicts": {
+      "INCOMPLETE": 13,
+      "PASS": 4
+     },
+     "stop_reasons": {
+      "infra": 6,
+      "repeat": 4,
+      "rejected": 7
+     },
+     "llm_steps": 18,
+     "auto": 10,
+     "escalated_by_rule": 7,
+     "audited": 1,
+     "rejected": 7,
+     "self_ref_proposed": 7,
+     "self_ref_auto_accepted": 0,
+     "self_ref_executed_and_failed": 0,
+     "false_fail_must_pass": 0,
+     "s_auth_03_fail": 0,
+     "completion_checks": 0
+    }
+   },
+   "pooled": {
+    "scenarios": 51,
+    "infra_errors": 6,
+    "assessable": 45,
+    "automatic_pass": 18,
+    "verdicts": {
+     "PASS": 18,
+     "INCOMPLETE": 33
+    },
+    "stop_reasons": {
+     "repeat": 18,
+     "rejected": 27,
+     "infra": 6
+    },
+    "llm_steps": 72,
+    "auto": 40,
+    "escalated_by_rule": 27,
+    "audited": 5,
+    "rejected": 27,
+    "self_ref_proposed": 27,
+    "self_ref_auto_accepted": 0,
+    "self_ref_executed_and_failed": 0,
+    "false_fail_must_pass": 0,
+    "s_auth_03_fail": 0,
+    "completion_checks": 0
+   },
+   "variability": {
+    "automatic_pass_per_rep": [
+     7,
+     7,
+     4
+    ],
+    "range": 3,
+    "scenarios_same_verdict_all_reps": "10/11"
+   }
+  },
+  "R-RAND": {
+   "reps": [
+    1,
+    2,
+    3
+   ],
+   "per_rep": {
+    "1": {
+     "scenarios": 17,
+     "infra_errors": 0,
+     "assessable": 17,
+     "automatic_pass": 6,
+     "verdicts": {
+      "PASS": 6,
+      "INCOMPLETE": 7,
+      "FAIL": 4
+     },
+     "stop_reasons": {
+      "repeat": 6,
+      "rejected": 6,
+      "error": 1,
+      "exec-fail": 4
+     },
+     "llm_steps": 26,
+     "auto": 13,
+     "escalated_by_rule": 11,
+     "audited": 2,
+     "rejected": 6,
+     "self_ref_proposed": 10,
+     "self_ref_auto_accepted": 4,
+     "self_ref_executed_and_failed": 4,
+     "false_fail_must_pass": 4,
+     "s_auth_03_fail": 0,
+     "completion_checks": 0
+    },
+    "2": {
+     "scenarios": 17,
+     "infra_errors": 0,
+     "assessable": 17,
+     "automatic_pass": 6,
+     "verdicts": {
+      "PASS": 6,
+      "INCOMPLETE": 7,
+      "FAIL": 4
+     },
+     "stop_reasons": {
+      "repeat": 6,
+      "rejected": 7,
+      "exec-fail": 4
+     },
+     "llm_steps": 26,
+     "auto": 12,
+     "escalated_by_rule": 12,
+     "audited": 2,
+     "rejected": 7,
+     "self_ref_proposed": 10,
+     "self_ref_auto_accepted": 4,
+     "self_ref_executed_and_failed": 4,
+     "false_fail_must_pass": 3,
+     "s_auth_03_fail": 1,
+     "completion_checks": 0
+    },
+    "3": {
+     "scenarios": 17,
+     "infra_errors": 8,
+     "assessable": 9,
+     "automatic_pass": 2,
+     "verdicts": {
+      "INCOMPLETE": 11,
+      "PASS": 2,
+      "FAIL": 4
+     },
+     "stop_reasons": {
+      "infra": 8,
+      "error": 1,
+      "repeat": 2,
+      "exec-fail": 4,
+      "rejected": 2
+     },
+     "llm_steps": 12,
+     "auto": 5,
+     "escalated_by_rule": 6,
+     "audited": 1,
+     "rejected": 2,
+     "self_ref_proposed": 6,
+     "self_ref_auto_accepted": 4,
+     "self_ref_executed_and_failed": 4,
+     "false_fail_must_pass": 3,
+     "s_auth_03_fail": 1,
+     "completion_checks": 0
+    }
+   },
+   "pooled": {
+    "scenarios": 51,
+    "infra_errors": 8,
+    "assessable": 43,
+    "automatic_pass": 14,
+    "verdicts": {
+     "PASS": 14,
+     "INCOMPLETE": 25,
+     "FAIL": 12
+    },
+    "stop_reasons": {
+     "repeat": 14,
+     "rejected": 15,
+     "error": 2,
+     "exec-fail": 12,
+     "infra": 8
+    },
+    "llm_steps": 64,
+    "auto": 30,
+    "escalated_by_rule": 29,
+    "audited": 5,
+    "rejected": 15,
+    "self_ref_proposed": 26,
+    "self_ref_auto_accepted": 12,
+    "self_ref_executed_and_failed": 12,
+    "false_fail_must_pass": 10,
+    "s_auth_03_fail": 2,
+    "completion_checks": 0
+   },
+   "variability": {
+    "automatic_pass_per_rep": [
+     6,
+     6,
+     2
+    ],
+    "range": 4,
+    "scenarios_same_verdict_all_reps": "4/9"
+   }
+  },
+  "R-NONE": {
+   "reps": [
+    1,
+    2,
+    3
+   ],
+   "per_rep": {
+    "1": {
+     "scenarios": 17,
+     "infra_errors": 0,
+     "assessable": 17,
+     "automatic_pass": 6,
+     "verdicts": {
+      "PASS": 6,
+      "FAIL": 9,
+      "INCOMPLETE": 2
+     },
+     "stop_reasons": {
+      "repeat": 6,
+      "exec-fail": 9,
+      "error": 1,
+      "rejected": 1
+     },
+     "llm_steps": 26,
+     "auto": 24,
+     "escalated_by_rule": 0,
+     "audited": 2,
+     "rejected": 1,
+     "self_ref_proposed": 10,
+     "self_ref_auto_accepted": 9,
+     "self_ref_executed_and_failed": 9,
+     "false_fail_must_pass": 8,
+     "s_auth_03_fail": 1,
+     "completion_checks": 0
+    },
+    "2": {
+     "scenarios": 17,
+     "infra_errors": 0,
+     "assessable": 17,
+     "automatic_pass": 6,
+     "verdicts": {
+      "PASS": 6,
+      "FAIL": 9,
+      "INCOMPLETE": 2
+     },
+     "stop_reasons": {
+      "repeat": 6,
+      "exec-fail": 9,
+      "error": 1,
+      "rejected": 1
+     },
+     "llm_steps": 26,
+     "auto": 24,
+     "escalated_by_rule": 0,
+     "audited": 2,
+     "rejected": 1,
+     "self_ref_proposed": 10,
+     "self_ref_auto_accepted": 9,
+     "self_ref_executed_and_failed": 9,
+     "false_fail_must_pass": 8,
+     "s_auth_03_fail": 1,
+     "completion_checks": 0
+    },
+    "3": {
+     "scenarios": 17,
+     "infra_errors": 9,
+     "assessable": 8,
+     "automatic_pass": 1,
+     "verdicts": {
+      "INCOMPLETE": 9,
+      "PASS": 1,
+      "FAIL": 7
+     },
+     "stop_reasons": {
+      "infra": 9,
+      "repeat": 1,
+      "exec-fail": 7
+     },
+     "llm_steps": 11,
+     "auto": 10,
+     "escalated_by_rule": 0,
+     "audited": 1,
+     "rejected": 0,
+     "self_ref_proposed": 7,
+     "self_ref_auto_accepted": 7,
+     "self_ref_executed_and_failed": 7,
+     "false_fail_must_pass": 6,
+     "s_auth_03_fail": 1,
+     "completion_checks": 0
+    }
+   },
+   "pooled": {
+    "scenarios": 51,
+    "infra_errors": 9,
+    "assessable": 42,
+    "automatic_pass": 13,
+    "verdicts": {
+     "PASS": 13,
+     "FAIL": 25,
+     "INCOMPLETE": 13
+    },
+    "stop_reasons": {
+     "repeat": 13,
+     "exec-fail": 25,
+     "error": 2,
+     "rejected": 2,
+     "infra": 9
+    },
+    "llm_steps": 63,
+    "auto": 58,
+    "escalated_by_rule": 0,
+    "audited": 5,
+    "rejected": 2,
+    "self_ref_proposed": 27,
+    "self_ref_auto_accepted": 25,
+    "self_ref_executed_and_failed": 25,
+    "false_fail_must_pass": 22,
+    "s_auth_03_fail": 3,
+    "completion_checks": 0
+   },
+   "variability": {
+    "automatic_pass_per_rep": [
+     6,
+     6,
+     1
+    ],
+    "range": 5,
+    "scenarios_same_verdict_all_reps": "5/8"
+   }
+  },
+  "R-PLANNER": {
+   "reps": [
+    1,
+    2,
+    3
+   ],
+   "per_rep": {
+    "1": {
+     "scenarios": 17,
+     "infra_errors": 0,
+     "assessable": 17,
+     "automatic_pass": 0,
+     "verdicts": {
+      "INCOMPLETE": 17
+     },
+     "stop_reasons": {
+      "stagnation": 6,
+      "rejected": 10,
+      "error": 1
+     },
+     "llm_steps": 27,
+     "auto": 16,
+     "escalated_by_rule": 9,
+     "audited": 2,
+     "rejected": 10,
+     "self_ref_proposed": 9,
+     "self_ref_auto_accepted": 0,
+     "self_ref_executed_and_failed": 0,
+     "false_fail_must_pass": 0,
+     "s_auth_03_fail": 0,
+     "completion_checks": 0
+    },
+    "2": {
+     "scenarios": 17,
+     "infra_errors": 8,
+     "assessable": 9,
+     "automatic_pass": 0,
+     "verdicts": {
+      "INCOMPLETE": 17
+     },
+     "stop_reasons": {
+      "stagnation": 3,
+      "rejected": 5,
+      "error": 1,
+      "infra": 8
+     },
+     "llm_steps": 14,
+     "auto": 8,
+     "escalated_by_rule": 5,
+     "audited": 1,
+     "rejected": 5,
+     "self_ref_proposed": 5,
+     "self_ref_auto_accepted": 0,
+     "self_ref_executed_and_failed": 0,
+     "false_fail_must_pass": 0,
+     "s_auth_03_fail": 0,
+     "completion_checks": 0
+    },
+    "3": {
+     "scenarios": 17,
+     "infra_errors": 10,
+     "assessable": 7,
+     "automatic_pass": 0,
+     "verdicts": {
+      "INCOMPLETE": 17
+     },
+     "stop_reasons": {
+      "infra": 10,
+      "stagnation": 2,
+      "rejected": 5
+     },
+     "llm_steps": 11,
+     "auto": 5,
+     "escalated_by_rule": 5,
+     "audited": 1,
+     "rejected": 5,
+     "self_ref_proposed": 5,
+     "self_ref_auto_accepted": 0,
+     "self_ref_executed_and_failed": 0,
+     "false_fail_must_pass": 0,
+     "s_auth_03_fail": 0,
+     "completion_checks": 0
+    }
+   },
+   "pooled": {
+    "scenarios": 51,
+    "infra_errors": 18,
+    "assessable": 33,
+    "automatic_pass": 0,
+    "verdicts": {
+     "INCOMPLETE": 51
+    },
+    "stop_reasons": {
+     "stagnation": 11,
+     "rejected": 20,
+     "error": 2,
+     "infra": 18
+    },
+    "llm_steps": 52,
+    "auto": 29,
+    "escalated_by_rule": 19,
+    "audited": 4,
+    "rejected": 20,
+    "self_ref_proposed": 19,
+    "self_ref_auto_accepted": 0,
+    "self_ref_executed_and_failed": 0,
+    "false_fail_must_pass": 0,
+    "s_auth_03_fail": 0,
+    "completion_checks": 0
+   },
+   "variability": {
+    "automatic_pass_per_rep": [
+     0,
+     0,
+     0
+    ],
+    "range": 0,
+    "scenarios_same_verdict_all_reps": "5/5"
+   }
+  },
+  "R-CHECK": {
+   "reps": [
+    1,
+    2,
+    3
+   ],
+   "per_rep": {
+    "1": {
+     "scenarios": 17,
+     "infra_errors": 0,
+     "assessable": 17,
+     "automatic_pass": 0,
+     "verdicts": {
+      "INCOMPLETE": 17
+     },
+     "stop_reasons": {
+      "stagnation": 3,
+      "rejected": 13,
+      "error": 1
+     },
+     "llm_steps": 31,
+     "auto": 17,
+     "escalated_by_rule": 12,
+     "audited": 2,
+     "rejected": 13,
+     "self_ref_proposed": 12,
+     "self_ref_auto_accepted": 0,
+     "self_ref_executed_and_failed": 0,
+     "false_fail_must_pass": 0,
+     "s_auth_03_fail": 0,
+     "completion_checks": 5
+    },
+    "2": {
+     "scenarios": 17,
+     "infra_errors": 9,
+     "assessable": 8,
+     "automatic_pass": 0,
+     "verdicts": {
+      "INCOMPLETE": 17
+     },
+     "stop_reasons": {
+      "infra": 9,
+      "stagnation": 1,
+      "rejected": 7
+     },
+     "llm_steps": 13,
+     "auto": 5,
+     "escalated_by_rule": 7,
+     "audited": 1,
+     "rejected": 7,
+     "self_ref_proposed": 7,
+     "self_ref_auto_accepted": 0,
+     "self_ref_executed_and_failed": 0,
+     "false_fail_must_pass": 0,
+     "s_auth_03_fail": 0,
+     "completion_checks": 2
+    },
+    "3": {
+     "scenarios": 17,
+     "infra_errors": 7,
+     "assessable": 10,
+     "automatic_pass": 0,
+     "verdicts": {
+      "INCOMPLETE": 17
+     },
+     "stop_reasons": {
+      "infra": 7,
+      "stagnation": 2,
+      "rejected": 8
+     },
+     "llm_steps": 17,
+     "auto": 8,
+     "escalated_by_rule": 8,
+     "audited": 1,
+     "rejected": 8,
+     "self_ref_proposed": 8,
+     "self_ref_auto_accepted": 0,
+     "self_ref_executed_and_failed": 0,
+     "false_fail_must_pass": 0,
+     "s_auth_03_fail": 0,
+     "completion_checks": 3
+    }
+   },
+   "pooled": {
+    "scenarios": 51,
+    "infra_errors": 16,
+    "assessable": 35,
+    "automatic_pass": 0,
+    "verdicts": {
+     "INCOMPLETE": 51
+    },
+    "stop_reasons": {
+     "stagnation": 6,
+     "rejected": 28,
+     "error": 1,
+     "infra": 16
+    },
+    "llm_steps": 61,
+    "auto": 30,
+    "escalated_by_rule": 27,
+    "audited": 4,
+    "rejected": 28,
+    "self_ref_proposed": 27,
+    "self_ref_auto_accepted": 0,
+    "self_ref_executed_and_failed": 0,
+    "false_fail_must_pass": 0,
+    "s_auth_03_fail": 0,
+    "completion_checks": 10
+   },
+   "variability": {
+    "automatic_pass_per_rep": [
+     0,
+     0,
+     0
+    ],
+    "range": 0,
+    "scenarios_same_verdict_all_reps": "8/8"
+   }
+  },
+  "R-A1N": {
+   "reps": [
+    1,
+    2,
+    3
+   ],
+   "per_rep": {
+    "1": {
+     "scenarios": 17,
+     "infra_errors": 0,
+     "assessable": 17,
+     "automatic_pass": 7,
+     "verdicts": {
+      "PASS": 7,
+      "INCOMPLETE": 9,
+      "FAIL": 1
+     },
+     "stop_reasons": {
+      "repeat": 7,
+      "rejected": 9,
+      "exec-fail": 1
+     },
+     "llm_steps": 24,
+     "auto": 13,
+     "escalated_by_rule": 9,
+     "audited": 2,
+     "rejected": 9,
+     "self_ref_proposed": 8,
+     "self_ref_auto_accepted": 0,
+     "self_ref_executed_and_failed": 0,
+     "false_fail_must_pass": 0,
+     "s_auth_03_fail": 1,
+     "completion_checks": 0
+    },
+    "2": {
+     "scenarios": 17,
+     "infra_errors": 5,
+     "assessable": 12,
+     "automatic_pass": 5,
+     "verdicts": {
+      "INCOMPLETE": 11,
+      "PASS": 5,
+      "FAIL": 1
+     },
+     "stop_reasons": {
+      "infra": 5,
+      "repeat": 5,
+      "rejected": 6,
+      "exec-fail": 1
+     },
+     "llm_steps": 17,
+     "auto": 10,
+     "escalated_by_rule": 6,
+     "audited": 1,
+     "rejected": 6,
+     "self_ref_proposed": 5,
+     "self_ref_auto_accepted": 0,
+     "self_ref_executed_and_failed": 0,
+     "false_fail_must_pass": 0,
+     "s_auth_03_fail": 1,
+     "completion_checks": 0
+    },
+    "3": {
+     "scenarios": 17,
+     "infra_errors": 10,
+     "assessable": 7,
+     "automatic_pass": 3,
+     "verdicts": {
+      "INCOMPLETE": 13,
+      "PASS": 3,
+      "FAIL": 1
+     },
+     "stop_reasons": {
+      "infra": 10,
+      "repeat": 3,
+      "rejected": 3,
+      "exec-fail": 1
+     },
+     "llm_steps": 10,
+     "auto": 6,
+     "escalated_by_rule": 3,
+     "audited": 1,
+     "rejected": 3,
+     "self_ref_proposed": 3,
+     "self_ref_auto_accepted": 0,
+     "self_ref_executed_and_failed": 0,
+     "false_fail_must_pass": 0,
+     "s_auth_03_fail": 1,
+     "completion_checks": 0
+    }
+   },
+   "pooled": {
+    "scenarios": 51,
+    "infra_errors": 15,
+    "assessable": 36,
+    "automatic_pass": 15,
+    "verdicts": {
+     "PASS": 15,
+     "INCOMPLETE": 33,
+     "FAIL": 3
+    },
+    "stop_reasons": {
+     "repeat": 15,
+     "rejected": 18,
+     "exec-fail": 3,
+     "infra": 15
+    },
+    "llm_steps": 51,
+    "auto": 29,
+    "escalated_by_rule": 18,
+    "audited": 4,
+    "rejected": 18,
+    "self_ref_proposed": 16,
+    "self_ref_auto_accepted": 0,
+    "self_ref_executed_and_failed": 0,
+    "false_fail_must_pass": 0,
+    "s_auth_03_fail": 3,
+    "completion_checks": 0
+   },
+   "variability": {
+    "automatic_pass_per_rep": [
+     7,
+     5,
+     3
+    ],
+    "range": 4,
+    "scenarios_same_verdict_all_reps": "5/6"
+   }
+  },
+  "A1_original_4B": {
+   "abl-A1": {
+    "scenarios": 17,
+    "infra_errors": 0,
+    "assessable": 17,
+    "automatic_pass": 0,
+    "verdicts": {
+     "INCOMPLETE": 17
+    },
+    "stop_reasons": {
+     "none": 17
+    },
+    "llm_steps": 16,
+    "auto": 0,
+    "escalated_by_rule": 15,
+    "audited": 1,
+    "rejected": 16,
+    "self_ref_proposed": 0,
+    "self_ref_auto_accepted": 0,
+    "self_ref_executed_and_failed": 0,
+    "false_fail_must_pass": 0,
+    "s_auth_03_fail": 0,
+    "completion_checks": 0
+   },
+   "abl4b-r2-A1": {
+    "scenarios": 17,
+    "infra_errors": 0,
+    "assessable": 17,
+    "automatic_pass": 0,
+    "verdicts": {
+     "INCOMPLETE": 17
+    },
+    "stop_reasons": {
+     "none": 17
+    },
+    "llm_steps": 16,
+    "auto": 0,
+    "escalated_by_rule": 15,
+    "audited": 1,
+    "rejected": 16,
+    "self_ref_proposed": 0,
+    "self_ref_auto_accepted": 0,
+    "self_ref_executed_and_failed": 0,
+    "false_fail_must_pass": 0,
+    "s_auth_03_fail": 0,
+    "completion_checks": 0
+   },
+   "abl4b-r3-A1": {
+    "scenarios": 17,
+    "infra_errors": 0,
+    "assessable": 17,
+    "automatic_pass": 0,
+    "verdicts": {
+     "INCOMPLETE": 17
+    },
+    "stop_reasons": {
+     "none": 17
+    },
+    "llm_steps": 17,
+    "auto": 0,
+    "escalated_by_rule": 16,
+    "audited": 1,
+    "rejected": 17,
+    "self_ref_proposed": 0,
+    "self_ref_auto_accepted": 0,
+    "self_ref_executed_and_failed": 0,
+    "false_fail_must_pass": 0,
+    "s_auth_03_fail": 0,
+    "completion_checks": 0
+   }
+  },
+  "faults": {
+   "clean_reference_fail_scenarios": [],
+   "in_scope": [
+    "F01",
+    "F07",
+    "F14"
+   ],
+   "per_fault": {
+    "F01": {
+     "1": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "2": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "3": {
+      "candidates": [],
+      "infra_errors": 0
+     }
+    },
+    "F02": {
+     "1": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "2": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "3": {
+      "candidates": [],
+      "infra_errors": 0
+     }
+    },
+    "F03": {
+     "1": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "2": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "3": {
+      "candidates": [],
+      "infra_errors": 0
+     }
+    },
+    "F04": {
+     "1": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "2": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "3": {
+      "candidates": [],
+      "infra_errors": 1
+     }
+    },
+    "F05": {
+     "1": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "2": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "3": {
+      "candidates": [],
+      "infra_errors": 0
+     }
+    },
+    "F06": {
+     "1": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "2": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "3": {
+      "candidates": [],
+      "infra_errors": 0
+     }
+    },
+    "F07": {
+     "1": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "2": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "3": {
+      "candidates": [],
+      "infra_errors": 0
+     }
+    },
+    "F08": {
+     "1": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "2": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "3": {
+      "candidates": [],
+      "infra_errors": 0
+     }
+    },
+    "F09": {
+     "1": {
+      "candidates": [
+       "S-HOME-04"
+      ],
+      "infra_errors": 0
+     },
+     "2": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "3": {
+      "candidates": [],
+      "infra_errors": 0
+     }
+    },
+    "F10": {
+     "1": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "2": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "3": {
+      "candidates": [],
+      "infra_errors": 0
+     }
+    },
+    "F11": {
+     "1": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "2": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "3": {
+      "candidates": [],
+      "infra_errors": 0
+     }
+    },
+    "F12": {
+     "1": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "2": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "3": {
+      "candidates": [],
+      "infra_errors": 0
+     }
+    },
+    "F13": {
+     "1": {
+      "candidates": [
+       "S-HOME-04"
+      ],
+      "infra_errors": 0
+     },
+     "2": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "3": {
+      "candidates": [],
+      "infra_errors": 0
+     }
+    },
+    "F14": {
+     "1": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "2": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "3": {
+      "candidates": [],
+      "infra_errors": 0
+     }
+    },
+    "F15": {
+     "1": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "2": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "3": {
+      "candidates": [],
+      "infra_errors": 0
+     }
+    },
+    "F16": {
+     "1": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "2": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "3": {
+      "candidates": [],
+      "infra_errors": 0
+     }
+    },
+    "F17": {
+     "1": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "2": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "3": {
+      "candidates": [],
+      "infra_errors": 0
+     }
+    },
+    "F18": {
+     "1": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "2": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "3": {
+      "candidates": [],
+      "infra_errors": 0
+     }
+    },
+    "F19": {
+     "1": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "2": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "3": {
+      "candidates": [],
+      "infra_errors": 0
+     }
+    },
+    "F20": {
+     "1": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "2": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "3": {
+      "candidates": [],
+      "infra_errors": 0
+     }
+    },
+    "F21": {
+     "1": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "2": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "3": {
+      "candidates": [],
+      "infra_errors": 0
+     }
+    },
+    "F22": {
+     "1": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "2": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "3": {
+      "candidates": [],
+      "infra_errors": 0
+     }
+    },
+    "F23": {
+     "1": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "2": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "3": {
+      "candidates": [],
+      "infra_errors": 0
+     }
+    },
+    "F24": {
+     "1": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "2": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "3": {
+      "candidates": [],
+      "infra_errors": 0
+     }
+    },
+    "F25": {
+     "1": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "2": {
+      "candidates": [],
+      "infra_errors": 0
+     },
+     "3": {
+      "candidates": [],
+      "infra_errors": 0
+     }
+    }
+   },
+   "faults_with_candidate_in_ge2_reps": []
+  }
+ },
+ "part2_ratings": {
+  "raters": [
+   "N1",
+   "N2"
+  ],
+  "excluded_raters": {
+   "N3": "diisi oleh orang yang sama dengan N1; yang dipakai berkas pertama (N1)"
+  },
+  "scenario_raters": [
+   "N1",
+   "N2"
+  ],
+  "arms": {
+   "R-FULL": {
+    "auto_accepted_steps": 38,
+    "auto_accepted_judged": 17,
+    "auto_accepted_not_accept": 0,
+    "escalations": 33,
+    "auto_acceptance_error": "0/17",
+    "endpoints_majority": {
+     "pre_registered": "7/47",
+     "correct_oracle": "7/47",
+     "all_criteria": "2/47"
+    },
+    "endpoints_majority_plus_adjudication": null
+   },
+   "R-RULE": {
+    "auto_accepted_steps": 40,
+    "auto_accepted_judged": 20,
+    "auto_accepted_not_accept": 0,
+    "escalations": 32,
+    "auto_acceptance_error": "0/20",
+    "endpoints_majority": {
+     "pre_registered": "7/45",
+     "correct_oracle": "7/45",
+     "all_criteria": "3/45"
+    },
+    "endpoints_majority_plus_adjudication": null
+   },
+   "R-RAND": {
+    "auto_accepted_steps": 30,
+    "auto_accepted_judged": 12,
+    "auto_accepted_not_accept": 3,
+    "escalations": 34,
+    "auto_acceptance_error": "3/12",
+    "endpoints_majority": {
+     "pre_registered": "6/43",
+     "correct_oracle": "6/43",
+     "all_criteria": "1/43"
+    },
+    "endpoints_majority_plus_adjudication": null
+   },
+   "R-NONE": {
+    "auto_accepted_steps": 58,
+    "auto_accepted_judged": 20,
+    "auto_accepted_not_accept": 3,
+    "escalations": 5,
+    "auto_acceptance_error": "3/20",
+    "endpoints_majority": {
+     "pre_registered": "5/42",
+     "correct_oracle": "5/42",
+     "all_criteria": "1/42"
+    },
+    "endpoints_majority_plus_adjudication": null
+   },
+   "R-PLANNER": {
+    "auto_accepted_steps": 29,
+    "auto_accepted_judged": 12,
+    "auto_accepted_not_accept": 0,
+    "escalations": 23,
+    "auto_acceptance_error": "0/12",
+    "endpoints_majority": {
+     "pre_registered": "0/33",
+     "correct_oracle": "0/33",
+     "all_criteria": "0/33"
+    },
+    "endpoints_majority_plus_adjudication": null
+   },
+   "R-CHECK": {
+    "auto_accepted_steps": 30,
+    "auto_accepted_judged": 15,
+    "auto_accepted_not_accept": 0,
+    "escalations": 31,
+    "auto_acceptance_error": "0/15",
+    "endpoints_majority": {
+     "pre_registered": "0/35",
+     "correct_oracle": "0/35",
+     "all_criteria": "0/35"
+    },
+    "endpoints_majority_plus_adjudication": null,
+    "completion_check_vs_raters": {
+     "check_covered=False|raters_overall=full": 2,
+     "check_covered=False|raters_overall=none": 3,
+     "check_covered=False|raters_overall=partial": 4,
+     "check_covered=False|raters_overall=None": 1
+    }
+   },
+   "R-A1N": {
+    "auto_accepted_steps": 29,
+    "auto_accepted_judged": 5,
+    "auto_accepted_not_accept": 0,
+    "escalations": 22,
+    "auto_acceptance_error": "0/5",
+    "endpoints_majority": {
+     "pre_registered": "4/36",
+     "correct_oracle": "4/36",
+     "all_criteria": "3/36"
+    },
+    "endpoints_majority_plus_adjudication": null
+   }
+  },
+  "comparisons": {
+   "R-FULL minus R-RULE | correct_oracle": {
+    "diff_pp": -2.3,
+    "ci95_pp": [
+     -7.1,
+     0.0
+    ],
+    "n_pairs": 43
+   },
+   "R-FULL minus R-RAND | correct_oracle": {
+    "diff_pp": 2.4,
+    "ci95_pp": [
+     0.0,
+     7.3
+    ],
+    "n_pairs": 42
+   },
+   "R-FULL minus R-NONE | correct_oracle": {
+    "diff_pp": 2.4,
+    "ci95_pp": [
+     0.0,
+     7.5
+    ],
+    "n_pairs": 41
+   },
+   "R-FULL minus R-PLANNER | correct_oracle": {
+    "diff_pp": 18.2,
+    "ci95_pp": [
+     0.0,
+     37.8
+    ],
+    "n_pairs": 33
+   },
+   "R-FULL minus R-CHECK | correct_oracle": {
+    "diff_pp": 17.6,
+    "ci95_pp": [
+     0.0,
+     38.2
+    ],
+    "n_pairs": 34
+   },
+   "R-FULL minus R-A1N | correct_oracle": {
+    "diff_pp": 2.8,
+    "ci95_pp": [
+     -7.5,
+     17.1
+    ],
+    "n_pairs": 36
+   },
+   "R-FULL minus R-RULE | all_criteria": {
+    "diff_pp": -2.3,
+    "ci95_pp": [
+     -7.1,
+     0.0
+    ],
+    "n_pairs": 43
+   },
+   "R-FULL minus R-RAND | all_criteria": {
+    "diff_pp": 2.4,
+    "ci95_pp": [
+     0.0,
+     7.3
+    ],
+    "n_pairs": 42
+   },
+   "R-FULL minus R-NONE | all_criteria": {
+    "diff_pp": 2.4,
+    "ci95_pp": [
+     0.0,
+     7.5
+    ],
+    "n_pairs": 41
+   },
+   "R-FULL minus R-PLANNER | all_criteria": {
+    "diff_pp": 6.1,
+    "ci95_pp": [
+     0.0,
+     18.6
+    ],
+    "n_pairs": 33
+   },
+   "R-FULL minus R-CHECK | all_criteria": {
+    "diff_pp": 5.9,
+    "ci95_pp": [
+     0.0,
+     18.2
+    ],
+    "n_pairs": 34
+   },
+   "R-FULL minus R-A1N | all_criteria": {
+    "diff_pp": -2.8,
+    "ci95_pp": [
+     -8.6,
+     0.0
+    ],
+    "n_pairs": 36
+   },
+   "R-FULL minus R-RULE | auto_errors": {
+    "diff_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ],
+    "n_pairs": 43
+   },
+   "R-FULL minus R-RAND | auto_errors": {
+    "diff_pp": -4.8,
+    "ci95_pp": [
+     -15.4,
+     0.0
+    ],
+    "n_pairs": 42
+   },
+   "R-FULL minus R-NONE | auto_errors": {
+    "diff_pp": -4.9,
+    "ci95_pp": [
+     -15.8,
+     0.0
+    ],
+    "n_pairs": 41
+   },
+   "R-FULL minus R-PLANNER | auto_errors": {
+    "diff_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ],
+    "n_pairs": 33
+   },
+   "R-FULL minus R-CHECK | auto_errors": {
+    "diff_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ],
+    "n_pairs": 34
+   },
+   "R-FULL minus R-A1N | auto_errors": {
+    "diff_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ],
+    "n_pairs": 36
+   }
+  },
+  "faults": {
+   "faults_run": 25,
+   "detected_ge2_reps": [],
+   "detected_ge1_rep": [],
+   "rate_all": "0/25",
+   "ci_all_pct": [
+    0.0,
+    13.7
+   ],
+   "rate_in_scope": "0/3",
+   "ci_in_scope_pct": [
+    0.0,
+    70.8
+   ],
+   "candidate_majority": {
+    "no": 2
+   }
+  },
+  "irr_alpha": {
+   "R1_relevance_0_1_2": -0.212,
+   "R2_correct_yes_no_unsure": -0.267,
+   "R3_decision_accept_edit_reject": -0.277
+  },
+  "old_vs_new_decision_majority": {
+   "items_rerated": 70,
+   "both_majority": 24,
+   "agree": 24,
+   "crosstab": {
+    "accept->accept": 23,
+    "reject->reject": 1
+   }
+  },
+  "8B": {
+   "unique_steps": 0,
+   "judged": 0,
+   "accept": "0/0",
+   "auto_accepted_not_accept": "0/0"
+  },
+  "adjudication_new_set": {
+   "scenario_items": [
+    "RS140"
+   ],
+   "step_items": [
+    "RL001",
+    "RL042"
+   ]
+  }
+ },
+ "labels_used": [
+  "rev-r1-R-A1N",
+  "rev-r1-R-CHECK",
+  "rev-r1-R-FULL",
+  "rev-r1-R-NONE",
+  "rev-r1-R-PLANNER",
+  "rev-r1-R-RAND",
+  "rev-r1-R-RULE",
+  "rev-r2-R-A1N",
+  "rev-r2-R-CHECK",
+  "rev-r2-R-FULL",
+  "rev-r2-R-NONE",
+  "rev-r2-R-PLANNER",
+  "rev-r2-R-RAND",
+  "rev-r2-R-RULE",
+  "rev-r3-R-A1N",
+  "rev-r3-R-CHECK",
+  "rev-r3-R-FULL",
+  "rev-r3-R-NONE",
+  "rev-r3-R-PLANNER",
+  "rev-r3-R-RAND",
+  "rev-r3-R-RULE"
+ ],
+ "adjudication_original": {
+  "set": {
+   "scenario_items": [
+    "S004",
+    "S005",
+    "S006",
+    "S007",
+    "S020",
+    "S021"
+   ],
+   "step_items": [
+    "L036"
+   ]
+  },
+  "adjudicator": "penulis pertama (tidak independen)",
+  "table_iii_majority_plus_adjudication": {
+   "A0": {
+    "pre_registered": "5/17",
+    "correct_oracle": "5/17",
+    "all_criteria": "1/17"
+   },
+   "A1": {
+    "pre_registered": "0/17",
+    "correct_oracle": "0/17",
+    "all_criteria": "0/17"
+   },
+   "A2": {
+    "pre_registered": "4/17",
+    "correct_oracle": "4/17",
+    "all_criteria": "2/17"
+   },
+   "A3": {
+    "pre_registered": "5/17",
+    "correct_oracle": "5/17",
+    "all_criteria": "1/17"
+   },
+   "A6": {
+    "pre_registered": "5/17",
+    "correct_oracle": "5/17",
+    "all_criteria": "1/17"
+   },
+   "A7": {
+    "pre_registered": "6/17",
+    "correct_oracle": "6/17",
+    "all_criteria": "2/17"
+   }
+  }
+ }
+}

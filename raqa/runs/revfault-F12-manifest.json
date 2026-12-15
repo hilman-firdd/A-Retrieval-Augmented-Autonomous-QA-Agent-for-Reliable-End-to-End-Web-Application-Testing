@@ -1,0 +1,88 @@
+{
+  "startedAt": "2026-12-14T16:36:43.368Z",
+  "phase": "revision",
+  "ids": [
+    "S-SMOKE-01",
+    "S-NAV-02",
+    "S-HOME-01",
+    "S-HOME-02",
+    "S-HOME-03",
+    "S-HOME-04",
+    "S-HOME-05",
+    "S-HOME-06",
+    "S-NEWS-01",
+    "S-NEWS-05",
+    "S-NEWS-06",
+    "S-NEWS-07",
+    "S-NEWS-09",
+    "S-AUTH-01",
+    "S-AUTH-02",
+    "S-AUTH-03",
+    "S-AUTH-05"
+  ],
+  "maxSteps": 8,
+  "rep": 3,
+  "sessions": [
+    {
+      "startedAt": "2026-12-14T16:36:43.368Z",
+      "commit": "f86762a8e5c2f05ca5ea5f5c732029d32dcfff46",
+      "workingTreeDirty": 77,
+      "env": {
+        "ollamaBaseUrl": "http://127.0.0.1:11435",
+        "ollamaNumParallel": "1",
+        "ollamaVersion": "ollama version is 0.33.3",
+        "ollamaModel": "qwen3:4b                   359d7dd4bcda    2.5 GB    2 months ago",
+        "embedModel": "nomic-embed-text:latest    0a109f422b47    274 MB    2 months ago",
+        "node": "v20.19.0",
+        "platform": "Darwin 27.2.0 arm64",
+        "cpu": "Apple M3 Pro x 11",
+        "memoryGB": 18,
+        "baseURL": "http://127.0.0.1:8000",
+        "llmTimeoutMs": "300000",
+        "appCommit": "91db4a96c538661f886ba82e2e5768ec6cd64590+F12",
+        "fault": "F12",
+        "blockHosts": "nos.jkt-1.neo.id"
+      },
+      "restartedInterrupted": []
+    }
+  ],
+  "runs": [
+    {
+      "label": "revfault-F12-r1-R-FULL",
+      "configId": "R-FULL",
+      "configLabel": "Gate penuh (= A0; juga run acuan aplikasi bersih untuk eksperimen fault)",
+      "rep": 1,
+      "env": {
+        "RAQA_GATE_MODE": "full"
+      },
+      "exitCode": 0,
+      "seconds": 1011.325,
+      "cli": "scripts/run-scenarios.js --label revfault-F12-r1-R-FULL --ids S-SMOKE-01,S-NAV-02,S-HOME-01,S-HOME-02,S-HOME-03,S-HOME-04,S-HOME-05,S-HOME-06,S-NEWS-01,S-NEWS-05,S-NEWS-06,S-NEWS-07,S-NEWS-09,S-AUTH-01,S-AUTH-02,S-AUTH-03,S-AUTH-05 --max-steps 8 --memory-dir /var/folders/cn/wjs9rhzd4fs4nms594v411v40000gn/T/raqa-mem-revfault-F12-r1-R-FULL-sSMwXo --no-persist --reviewer stub --screenshots --sources catalog,traces,defects,qa_docs,verdicts --retrievers bm25,dense"
+    },
+    {
+      "label": "revfault-F12-r2-R-FULL",
+      "configId": "R-FULL",
+      "configLabel": "Gate penuh (= A0; juga run acuan aplikasi bersih untuk eksperimen fault)",
+      "rep": 2,
+      "env": {
+        "RAQA_GATE_MODE": "full"
+      },
+      "exitCode": 0,
+      "seconds": 985.972,
+      "cli": "scripts/run-scenarios.js --label revfault-F12-r2-R-FULL --ids S-SMOKE-01,S-NAV-02,S-HOME-01,S-HOME-02,S-HOME-03,S-HOME-04,S-HOME-05,S-HOME-06,S-NEWS-01,S-NEWS-05,S-NEWS-06,S-NEWS-07,S-NEWS-09,S-AUTH-01,S-AUTH-02,S-AUTH-03,S-AUTH-05 --max-steps 8 --memory-dir /var/folders/cn/wjs9rhzd4fs4nms594v411v40000gn/T/raqa-mem-revfault-F12-r2-R-FULL-fzrfC2 --no-persist --reviewer stub --screenshots --sources catalog,traces,defects,qa_docs,verdicts --retrievers bm25,dense"
+    },
+    {
+      "label": "revfault-F12-r3-R-FULL",
+      "configId": "R-FULL",
+      "configLabel": "Gate penuh (= A0; juga run acuan aplikasi bersih untuk eksperimen fault)",
+      "rep": 3,
+      "env": {
+        "RAQA_GATE_MODE": "full"
+      },
+      "exitCode": 0,
+      "seconds": 1002.396,
+      "cli": "scripts/run-scenarios.js --label revfault-F12-r3-R-FULL --ids S-SMOKE-01,S-NAV-02,S-HOME-01,S-HOME-02,S-HOME-03,S-HOME-04,S-HOME-05,S-HOME-06,S-NEWS-01,S-NEWS-05,S-NEWS-06,S-NEWS-07,S-NEWS-09,S-AUTH-01,S-AUTH-02,S-AUTH-03,S-AUTH-05 --max-steps 8 --memory-dir /var/folders/cn/wjs9rhzd4fs4nms594v411v40000gn/T/raqa-mem-revfault-F12-r3-R-FULL-fg6zEB --no-persist --reviewer stub --screenshots --sources catalog,traces,defects,qa_docs,verdicts --retrievers bm25,dense"
+    }
+  ],
+  "finishedAt": "2026-12-14T17:26:43.094Z"
+}

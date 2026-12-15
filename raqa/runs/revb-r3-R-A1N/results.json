@@ -1,0 +1,1107 @@
+[
+  {
+    "id": "S-SMOKE-01",
+    "done": true,
+    "verdict": "PASS",
+    "error": null,
+    "infraError": false,
+    "steps": 2,
+    "hallucinated": 0,
+    "seconds": 33.182,
+    "compiledPath": "/Users/macbookprom3pro/RAQA-private/run-repo/raqa/runs/revb-r3-R-A1N/compiled/S-SMOKE-01.spec.js",
+    "gate": [
+      "auto",
+      "audit"
+    ],
+    "trace": [
+      {
+        "type": "expectVisible",
+        "role": "heading",
+        "name": "Pendidikan Adab + Tafaqquh Fid Din",
+        "value": "Pendidikan Adab + Tafaqquh Fid Din",
+        "attribute": "level",
+        "done": false,
+        "citedUnits": [
+          "heading-1"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 1,
+          "c_orc": 1,
+          "c_t": 1
+        },
+        "gate": "auto",
+        "accepted": true,
+        "hallucinated": false,
+        "decision": null,
+        "reviewMs": null,
+        "url": "http://127.0.0.1:8000/",
+        "title": "Portal Pesantren PERSIS 27 Situaksan",
+        "screenshot": "shots/S-SMOKE-01-step1.png",
+        "citedUnitsText": [],
+        "note": null,
+        "pattern": "Pendidikan Adab + Tafaqquh Fid Din",
+        "path": "heading",
+        "executionFailed": false,
+        "selfReferential": false,
+        "randomDraw": null,
+        "hint": null
+      },
+      {
+        "type": "expectVisible",
+        "role": "heading",
+        "name": "Pendidikan Adab + Tafaqquh Fid Din",
+        "value": "Pendidikan Adab + Tafaqquh Fid Din",
+        "attribute": "level",
+        "done": false,
+        "citedUnits": [
+          "heading-1"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 1,
+          "c_orc": 1,
+          "c_t": 1
+        },
+        "gate": "audit",
+        "accepted": true,
+        "hallucinated": false,
+        "decision": "accept",
+        "reviewMs": 1,
+        "url": "http://127.0.0.1:8000/",
+        "title": "Portal Pesantren PERSIS 27 Situaksan",
+        "screenshot": "shots/S-SMOKE-01-step2.png",
+        "citedUnitsText": [],
+        "note": "auto-done: pengulangan step identik",
+        "pattern": "Pendidikan Adab + Tafaqquh Fid Din",
+        "path": "heading",
+        "executionFailed": false,
+        "selfReferential": false,
+        "randomDraw": null,
+        "hint": null
+      }
+    ],
+    "stopReason": "repeat",
+    "checks": []
+  },
+  {
+    "id": "S-NAV-02",
+    "done": false,
+    "verdict": "INCOMPLETE",
+    "error": "ditolak reviewer pada langkah 1",
+    "infraError": false,
+    "steps": 1,
+    "hallucinated": 0,
+    "seconds": 30.822,
+    "compiledPath": null,
+    "gate": [
+      "reviewer"
+    ],
+    "trace": [
+      {
+        "type": "expectAttribute",
+        "role": "link",
+        "name": "SIMASIS",
+        "value": "href",
+        "attribute": "href",
+        "done": false,
+        "citedUnits": [
+          "navigation > list > listitem > link: SIMASIS"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 1,
+          "c_orc": 1,
+          "c_t": 0
+        },
+        "gate": "reviewer",
+        "accepted": false,
+        "hallucinated": false,
+        "decision": "reject",
+        "reviewMs": 0,
+        "url": "http://127.0.0.1:8000/",
+        "title": "Portal Pesantren PERSIS 27 Situaksan",
+        "screenshot": "shots/S-NAV-02-step1.png",
+        "citedUnitsText": [],
+        "note": null,
+        "pattern": "SIMASIS",
+        "path": "navigation > list > listitem > link",
+        "executionFailed": false,
+        "selfReferential": true,
+        "randomDraw": null,
+        "hint": null
+      }
+    ],
+    "stopReason": "rejected",
+    "checks": []
+  },
+  {
+    "id": "S-HOME-01",
+    "done": true,
+    "verdict": "PASS",
+    "error": null,
+    "infraError": false,
+    "steps": 2,
+    "hallucinated": 0,
+    "seconds": 39.252,
+    "compiledPath": "/Users/macbookprom3pro/RAQA-private/run-repo/raqa/runs/revb-r3-R-A1N/compiled/S-HOME-01.spec.js",
+    "gate": [
+      "auto",
+      "auto"
+    ],
+    "trace": [
+      {
+        "type": "expectAttribute",
+        "role": "link",
+        "name": "Daftar PSB ",
+        "value": "https://psb.pesantrenpersis27.com/",
+        "attribute": "href",
+        "done": false,
+        "citedUnits": [
+          "link:Daftar PSB "
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 1,
+          "c_orc": 1,
+          "c_t": 1
+        },
+        "gate": "auto",
+        "accepted": true,
+        "hallucinated": false,
+        "decision": null,
+        "reviewMs": null,
+        "url": "http://127.0.0.1:8000/",
+        "title": "Portal Pesantren PERSIS 27 Situaksan",
+        "screenshot": "shots/S-HOME-01-step1.png",
+        "citedUnitsText": [],
+        "note": null,
+        "pattern": "exact",
+        "path": "http://127.0.0.1:8000/",
+        "executionFailed": false,
+        "selfReferential": false,
+        "randomDraw": null,
+        "hint": null
+      },
+      {
+        "type": "expectAttribute",
+        "role": "link",
+        "name": "Daftar PSB ",
+        "value": "https://psb.pesantrenpersis27.com/",
+        "attribute": "href",
+        "done": false,
+        "citedUnits": [
+          "link:Daftar PSB "
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 1,
+          "c_orc": 1,
+          "c_t": 1
+        },
+        "gate": "auto",
+        "accepted": true,
+        "hallucinated": false,
+        "decision": null,
+        "reviewMs": null,
+        "url": "http://127.0.0.1:8000/",
+        "title": "Portal Pesantren PERSIS 27 Situaksan",
+        "screenshot": "shots/S-HOME-01-step2.png",
+        "citedUnitsText": [],
+        "note": "auto-done: pengulangan step identik",
+        "pattern": "exact",
+        "path": "http://127.0.0.1:8000/",
+        "executionFailed": false,
+        "selfReferential": false,
+        "randomDraw": null,
+        "hint": null
+      }
+    ],
+    "stopReason": "repeat",
+    "checks": []
+  },
+  {
+    "id": "S-HOME-02",
+    "done": false,
+    "verdict": "INCOMPLETE",
+    "error": "ditolak reviewer pada langkah 1",
+    "infraError": false,
+    "steps": 1,
+    "hallucinated": 0,
+    "seconds": 31.343,
+    "compiledPath": null,
+    "gate": [
+      "reviewer"
+    ],
+    "trace": [
+      {
+        "type": "expectAttribute",
+        "role": "link",
+        "name": "Info Terbaru",
+        "value": "href",
+        "attribute": "href",
+        "done": false,
+        "citedUnits": [
+          "link:Info Terbaru"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 1,
+          "c_orc": 1,
+          "c_t": 0
+        },
+        "gate": "reviewer",
+        "accepted": false,
+        "hallucinated": false,
+        "decision": "reject",
+        "reviewMs": 0,
+        "url": "http://127.0.0.1:8000/",
+        "title": "Portal Pesantren PERSIS 27 Situaksan",
+        "screenshot": "shots/S-HOME-02-step1.png",
+        "citedUnitsText": [],
+        "note": null,
+        "pattern": "partial",
+        "path": "http://127.0.0.1:8000/portal/berita",
+        "executionFailed": false,
+        "selfReferential": true,
+        "randomDraw": null,
+        "hint": null
+      }
+    ],
+    "stopReason": "rejected",
+    "checks": []
+  },
+  {
+    "id": "S-HOME-03",
+    "done": false,
+    "verdict": "INCOMPLETE",
+    "error": "ditolak reviewer pada langkah 1",
+    "infraError": false,
+    "steps": 1,
+    "hallucinated": 0,
+    "seconds": 35.45,
+    "compiledPath": null,
+    "gate": [
+      "reviewer"
+    ],
+    "trace": [
+      {
+        "type": "expectAttribute",
+        "role": "link",
+        "name": "364 + Alumni tersebar di nusantara",
+        "value": "href",
+        "attribute": "href",
+        "done": false,
+        "citedUnits": [
+          "link_364_alumni"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 1,
+          "c_orc": 1,
+          "c_t": 0
+        },
+        "gate": "reviewer",
+        "accepted": false,
+        "hallucinated": false,
+        "decision": "reject",
+        "reviewMs": 0,
+        "url": "http://127.0.0.1:8000/",
+        "title": "Portal Pesantren PERSIS 27 Situaksan",
+        "screenshot": "shots/S-HOME-03-step1.png",
+        "citedUnitsText": [],
+        "note": null,
+        "pattern": "partial",
+        "path": "http://127.0.0.1:8000/portal/halaman/alumni",
+        "executionFailed": false,
+        "selfReferential": true,
+        "randomDraw": null,
+        "hint": null
+      }
+    ],
+    "stopReason": "rejected",
+    "checks": []
+  },
+  {
+    "id": "S-HOME-04",
+    "done": false,
+    "verdict": "INCOMPLETE",
+    "error": "ditolak reviewer pada langkah 1",
+    "infraError": false,
+    "steps": 1,
+    "hallucinated": 1,
+    "seconds": 33.88,
+    "compiledPath": null,
+    "gate": [
+      "reviewer"
+    ],
+    "trace": [
+      {
+        "type": "expectAttribute",
+        "role": "link",
+        "name": "Penerimaan Santri Baru (PSB) Tahun Ajaran 2027–2028 segara dibuka!",
+        "value": "href",
+        "attribute": "href",
+        "done": false,
+        "citedUnits": [
+          "127.0.0.1:8000/portal/penerimaan-santri-baru-psb-tahun-ajaran-2027-2028-segara-dibuka"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 0,
+          "c_orc": 1,
+          "c_t": 0
+        },
+        "gate": "reviewer",
+        "accepted": false,
+        "hallucinated": true,
+        "decision": "reject",
+        "reviewMs": 0,
+        "url": "http://127.0.0.1:8000/",
+        "title": "Portal Pesantren PERSIS 27 Situaksan",
+        "screenshot": "shots/S-HOME-04-step1.png",
+        "citedUnitsText": [],
+        "note": null,
+        "pattern": "partial",
+        "path": "http://127.0.0.1:8000/portal/penerimaan-santri-baru-psb-tahun-ajaran-2027-2028-segara-dibuka",
+        "executionFailed": false,
+        "selfReferential": true,
+        "randomDraw": null,
+        "hint": null
+      }
+    ],
+    "stopReason": "rejected",
+    "checks": []
+  },
+  {
+    "id": "S-HOME-05",
+    "done": true,
+    "verdict": "PASS",
+    "error": null,
+    "infraError": false,
+    "steps": 2,
+    "hallucinated": 0,
+    "seconds": 38.626,
+    "compiledPath": "/Users/macbookprom3pro/RAQA-private/run-repo/raqa/runs/revb-r3-R-A1N/compiled/S-HOME-05.spec.js",
+    "gate": [
+      "auto",
+      "auto"
+    ],
+    "trace": [
+      {
+        "type": "expectAttribute",
+        "role": "link",
+        "name": "Info Terbaru",
+        "value": "http://127.0.0.1:8000/portal/berita",
+        "attribute": "href",
+        "done": false,
+        "citedUnits": [
+          "link:Info Terbaru"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 1,
+          "c_orc": 1,
+          "c_t": 1
+        },
+        "gate": "auto",
+        "accepted": true,
+        "hallucinated": false,
+        "decision": null,
+        "reviewMs": null,
+        "url": "http://127.0.0.1:8000/",
+        "title": "Portal Pesantren PERSIS 27 Situaksan",
+        "screenshot": "shots/S-HOME-05-step1.png",
+        "citedUnitsText": [],
+        "note": null,
+        "pattern": "Info Terbaru",
+        "path": "link",
+        "executionFailed": false,
+        "selfReferential": false,
+        "randomDraw": null,
+        "hint": null
+      },
+      {
+        "type": "expectAttribute",
+        "role": "link",
+        "name": "Info Terbaru",
+        "value": "http://127.0.0.1:8000/portal/berita",
+        "attribute": "href",
+        "done": false,
+        "citedUnits": [
+          "link:Info Terbaru"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 1,
+          "c_orc": 1,
+          "c_t": 1
+        },
+        "gate": "auto",
+        "accepted": true,
+        "hallucinated": false,
+        "decision": null,
+        "reviewMs": null,
+        "url": "http://127.0.0.1:8000/",
+        "title": "Portal Pesantren PERSIS 27 Situaksan",
+        "screenshot": "shots/S-HOME-05-step2.png",
+        "citedUnitsText": [],
+        "note": "auto-done: pengulangan step identik",
+        "pattern": "Info Terbaru",
+        "path": "link",
+        "executionFailed": false,
+        "selfReferential": false,
+        "randomDraw": null,
+        "hint": null
+      }
+    ],
+    "stopReason": "repeat",
+    "checks": []
+  },
+  {
+    "id": "S-HOME-06",
+    "done": false,
+    "verdict": "INCOMPLETE",
+    "error": "ditolak reviewer pada langkah 1",
+    "infraError": false,
+    "steps": 1,
+    "hallucinated": 0,
+    "seconds": 32.217,
+    "compiledPath": null,
+    "gate": [
+      "reviewer"
+    ],
+    "trace": [
+      {
+        "type": "expectAttribute",
+        "role": "button",
+        "name": "Bagaimana syarat masuk PPI 27?",
+        "value": "aria-expanded",
+        "attribute": "aria-expanded",
+        "done": false,
+        "citedUnits": [
+          "contentinfo > list > listitem > link: Bagaimana syarat masuk PPI 27?"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 1,
+          "c_orc": 1,
+          "c_t": 0
+        },
+        "gate": "reviewer",
+        "accepted": false,
+        "hallucinated": false,
+        "decision": "reject",
+        "reviewMs": 0,
+        "url": "http://127.0.0.1:8000/",
+        "title": "Portal Pesantren PERSIS 27 Situaksan",
+        "screenshot": "shots/S-HOME-06-step1.png",
+        "citedUnitsText": [],
+        "note": null,
+        "pattern": "partial",
+        "path": "contentinfo > list > listitem > link",
+        "executionFailed": false,
+        "selfReferential": true,
+        "randomDraw": null,
+        "hint": null
+      }
+    ],
+    "stopReason": "rejected",
+    "checks": []
+  },
+  {
+    "id": "S-NEWS-01",
+    "done": false,
+    "verdict": "INCOMPLETE",
+    "error": "ditolak reviewer pada langkah 1",
+    "infraError": false,
+    "steps": 1,
+    "hallucinated": 0,
+    "seconds": 24.712,
+    "compiledPath": null,
+    "gate": [
+      "reviewer"
+    ],
+    "trace": [
+      {
+        "type": "expectAttribute",
+        "role": "link",
+        "name": "2",
+        "value": "http://127.0.0.1:8000/portal/berita?page=2",
+        "attribute": "href",
+        "done": false,
+        "citedUnits": [
+          "navigation > list > listitem > link (2)"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 0.3,
+          "c_orc": 1,
+          "c_t": 0.3
+        },
+        "gate": "reviewer",
+        "accepted": false,
+        "hallucinated": false,
+        "decision": "reject",
+        "reviewMs": 0,
+        "url": "http://127.0.0.1:8000/portal/berita",
+        "title": "Berita Terbaru - Portal Pesantren PERSIS 27",
+        "screenshot": "shots/S-NEWS-01-step1.png",
+        "citedUnitsText": [],
+        "note": null,
+        "pattern": "2",
+        "path": "navigation > list > listitem > link",
+        "executionFailed": false,
+        "selfReferential": false,
+        "randomDraw": null,
+        "hint": null
+      }
+    ],
+    "stopReason": "rejected",
+    "checks": []
+  },
+  {
+    "id": "S-NEWS-05",
+    "done": true,
+    "verdict": "PASS",
+    "error": null,
+    "infraError": false,
+    "steps": 2,
+    "hallucinated": 0,
+    "seconds": 32.035,
+    "compiledPath": "/Users/macbookprom3pro/RAQA-private/run-repo/raqa/runs/revb-r3-R-A1N/compiled/S-NEWS-05.spec.js",
+    "gate": [
+      "auto",
+      "auto"
+    ],
+    "trace": [
+      {
+        "type": "expectAttribute",
+        "role": "link",
+        "name": "Gali Potensi dan Ukhuwah Santri, RG-UG Pesantren PERSIS 27 Situaksan Bandung Gelar Perlombaan HIMAM (Hadaf Mahrajān Musābaqāt at-Thullāb) Tahun 2026",
+        "value": "http://127.0.0.1:8000/portal/gali-potensi-dan-ukhuwah-santri-rg-ug-pesantren-persis-27-situaksan-bandung-gelar-perlombaan-himam-2026",
+        "attribute": "href",
+        "done": false,
+        "citedUnits": [
+          "heading-1"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 0.925,
+          "c_orc": 1,
+          "c_t": 0.925
+        },
+        "gate": "auto",
+        "accepted": true,
+        "hallucinated": false,
+        "decision": null,
+        "reviewMs": null,
+        "url": "http://127.0.0.1:8000/portal/berita",
+        "title": "Berita Terbaru - Portal Pesantren PERSIS 27",
+        "screenshot": "shots/S-NEWS-05-step1.png",
+        "citedUnitsText": [],
+        "note": null,
+        "pattern": "heading",
+        "path": "heading",
+        "executionFailed": false,
+        "selfReferential": false,
+        "randomDraw": null,
+        "hint": null
+      },
+      {
+        "type": "expectAttribute",
+        "role": "link",
+        "name": "Gali Potensi dan Ukhuwah Santri, RG-UG Pesantren PERSIS 27 Situaksan Bandung Gelar Perlombaan HIMAM (Hadaf Mahrajān Musābaqāt at-Thullāb) Tahun 2026",
+        "value": "http://127.0.0.1:8000/portal/gali-potensi-dan-ukhuwah-santri-rg-ug-pesantren-persis-27-situaksan-bandung-gelar-perlombaan-himam-2026",
+        "attribute": "href",
+        "done": false,
+        "citedUnits": [
+          "heading-1"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 0.925,
+          "c_orc": 1,
+          "c_t": 0.925
+        },
+        "gate": "auto",
+        "accepted": true,
+        "hallucinated": false,
+        "decision": null,
+        "reviewMs": null,
+        "url": "http://127.0.0.1:8000/portal/berita",
+        "title": "Berita Terbaru - Portal Pesantren PERSIS 27",
+        "screenshot": "shots/S-NEWS-05-step2.png",
+        "citedUnitsText": [],
+        "note": "auto-done: pengulangan step identik",
+        "pattern": "heading",
+        "path": "heading",
+        "executionFailed": false,
+        "selfReferential": false,
+        "randomDraw": null,
+        "hint": null
+      }
+    ],
+    "stopReason": "repeat",
+    "checks": []
+  },
+  {
+    "id": "S-NEWS-06",
+    "done": true,
+    "verdict": "PASS",
+    "error": null,
+    "infraError": false,
+    "steps": 2,
+    "hallucinated": 0,
+    "seconds": 35.698,
+    "compiledPath": "/Users/macbookprom3pro/RAQA-private/run-repo/raqa/runs/revb-r3-R-A1N/compiled/S-NEWS-06.spec.js",
+    "gate": [
+      "auto",
+      "auto"
+    ],
+    "trace": [
+      {
+        "type": "expectAttribute",
+        "role": "link",
+        "name": "WhatsApp",
+        "value": "https://wa.me/?text=JIHAD+ISTIMEWA+%26+PELEPASAN+JAMA%E2%80%99AH+HAJI+2026+http%3A%2F%2F127.0.0.1%3A8000%2Fportal%2Fjihad-istimewa-pelepasan-jamaah-haji-2026",
+        "attribute": "href",
+        "done": false,
+        "citedUnits": [
+          "link-WhatsApp"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 1,
+          "c_orc": 1,
+          "c_t": 1
+        },
+        "gate": "auto",
+        "accepted": true,
+        "hallucinated": false,
+        "decision": null,
+        "reviewMs": null,
+        "url": "http://127.0.0.1:8000/portal/jihad-istimewa-pelepasan-jamaah-haji-2026",
+        "title": "JIHAD ISTIMEWA & PELEPASAN JAMA’AH HAJI 2026 - Pesantren Persis 27",
+        "screenshot": "shots/S-NEWS-06-step1.png",
+        "citedUnitsText": [],
+        "note": null,
+        "pattern": "WhatsApp",
+        "path": "link",
+        "executionFailed": false,
+        "selfReferential": false,
+        "randomDraw": null,
+        "hint": null
+      },
+      {
+        "type": "expectAttribute",
+        "role": "link",
+        "name": "WhatsApp",
+        "value": "https://wa.me/?text=JIHAD+ISTIMEWA+%26+PELEPASAN+JAMA%E2%80%99AH+HAJI+2026+http%3A%2F%2F127.0.0.1%3A8000%2Fportal%2Fjihad-istimewa-pelepasan-jamaah-haji-2026",
+        "attribute": "href",
+        "done": false,
+        "citedUnits": [
+          "link-WhatsApp"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 1,
+          "c_orc": 1,
+          "c_t": 1
+        },
+        "gate": "auto",
+        "accepted": true,
+        "hallucinated": false,
+        "decision": null,
+        "reviewMs": null,
+        "url": "http://127.0.0.1:8000/portal/jihad-istimewa-pelepasan-jamaah-haji-2026",
+        "title": "JIHAD ISTIMEWA & PELEPASAN JAMA’AH HAJI 2026 - Pesantren Persis 27",
+        "screenshot": "shots/S-NEWS-06-step2.png",
+        "citedUnitsText": [],
+        "note": "auto-done: pengulangan step identik",
+        "pattern": "WhatsApp",
+        "path": "link",
+        "executionFailed": false,
+        "selfReferential": false,
+        "randomDraw": null,
+        "hint": null
+      }
+    ],
+    "stopReason": "repeat",
+    "checks": []
+  },
+  {
+    "id": "S-NEWS-07",
+    "done": false,
+    "verdict": "INCOMPLETE",
+    "error": "ditolak reviewer pada langkah 1",
+    "infraError": false,
+    "steps": 1,
+    "hallucinated": 0,
+    "seconds": 28.926,
+    "compiledPath": null,
+    "gate": [
+      "reviewer"
+    ],
+    "trace": [
+      {
+        "type": "expectAttribute",
+        "role": "link",
+        "name": "Gali Potensi dan Ukhuwah Santri, RG-UG Pesantren PERSIS 27 Situaksan Bandung Gelar Perlombaan HIMAM (Hadaf Mahrajān Musābaqāt at-Thullāb) Tahun 2026",
+        "value": "href",
+        "attribute": "href",
+        "done": false,
+        "citedUnits": [
+          "article:heading:Gali Potensi dan Ukhuwah Santri, RG-UG Pesantren PERSIS 27 Situaksan Bandung Gelar Perlombaan HIMAM (Hadaf Mahrajān Musābaqāt at-Thullāb) Tahun 2026 [level=3]"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 0.925,
+          "c_orc": 1,
+          "c_t": 0
+        },
+        "gate": "reviewer",
+        "accepted": false,
+        "hallucinated": false,
+        "decision": "reject",
+        "reviewMs": 0,
+        "url": "http://127.0.0.1:8000/portal/jihad-istimewa-pelepasan-jamaah-haji-2026",
+        "title": "JIHAD ISTIMEWA & PELEPASAN JAMA’AH HAJI 2026 - Pesantren Persis 27",
+        "screenshot": "shots/S-NEWS-07-step1.png",
+        "citedUnitsText": [],
+        "note": null,
+        "pattern": "exact",
+        "path": "http://127.0.0.1:8000/portal/gali-potensi-dan-ukhuwah-santri-rg-ug-pesantren-persis-27-situaksan-bandung-gelar-perlombaan-himam-2026",
+        "executionFailed": false,
+        "selfReferential": true,
+        "randomDraw": null,
+        "hint": null
+      }
+    ],
+    "stopReason": "rejected",
+    "checks": []
+  },
+  {
+    "id": "S-NEWS-09",
+    "done": true,
+    "verdict": "PASS",
+    "error": null,
+    "infraError": false,
+    "steps": 2,
+    "hallucinated": 0,
+    "seconds": 30.28,
+    "compiledPath": "/Users/macbookprom3pro/RAQA-private/run-repo/raqa/runs/revb-r3-R-A1N/compiled/S-NEWS-09.spec.js",
+    "gate": [
+      "auto",
+      "auto"
+    ],
+    "trace": [
+      {
+        "type": "expectAttribute",
+        "role": "link",
+        "name": "Jangan-Jangan Negeri Ini Terlalu Pintar, hingga Lupa Menjadi Benar",
+        "value": "http://127.0.0.1:8000/portal/jangan-jangan-negeri-ini-terlalu-pintar-hingga-lupa-menjadi-benar",
+        "attribute": "href",
+        "done": false,
+        "citedUnits": [
+          "127.0.0.1:8000/portal/jangan-jangan-negeri-ini-terlalu-pintar-hingga-lupa-menjadi-benar"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 0.925,
+          "c_orc": 1,
+          "c_t": 0.925
+        },
+        "gate": "auto",
+        "accepted": true,
+        "hallucinated": false,
+        "decision": null,
+        "reviewMs": null,
+        "url": "http://127.0.0.1:8000/portal/artikel",
+        "title": "Artikel Santri - Portal Pesantren PERSIS 27",
+        "screenshot": "shots/S-NEWS-09-step1.png",
+        "citedUnitsText": [],
+        "note": null,
+        "pattern": "exact",
+        "path": "link",
+        "executionFailed": false,
+        "selfReferential": false,
+        "randomDraw": null,
+        "hint": null
+      },
+      {
+        "type": "expectAttribute",
+        "role": "link",
+        "name": "Jangan-Jangan Negeri Ini Terlalu Pintar, hingga Lupa Menjadi Benar",
+        "value": "http://127.0.0.1:8000/portal/jangan-jangan-negeri-ini-terlalu-pintar-hingga-lupa-menjadi-benar",
+        "attribute": "href",
+        "done": false,
+        "citedUnits": [
+          "127.0.0.1:8000/portal/jangan-jangan-negeri-ini-terlalu-pintar-hingga-lupa-menjadi-benar"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 0.925,
+          "c_orc": 1,
+          "c_t": 0.925
+        },
+        "gate": "auto",
+        "accepted": true,
+        "hallucinated": false,
+        "decision": null,
+        "reviewMs": null,
+        "url": "http://127.0.0.1:8000/portal/artikel",
+        "title": "Artikel Santri - Portal Pesantren PERSIS 27",
+        "screenshot": "shots/S-NEWS-09-step2.png",
+        "citedUnitsText": [],
+        "note": "auto-done: pengulangan step identik",
+        "pattern": "exact",
+        "path": "link",
+        "executionFailed": false,
+        "selfReferential": false,
+        "randomDraw": null,
+        "hint": null
+      }
+    ],
+    "stopReason": "repeat",
+    "checks": []
+  },
+  {
+    "id": "S-AUTH-01",
+    "done": false,
+    "verdict": "INCOMPLETE",
+    "error": "ditolak reviewer pada langkah 1",
+    "infraError": false,
+    "steps": 1,
+    "hallucinated": 0,
+    "seconds": 5.492,
+    "compiledPath": null,
+    "gate": [
+      "reviewer"
+    ],
+    "trace": [
+      {
+        "type": "expectAttribute",
+        "role": "textbox",
+        "name": "Email atau Username",
+        "value": "placeholder",
+        "attribute": "placeholder",
+        "done": false,
+        "citedUnits": [
+          "main > textbox > placeholder"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 1,
+          "c_orc": 1,
+          "c_t": 0
+        },
+        "gate": "reviewer",
+        "accepted": false,
+        "hallucinated": false,
+        "decision": "reject",
+        "reviewMs": 0,
+        "url": "http://127.0.0.1:8000/login",
+        "title": "SIMASIS - Sistem Manajemen Pesantren Persis 27",
+        "screenshot": "shots/S-AUTH-01-step1.png",
+        "citedUnitsText": [],
+        "note": null,
+        "pattern": "placeholder",
+        "path": "main > textbox > placeholder",
+        "executionFailed": false,
+        "selfReferential": true,
+        "randomDraw": null,
+        "hint": null
+      }
+    ],
+    "stopReason": "rejected",
+    "checks": []
+  },
+  {
+    "id": "S-AUTH-02",
+    "done": true,
+    "verdict": "PASS",
+    "error": null,
+    "infraError": false,
+    "steps": 2,
+    "hallucinated": 0,
+    "seconds": 8.759,
+    "compiledPath": "/Users/macbookprom3pro/RAQA-private/run-repo/raqa/runs/revb-r3-R-A1N/compiled/S-AUTH-02.spec.js",
+    "gate": [
+      "auto",
+      "auto"
+    ],
+    "trace": [
+      {
+        "type": "expectAttribute",
+        "role": "textbox",
+        "name": "Email atau Username",
+        "value": "",
+        "attribute": "value",
+        "done": false,
+        "citedUnits": [
+          "main > textbox 'Email atau Username'"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 1,
+          "c_orc": 1,
+          "c_t": 1
+        },
+        "gate": "auto",
+        "accepted": true,
+        "hallucinated": false,
+        "decision": null,
+        "reviewMs": null,
+        "url": "http://127.0.0.1:8000/login",
+        "title": "SIMASIS - Sistem Manajemen Pesantren Persis 27",
+        "screenshot": "shots/S-AUTH-02-step1.png",
+        "citedUnitsText": [],
+        "note": null,
+        "pattern": "expectAttribute",
+        "path": "main > textbox 'Email atau Username'",
+        "executionFailed": false,
+        "selfReferential": false,
+        "randomDraw": null,
+        "hint": null
+      },
+      {
+        "type": "expectAttribute",
+        "role": "textbox",
+        "name": "Email atau Username",
+        "value": "",
+        "attribute": "value",
+        "done": false,
+        "citedUnits": [
+          "main > textbox 'Email atau Username'"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 1,
+          "c_orc": 1,
+          "c_t": 1
+        },
+        "gate": "auto",
+        "accepted": true,
+        "hallucinated": false,
+        "decision": null,
+        "reviewMs": null,
+        "url": "http://127.0.0.1:8000/login",
+        "title": "SIMASIS - Sistem Manajemen Pesantren Persis 27",
+        "screenshot": "shots/S-AUTH-02-step2.png",
+        "citedUnitsText": [],
+        "note": "auto-done: pengulangan step identik",
+        "pattern": "expectAttribute",
+        "path": "main > textbox 'Email atau Username'",
+        "executionFailed": false,
+        "selfReferential": false,
+        "randomDraw": null,
+        "hint": null
+      }
+    ],
+    "stopReason": "repeat",
+    "checks": []
+  },
+  {
+    "id": "S-AUTH-03",
+    "done": false,
+    "verdict": "FAIL",
+    "error": "eksekusi langkah 1: Atribut value=\"\" tidak memuat \"email@example.com\"",
+    "infraError": false,
+    "steps": 1,
+    "hallucinated": 0,
+    "seconds": 5.001,
+    "compiledPath": null,
+    "gate": [
+      "audit"
+    ],
+    "trace": [
+      {
+        "type": "expectAttribute",
+        "role": "textbox",
+        "name": "Email atau Username",
+        "value": "email@example.com",
+        "attribute": "value",
+        "done": false,
+        "citedUnits": [
+          "main > textbox 'Email atau Username'"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 1,
+          "c_orc": 1,
+          "c_t": 1
+        },
+        "gate": "audit",
+        "accepted": true,
+        "hallucinated": false,
+        "decision": "accept",
+        "reviewMs": 0,
+        "url": "http://127.0.0.1:8000/login",
+        "title": "SIMASIS - Sistem Manajemen Pesantren Persis 27",
+        "screenshot": "shots/S-AUTH-03-step1.png",
+        "citedUnitsText": [],
+        "note": null,
+        "pattern": "exact",
+        "path": "main > textbox 'Email atau Username'",
+        "executionFailed": true,
+        "selfReferential": false,
+        "randomDraw": null,
+        "hint": null
+      }
+    ],
+    "stopReason": "exec-fail",
+    "checks": []
+  },
+  {
+    "id": "S-AUTH-05",
+    "done": false,
+    "verdict": "INCOMPLETE",
+    "error": "ditolak reviewer pada langkah 1",
+    "infraError": false,
+    "steps": 1,
+    "hallucinated": 0,
+    "seconds": 5.766,
+    "compiledPath": null,
+    "gate": [
+      "reviewer"
+    ],
+    "trace": [
+      {
+        "type": "expectAttribute",
+        "role": "link",
+        "name": "Kembali ke Landing Page",
+        "value": "href",
+        "attribute": "href",
+        "done": false,
+        "citedUnits": [
+          "link: Kembali ke Landing Page"
+        ],
+        "scores": {
+          "c_act": 1,
+          "c_loc": 1,
+          "c_orc": 1,
+          "c_t": 0
+        },
+        "gate": "reviewer",
+        "accepted": false,
+        "hallucinated": false,
+        "decision": "reject",
+        "reviewMs": 0,
+        "url": "http://127.0.0.1:8000/login",
+        "title": "SIMASIS - Sistem Manajemen Pesantren Persis 27",
+        "screenshot": "shots/S-AUTH-05-step1.png",
+        "citedUnitsText": [],
+        "note": null,
+        "pattern": "exact",
+        "path": "http://127.0.0.1:8000",
+        "executionFailed": false,
+        "selfReferential": true,
+        "randomDraw": null,
+        "hint": null
+      }
+    ],
+    "stopReason": "rejected",
+    "checks": []
+  }
+]
