@@ -115,7 +115,7 @@
   ],
   "signals": {
    "steps": 340,
-   "self_referential": 133,
+   "self_referential": 136,
    "auto_accepted": 155,
    "c_act_values": [
     0,
@@ -154,12 +154,12 @@
    },
    "self-referential rule only": {
     "n": 59,
-    "tp": 30,
-    "fn": 5,
+    "tp": 31,
+    "fn": 4,
     "fp": 0,
     "tn": 24,
-    "kappa": 0.83,
-    "auto_err": "5/29"
+    "kappa": 0.863,
+    "auto_err": "4/28"
    }
   }
  },

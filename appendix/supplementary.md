@@ -35,7 +35,7 @@ The gate components are defined in Section II.B of the article. No component mea
 | Raters used | 3 | Four people returned six rating files (Section II.C) |
 | Robustness episodes (not pre-registered) | 510 | 5 extra runs × 6 configurations × 17 scenarios; 16 excluded as infrastructure errors, leaving 494 assessable |
 
-The baseline tests (101) belong to RQ1 only; the 25 seeded faults were used for the baseline suite and, in the revision experiment, for the agent (Section S16). Occurrence counts (133 step occurrences, 46 self-referential occurrences) describe the logs and are not independent observations.
+The baseline tests (101) belong to RQ1 only; the 25 seeded faults were used for the baseline suite and, in the revision experiment, for the agent (Section S16). Occurrence counts (133 step occurrences, 51 self-referential occurrences, of which 47 outside A1) describe the logs and are not independent observations.
 
 ## S3. Baseline suite (RQ1)
 
@@ -95,7 +95,7 @@ The raters received their files individually, were not paid, and had not seen th
 - If the one audited step in A0 is counted as an escalation, κ is 0.811 instead of 0.905.
 - If 11 of the 21 A0 steps were picked at random, the chance of catching all 10 rejected steps would be 3.1 × 10⁻⁵. This is a conditional calculation; a random gate was run in the loop in the revision experiment (Section S16).
 - A bootstrap over scenarios gives a 95% interval of [0.474, 0.961] for the κ of the full gate and [−0.243, 0.047] for the three signals on the 57 unique steps.
-- On the 57 unique steps, the locator score took four values. On the 28 steps that the self-referential rule did not catch, 23 of which the majority accepted, the AUROC was 0.304 for the locator score and 0.443 for the three signals combined.
+- On the 57 unique steps, the locator score took four values. On the 27 steps that the self-referential rule did not catch, 23 of which the majority accepted, the AUROC was 0.304 for the locator score and for the three signals combined.
 - Threshold: on A0, every τ above 0.3 and up to 0.925 gives the same decisions as τ = 0.8, and κ stayed between 0.717 and 1.0 for all thresholds with zero auto-acceptance error. On the 57 unique steps, lowering τ to any value above 0 only auto-accepts more steps that the raters accepted.
 - Of the four unique steps accepted by the gate but not by the raters, three correctly checked the admission link in a smoke scenario whose criteria are about the page title and heading, and one checked that the password field contains the word "clear" when the criterion says the field should be cleared.
 - In the 8B runs, the gate accepted the steps that checked only the login heading on S-AUTH-03, and the repeated-step rule ended the scenario.
@@ -106,19 +106,19 @@ The raters received their files individually, were not paid, and had not seen th
 
 | Reference rule | Steps (n) | κ, full gate | Auto-acceptance error | κ, rule only | κ, three signals | Self-ref. steps accepted |
 |---|---|---|---|---|---|---|
-| Absolute majority (main) | 57 | 0.747 | 4/24 | 0.824 | −0.059 | 0/29 |
+| Absolute majority (main) | 57 | 0.747 | 4/24 | 0.858 | −0.059 | 0/30 |
 | Unanimous | 37 | 0.754 | 3/13 | 0.820 | −0.032 | 0/23 |
-| Raters 1 and 2 agree | 54 | 0.733 | 4/23 | 0.815 | −0.062 | 0/27 |
-| Rater 1 only | 61 | 0.600 | 4/24 | 0.804 | −0.178 | 1/29 |
-| Rater 2 only | 61 | 0.689 | 5/24 | 0.644 | 0.022 | 1/29 |
-| Rater 3 only | 61 | 0.473 | 13/24 | 0.363 | 0.035 | 0/29 |
-| Majority of accept vs not | 61 | 0.758 | 4/24 | 0.708 | 0.022 | 0/29 |
-| Unanimous accept | 61 | 0.431 | 14/24 | 0.332 | 0.028 | 0/29 |
-| Any rater accepts | 61 | 0.569 | 4/24 | 0.771 | −0.172 | 2/29 |
+| Raters 1 and 2 agree | 54 | 0.733 | 4/23 | 0.851 | −0.062 | 0/28 |
+| Rater 1 only | 61 | 0.600 | 4/24 | 0.836 | −0.178 | 1/30 |
+| Rater 2 only | 61 | 0.689 | 5/24 | 0.673 | 0.022 | 1/30 |
+| Rater 3 only | 61 | 0.473 | 13/24 | 0.383 | 0.035 | 0/30 |
+| Majority of accept vs not | 61 | 0.758 | 4/24 | 0.739 | 0.022 | 0/30 |
+| Unanimous accept | 61 | 0.431 | 14/24 | 0.351 | 0.028 | 0/30 |
+| Any rater accepts | 61 | 0.569 | 4/24 | 0.803 | −0.172 | 2/30 |
 
 The first six rules drop steps without a reference; the last three keep all 61 unique steps of the five retrieval configurations. Auto-acceptance error: steps accepted by the gate but not by the reference. Self-ref.: self-referential steps accepted by the reference. Source: `reanalysis/audit_nov2026.py`.
 
-The full gate's κ was lowest whenever the reference relied on rater 3, who accepted the fewest steps. Each rater accepted at most 1 of the 29 unique self-referential steps. The correct-oracle endpoint moved by at most two scenarios: A0, A3, and A6 had 4 or 5 reviewer-supported scenarios, A2 3 or 4, and A7 between 4 and 6. Computing reviewer-supported success from the criteria-coverage judgement alone did not change any configuration's result.
+The full gate's κ was lowest whenever the reference relied on rater 3, who accepted the fewest steps. Each rater accepted at most 1 of the 30 unique self-referential steps. The correct-oracle endpoint moved by at most two scenarios: A0, A3, and A6 had 4 or 5 reviewer-supported scenarios, A2 3 or 4, and A7 between 4 and 6. Computing reviewer-supported success from the criteria-coverage judgement alone did not change any configuration's result.
 
 ## S9. Closest related work
 
@@ -232,7 +232,7 @@ With Qwen3 4B, run 1 is the main analysis and runs 2 and 3 are robustness runs; 
 | escalated by the locator score | A2 | S-NEWS-01 | `click link "2" value='http://127.0.0.1:8000/portal/berita?page=2'` | 0.3 | 0.3 | accept |
 | escalated by the locator score | A0 | S-NEWS-01 | `expectAttribute link "2" href='http://127.0.0.1:8000/portal/berita?page=2'` | 0.3 | 0.3 | accept |
 
-Group sizes: auto-accepted, raters accepted: 20; auto-accepted, raters did not accept (incorrect acceptance): 4; escalated by the self-referential rule, raters did not accept: 29; escalated by the locator score: 3. At most four examples per group are shown.
+Group sizes: auto-accepted, raters accepted: 20; auto-accepted, raters did not accept (incorrect acceptance): 4; escalated by the self-referential rule, raters did not accept: 30; escalated by the locator score: 3. At most four examples per group are shown.
 
 ## S15. Agreement among the original raters
 

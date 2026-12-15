@@ -67,11 +67,18 @@ for lab in key["labels"]:
     for s in json.load(open(f"{RUNS}/{lab}/results.json")):
         for k, t in enumerate(s["trace"], 1):
             traces[(lab, s["id"], k)] = t
+# Self-referential check, as in raqa/src/agent.js (score()): an attribute check whose expected value is the attribute name.
+# The earlier version inferred it from the logged scores (c_t = 0 with all three scores positive), which missed a step whose
+# action score was 0 (L067, A2). The step type, attribute and value are in every logged trace, so the rule is applied directly.
+def is_selfref(t):
+    return (t.get("type") == "expectAttribute" and bool(t.get("attribute")) and bool(t.get("value"))
+            and str(t["value"]).strip().lower() == str(t["attribute"]).strip().lower())
+
 occ = []
 for it in key["steps"]:
     for o in it["occurrences"]:
         t = traces[(o["label"], it["scenarioId"], o["stepIndex"])]; sc = t["scores"]
-        selfref = sc["c_t"] == 0 and min(sc["c_act"], sc["c_loc"], sc["c_orc"]) > 0
+        selfref = is_selfref(t)
         occ.append(dict(item=it["itemId"], cfg=o["configId"], scen=it["scenarioId"], c_act=sc["c_act"], c_loc=sc["c_loc"],
                         c_orc=sc["c_orc"], c_t=sc["c_t"], selfref=selfref))
 by_item = collections.defaultdict(list)

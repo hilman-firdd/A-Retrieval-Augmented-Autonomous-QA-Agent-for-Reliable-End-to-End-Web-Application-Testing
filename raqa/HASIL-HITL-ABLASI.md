@@ -25,7 +25,7 @@ Sumber angka:
 | Apakah gate tahu kapan harus bertanya ke manusia? | Ya, tetapi bukan karena skor keyakinan. A0: κ = 0,905 (21 langkah). 57 langkah unik dari lima konfigurasi ber-retrieval: κ = 0,747, dan 4 dari 24 langkah yang lolos otomatis tidak diterima penilai. Kesepakatan ini berasal dari aturan self-referential; tiga sinyal tanpa aturan itu: κ = 0,009 (A0) dan −0,059 (57 langkah unik) | Kuat untuk "sinyal keyakinan tidak berkontribusi"; n kecil |
 | Apakah retrieval diperlukan? | **Tidak bisa disimpulkan dari studi ini.** Tanpa retrieval, setiap langkah bernilai 0 dan ditolak stub, jadi A1 tidak mungkin menyelesaikan skenario (0% di semua pengulangan, 4B dan 8B, juga karena desain ini). A0 vs A1 membandingkan dua kebijakan utuh, bukan efek retrieval saja. Kualitas langkah A0 dan A1 mirip (11/21 vs 7/15 langkah diterima) | Lemah |
 | Apakah hasil stabil bila run diulang? | Pada tingkat skenario cukup stabil (12–17 skenario per konfigurasi bernasib sama di ketiga pengulangan), tetapi urutan langkah tidak selalu sama walaupun temperature 0. Pada 4B, kesepakatan gate di tiga pengulangan sama polanya: 59 langkah unik berlabel, κ gate penuh 0,756, tanpa aturan self-referential −0,057 | Sedang; eksploratif, tidak dipra-registrasi |
-| Apakah temuan gate bertahan pada model lebih besar? | Polanya bergeser. Qwen3 8B tidak pernah memicu aturan self-referential (0 dari 454 langkah; 4B 133 dari 340), c_act dan c_orc tetap hampir konstan, dan gate meloloskan 381 dari 454 langkah (4B 155 dari 340). Pada 9 dari 15 run ber-retrieval, 8B menyatakan skenario cacat S-AUTH-03 **lulus** | Kuat untuk ukuran objektif; langkah 8B belum dinilai manusia |
+| Apakah temuan gate bertahan pada model lebih besar? | Polanya bergeser. Qwen3 8B tidak pernah memicu aturan self-referential (0 dari 454 langkah; 4B 136 dari 340), c_act dan c_orc tetap hampir konstan, dan gate meloloskan 381 dari 454 langkah (4B 155 dari 340). Pada 9 dari 15 run ber-retrieval, 8B menyatakan skenario cacat S-AUTH-03 **lulus** | Kuat untuk ukuran objektif; langkah 8B belum dinilai manusia |
 | Apakah keluaran agen andal? | Belum. 33,3–45,8% langkah dinilai tidak relevan atau tautologis | Sedang (kesepakatan penilai moderat) |
 | Komponen retrieval mana yang paling berkontribusi? | Tidak terbedakan. Tidak ada beda yang tetap signifikan setelah koreksi Holm | Daya uji rendah (n = 17) |
 | Apakah agen menemukan cacat nyata? | Tidak. Tidak ada konfigurasi yang menemukan cacat S-AUTH-03 dengan oracle yang benar; suite buatan tangan menemukannya. Pada 8B cacat ini malah tertutupi (lihat atas) | Hanya 1 cacat di 17 skenario |
@@ -108,7 +108,7 @@ lolos-otomatis 0/10 (Clopper–Pearson 0–30,8%). Bila langkah yang terkena und
 | Varian gate | κ | Recall eskalasi | Galat lolos-otomatis [CP 95%] | Cakupan |
 |---|---|---|---|---|
 | Gate penuh (sesuai kode) | 0,747 [bootstrap skenario 0,474; 0,961] | 30/34 | 4/24 = 16,7% [4,7; 37,4] | 42,1% |
-| Aturan self-referential saja | 0,824 | 29/34 | 5/28 = 17,9% [6,1; 36,9] | 49,1% |
+| Aturan self-referential saja | 0,858 | 30/34 | 4/27 = 14,8% [4,2; 33,7] | 47,4% |
 | min(c_act, c_loc, c_orc) tanpa aturan | −0,059 [−0,243; 0,047] | 2/34 | 32/52 = 61,5% [47,0; 74,7] | 91,2% |
 | c_loc saja | −0,083 | 1/34 | 33/53 = 62,3% [47,9; 75,2] | 93,0% |
 | c_act saja | 0,024 | 1/34 | 33/56 = 58,9% [45,0; 71,9] | 98,2% |
@@ -121,7 +121,7 @@ Peluang gate acak dengan anggaran sama menangkap ≥ 30 dari 34 langkah yang tid
   Akibatnya c_t hanya punya enam nilai berbeda.
 - Di A0, 12 eskalasi: 10 karena aturan self-referential (semuanya tidak diterima penilai), 2 karena c_loc (satu diterima,
   satu tanpa mayoritas).
-- Di luar A1, aturan self-referential aktif pada 46 kemunculan, semuanya `expectAttribute`, semuanya ditolak mayoritas.
+- Di luar A1, aturan self-referential aktif pada 47 kemunculan, semuanya `expectAttribute`; tidak satu pun diterima mayoritas (42 ditolak, 5 diminta diedit). Dari 30 langkah unik, 25 ditolak dan 5 diminta diedit.
 - Empat langkah unik yang lolos gate tetapi tidak diterima penilai: tiga mengecek tautan pendaftaran di skenario smoke
   yang kriterianya tentang judul dan heading halaman, satu mengecek field password berisi "clear". Masalahnya relevansi;
   tidak ada sinyal gate yang membandingkan langkah dengan kriteria penerimaan.
@@ -193,8 +193,8 @@ Ini keberhasilan **otomatis** (dengan stub), bukan terverifikasi manusia.
   tombol Masuk), bukan karena pesan error yang hilang.
 - **Gate 4B lintas pengulangan, unit langkah unik** (sama dengan Tabel IV naskah): 84 langkah unik, 63 identik dengan
   item yang sudah dinilai, 59 punya mayoritas, 21 belum pernah dinilai. Gate penuh κ = 0,756 (galat lolos-otomatis 4/25);
-  tiga sinyal tanpa aturan κ = −0,057 (33/54); aturan self-referential saja κ = 0,830 (5/29). Versi gabungan kemunculan
-  di `analysis-repeats.md` (294 kemunculan; κ 0,823 / 0,016 / 0,890) menghitung langkah yang sama berkali-kali.
+  tiga sinyal tanpa aturan κ = −0,057 (33/54); aturan self-referential saja κ = 0,863 (4/28). Versi gabungan kemunculan
+  di `analysis-repeats.md` (294 kemunculan; κ 0,823 / 0,016 / 0,911) menghitung langkah yang sama berkali-kali.
 - **8B belum dinilai manusia.** Tidak satu pun dari 107 langkah unik 8B identik dengan langkah yang sudah dinilai,
   sehingga κ gate dan keberhasilan terverifikasi untuk 8B belum ada.
 - Waktu: 8B kira-kira dua kali lebih lambat (A0 15,7–17,5 menit per 17 skenario; 4B 8,6–12,8 menit).
@@ -232,6 +232,7 @@ Satu penilai ikut H1 dan H0.
 
 | Item | Status |
 |---|---|
+| Penandaan aturan self-referential (koreksi) | 15 Desember 2026, post hoc, atas izin penulis: skrip analisis (`gate_irr_reanalysis.py`, `audit_nov2026.py`, `repeats_unique.py`, `analyze-hitl.js`, `analyze-repeats.js`) semula menyimpulkan penanda aturan dari skor yang tercatat (c_t = 0 dengan ketiga skor positif). Cara itu melewatkan satu langkah A2 (L067, `placeholder='placeholder'`, c_act = 0). Penanda kini diterapkan pada isi langkah, sama dengan `agent.js` (`score()`). Akibatnya: aturan saja pada 57 langkah unik κ 0,824 → 0,858 (29/34 → 30/34; 5/28 → 4/27); 30 langkah unik self-referential (semula 29); 47 kemunculan di luar A1 (semula 46); 4B 136 dari 340 langkah (semula 133); AUROC tiga sinyal pada langkah di luar aturan 0,443 → 0,304 (28 → 27 langkah). Gate penuh, tiga sinyal tanpa aturan, A0, dan semua hasil run revisi tidak berubah. |
 | Endpoint correct-oracle | Post hoc; dipakai sebagai endpoint utama, endpoint pra-registrasi tetap dilaporkan |
 | Kolom "semua kriteria tercakup" | Post hoc |
 | Analisis gate per sinyal dan per aturan | Post hoc; ditambahkan setelah terlihat bahwa satu skor tidak pernah berubah |

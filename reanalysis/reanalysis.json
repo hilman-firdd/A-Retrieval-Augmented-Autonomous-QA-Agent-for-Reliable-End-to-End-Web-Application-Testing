@@ -150,7 +150,7 @@
     0.3,
     1
    ],
-   "selfref_n": 0,
+   "selfref_n": 4,
    "n": 16,
    "gate_counts": {
     "reviewer": 15,
@@ -171,7 +171,7 @@
     0.925,
     1
    ],
-   "selfref_n": 9,
+   "selfref_n": 10,
    "n": 24,
    "gate_counts": {
     "reviewer": 12,
@@ -638,59 +638,59 @@
    },
    "self-ref rule only": {
     "n": 112,
-    "tp": 46,
-    "fn": 7,
+    "tp": 47,
+    "fn": 6,
     "fp": 0,
     "tn": 59,
-    "kappa": 0.874,
-    "coverage": 0.589,
-    "esc_recall": 0.868,
+    "kappa": 0.892,
+    "coverage": 0.58,
+    "esc_recall": 0.887,
     "esc_recall_wilson": [
-     0.752,
-     0.935
+     0.774,
+     0.947
     ],
     "esc_recall_cp": [
-     0.747,
-     0.945
+     0.77,
+     0.957
     ],
-    "auto_err": 0.106,
+    "auto_err": 0.092,
     "auto_err_wilson": [
-     0.052,
-     0.203
+     0.043,
+     0.187
     ],
     "auto_err_cp": [
-     0.044,
-     0.206
+     0.035,
+     0.19
     ],
     "esc_precision": 1.0
    },
    "self-ref rule + c_loc": {
     "n": 112,
-    "tp": 46,
-    "fn": 7,
+    "tp": 47,
+    "fn": 6,
     "fp": 6,
     "tn": 53,
-    "kappa": 0.767,
-    "coverage": 0.536,
-    "esc_recall": 0.868,
+    "kappa": 0.785,
+    "coverage": 0.527,
+    "esc_recall": 0.887,
     "esc_recall_wilson": [
-     0.752,
-     0.935
+     0.774,
+     0.947
     ],
     "esc_recall_cp": [
-     0.747,
-     0.945
+     0.77,
+     0.957
     ],
-    "auto_err": 0.117,
+    "auto_err": 0.102,
     "auto_err_wilson": [
-     0.058,
-     0.222
+     0.047,
+     0.205
     ],
     "auto_err_cp": [
-     0.048,
-     0.226
+     0.038,
+     0.208
     ],
-    "esc_precision": 0.885
+    "esc_precision": 0.887
    },
    "accept all": {
     "n": 112,
@@ -1039,11 +1039,9 @@
    }
   },
   "pooled A0,A2,A3,A6,A7 (occurrences)": {
-   "c_act": {
-    "not-accept": 1
-   },
+   "c_act": {},
    "self-ref": {
-    "not-accept": 46
+    "not-accept": 47
    },
    "c_loc": {
     "no-majority": 5,
@@ -1068,6 +1066,6 @@
   }
  },
  "selfref_types": {
-  "expectAttribute": 46
+  "expectAttribute": 51
  }
 }

@@ -45,6 +45,13 @@ variants on the 57 unique steps). The reliability of the human labels moved to s
 S11 are new: scenario selection, run-to-run variation, example steps, rater agreement, and the revision reruns. All
 commands below were re-run on 15 December 2026 and every number was unchanged.
 
+Correction of 15 December 2026 (tag `juita-revision-3`). The self-referential rule is now identified from the content of
+each logged step (an attribute check whose expected value is the attribute name), as in `raqa/src/agent.js`, in
+`gate_irr_reanalysis.py`, `audit_nov2026.py`, `repeats_unique.py`, `analyze-hitl.js`, and `analyze-repeats.js`. Earlier
+versions inferred it from the logged scores and missed one A2 step (L067). Rule-only on the 57 unique steps is now
+kappa 0.858 (30/34; 4/27), and 4B has 136 of 340 self-referential steps. All other numbers are unchanged; the list is in
+`manuscript-claims-verification.md` and `raqa/HASIL-HITL-ABLASI.md` section 5.
+
 | Manuscript item | Command | Output to compare |
 |---|---|---|
 | Table I | `results/metrics/baseline/summary.json`, `results/metrics/baseline-local/summary.json` (produced by `scripts/compute-metrics.js` from the run reports) | 12 and 1 flaky tests |
@@ -61,6 +68,7 @@ commands below were re-run on 15 December 2026 and every number was unchanged.
 | Revision of December 2026: included and excluded scenarios with reasons (reviewer #3) | `python3 -I reanalysis/scenario_selection.py` | `appendix/scenario_selection.csv` (17 included, 14 excluded) |
 | Revision of December 2026 (pre-registered in `raqa/PRAREG-REVISI-DES2026.md`): live gate arms, stop rules, A1′, agent on seeded faults, new independent ratings and adjudication | `node raqa/scripts/verify-revision-wiring.js`, then the commands in `raqa/RUNBOOK-REVISI-DES2026.md`, then `python3 -I reanalysis/revision_runs_analysis.py` | `reanalysis/revision_runs_analysis.json`; with `--substitute revb` (supplementary reruns, not pre-registered) `revision_runs_analysis_revb.json`. Two raters only, see `raqa/HASIL-HITL-ABLASI.md` section 5 |
 | Revised manuscript (December 2026): Fig. 1 and Fig. 2 | `python3 reanalysis/make_fig_revision.py` (needs matplotlib) | `reanalysis/fig1_steps_v2.png`, `reanalysis/fig2_gate_v3.png` |
+| Submitted manuscript, Fig. 2 (three gate variants and threshold sweep) | `python3 reanalysis/make_fig2_manuscript.py` (needs matplotlib) | `reanalysis/fig2_manuscript.png` |
 | Revised manuscript (December 2026): supplementary Tables S7 to S11 | `python3 -I reanalysis/make_supplementary_tables.py` | sections S12 to S16 of `appendix/supplementary.md` |
 
 The original analysis script (`raqa/scripts/analyze-hitl.js`) was re-run on 26 October 2026. All numbers in

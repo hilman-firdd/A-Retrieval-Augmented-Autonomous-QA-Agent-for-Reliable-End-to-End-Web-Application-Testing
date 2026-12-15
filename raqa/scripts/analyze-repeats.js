@@ -102,7 +102,7 @@ for (const g of groups) {
   const ret = allSteps.filter((x) => x.retrieval);
   const comp = ret.map((x) => {
     const s = x.t.scores; const base = Math.min(s.c_act, s.c_loc, s.c_orc);
-    return { ...x, s, base, selfRef: s.c_t === 0 && base > 0, attr: x.t.type === 'expectAttribute' };
+    return { ...x, s, base, selfRef: x.t.type === 'expectAttribute' && !!x.t.attribute && !!x.t.value && String(x.t.value).trim().toLowerCase() === String(x.t.attribute).trim().toLowerCase(), attr: x.t.type === 'expectAttribute' };
   });
   const share = (f) => (comp.length ? comp.filter(f).length / comp.length : null);
   G.signals = {

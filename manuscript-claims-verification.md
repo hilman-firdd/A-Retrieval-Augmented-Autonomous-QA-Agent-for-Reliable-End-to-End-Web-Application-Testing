@@ -72,12 +72,12 @@ python3 -I reanalysis/repeats_unique.py . reanalysis/repeats_unique.json   # uji
 | Peluang acak 3,1 × 10⁻⁵ (A0) | 3,12 × 10⁻⁵ | `reanalysis.json` → `random_budget_matched` | ✅ |
 | c_orc = 1 pada 133 kemunculan; c_act = 1 kecuali satu langkah A2; 6 nilai c_t | sesuai | `reanalysis.json` → `signal_variation`, `distinct_c_t` | ✅ |
 | A0: 10 eskalasi dari aturan self-ref (semua ditolak), 2 dari c_loc | sesuai | `reanalysis.json` → `cause_vs_human.A0` | ✅ |
-| Aturan aktif 46 kali di luar A1, semua `expectAttribute`, semua ditolak | 46 | `reanalysis.json` → `selfref_types`, `cause_vs_human` | ✅ |
+| Aturan aktif 47 kali di luar A1, semua `expectAttribute`, tidak ada yang diterima mayoritas (42 ditolak, 5 diedit) | 47 | `reanalysis.json` → `selfref_types`, `cause_vs_human` | ✅ |
 | Tabel IV (semua baris) dan CI bootstrap [0,474; 0,961] dan [−0,243; 0,047] | sesuai | `reanalysis/table_iv_unique.json` | ✅ |
 | Peluang acak 1,1 × 10⁻⁸ (57 langkah unik) | 1,11 × 10⁻⁸ | `table_iv_unique.json` → `random_budget_matched` | ✅ |
 | Ambang: A0 sama untuk τ di (0,3; 0,925], κ 0,717–1,0; 57 langkah unik sama untuk τ di (0,7; 0,925], τ lebih rendah hanya meloloskan langkah yang diterima | sesuai | `reanalysis.json` → `tau_sweep.A0`; `table_iv_unique.json` → `tau_sweep` | ✅ (kalimat diperbaiki 27 Okt; versi 26 Okt belum membatasi ke A0) |
 | Uji ketahanan 4B: 12–17 skenario per konfigurasi bernasib sama di tiga run; 59 langkah unik berlabel, κ gate penuh 0,756, tiga sinyal tanpa aturan −0,057 | sesuai | `raqa/review/analysis-repeats.md`; `reanalysis/repeats_unique.json` → `qwen3:4b.gate_unique_labelled` | ✅ |
-| 8B: keberhasilan otomatis 56–80% (4B 24–40%) pada konfigurasi ber-retrieval; aturan self-ref 0 dari 454 langkah (4B 133 dari 340); gate meloloskan 84% | sesuai | `analysis-repeats.md`; `repeats_unique.json` → `signals`, `success` | ✅ |
+| 8B: keberhasilan otomatis 56–80% (4B 24–40%) pada konfigurasi ber-retrieval; aturan self-ref 0 dari 454 langkah (4B 136 dari 340); gate meloloskan 84% | sesuai | `analysis-repeats.md`; `repeats_unique.json` → `signals`, `success` | ✅ |
 | 8B menyatakan S-AUTH-03 lulus di 9 dari 15 run ber-retrieval, hanya dengan mengecek heading login; gate meloloskan dan aturan pengulangan menghentikan skenario | 9/15 | `repeats_unique.json` → `s_auth_03`; `raqa/runs/abl8b-r1-A0/results.json` | ✅ |
 | Langkah 8B belum dinilai manusia | 0 dari 107 langkah unik sudah berlabel | `repeats_unique.json` → `qwen3:8b.unique_steps` | ✅ |
 | Tabel V; Fleiss 0,479; κ berpasangan 0,754 / 0,380 / 0,355; R3 menerima 12 vs 34 dan 26; 5 langkah tanpa mayoritas | sesuai | `reanalysis.json` → `irr` | ✅ |
@@ -129,3 +129,22 @@ Singkatan sumber: **RRA** = `reanalysis/revision_runs_analysis.json`; **RRA-b** 
 
 Yang tidak dapat diverifikasi dari repo: pernyataan etika dan persetujuan penilai (keterangan penulis), alasan pemilihan
 τ = 0,8 (tidak tercatat), dan similarity naskah.
+
+### Koreksi penandaan aturan self-referential (15 Desember 2026, atas izin penulis)
+
+Skrip analisis semula menyimpulkan penanda aturan dari skor tercatat (c_t = 0 dengan ketiga skor positif) dan
+melewatkan satu langkah A2 (L067, `placeholder='placeholder'`, c_act = 0). Kini penanda diterapkan pada isi langkah,
+sama dengan `raqa/src/agent.js`. Semua perintah REPLICATION.md dijalankan ulang; hanya angka di bawah ini yang berubah.
+Tabel I, Tabel II, gate penuh, tiga sinyal tanpa aturan, A0, dan seluruh hasil run revisi sama seperti sebelumnya.
+
+| Klaim | Sebelum | Sesudah | Sumber |
+|---|---|---|---|
+| Aturan saja, 57 langkah unik: κ; recall eskalasi; galat lolos-otomatis [CP 95%]; cakupan | 0,824; 29/34; 5/28 = 17,9% [6,1; 36,9]; 49,1% | 0,858; 30/34; 4/27 = 14,8% [4,2; 33,7]; 47,4% | `table_iv_unique.json` |
+| Langkah unik self-referential; ditolak / diminta edit | 29; 25 / 4 | 30; 25 / 5 | `audit_nov2026.json` → `n_unique_selfref`; `reanalysis.json` |
+| Kemunculan di luar A1 | 46 | 47 | `reanalysis.json` → `cause_vs_human` |
+| 4B: langkah self-referential dari 340 | 133 | 136 | `repeats_unique.json` → `signals` |
+| AUROC tiga sinyal pada langkah di luar aturan | 0,443 (28 langkah) | 0,304 (27 langkah) | `audit_nov2026.json` → `signals_unique57_without_selfref_steps` |
+| Aturan + c_loc pada 57 langkah unik: κ | 0,712 | 0,747 (sama dengan gate penuh) | `fig_data.json` |
+| Kelompok contoh "dieskalasi oleh aturan, tidak diterima" | 29 | 30 | `revision_dec2026.json` → `R16_group_sizes` |
+| Aturan saja pada 4B, 59 langkah berlabel: κ; galat | 0,830; 5/29 | 0,863; 4/28 | `repeats_unique.json` |
+| Aturan saja, gabungan kemunculan (112): κ | 0,874 | 0,892 | `raqa/review/analysis.md` (Tabel H3-K) |

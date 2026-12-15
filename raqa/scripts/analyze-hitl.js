@@ -167,14 +167,19 @@ function main() {
     const sum = JSON.parse(fs.readFileSync(path.join(args.runsDir, label, 'summary.json'), 'utf8'));
     cfgMeta[label.slice(key.prefix.length + 1)] = { retrieval: sum.retrieval, tau: sum.tau };
     for (const r of JSON.parse(fs.readFileSync(path.join(args.runsDir, label, 'results.json'), 'utf8'))) {
-      r.trace.forEach((t, i) => traceOf.set(`${label}|${r.id}|${i + 1}`, t.scores));
+      r.trace.forEach((t, i) => traceOf.set(`${label}|${r.id}|${i + 1}`, t));
     }
   }
   const tau = cfgMeta[args.gateConfig]?.tau ?? 0.8;
   const scored = occ.filter((x) => x.decision !== null).map((x) => {
-    const s = traceOf.get(`${x.label}|${x.scenarioId}|${x.stepIndex}`);
+    const t = traceOf.get(`${x.label}|${x.scenarioId}|${x.stepIndex}`);
+    const s = t.scores;
     const base = Math.min(s.c_act, s.c_loc, s.c_orc);
-    return { ...x, ...s, base, selfRef: s.c_t === 0 && base > 0, ok: x.decision === 0 };
+    // Aturan diterapkan pada isi langkah, seperti agent.js (score()). Versi sebelumnya menyimpulkannya dari skor
+    // (c_t = 0 dengan ketiga skor positif) sehingga melewatkan satu langkah A2 (L067) yang c_act-nya 0.
+    const selfRef = t.type === 'expectAttribute' && !!t.attribute && !!t.value
+      && String(t.value).trim().toLowerCase() === String(t.attribute).trim().toLowerCase();
+    return { ...x, ...s, base, selfRef, ok: x.decision === 0 };
   });
   const variants = [
     ['Gate penuh (skor, tanpa audit acak)', (x) => x.c_t],

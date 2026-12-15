@@ -15,17 +15,17 @@
   ]
  },
  "self-ref rule only": {
-  "kappa": 0.824,
-  "esc_recall": "29/34",
-  "auto_err": "5/28",
-  "auto_err_pct": 17.9,
+  "kappa": 0.858,
+  "esc_recall": "30/34",
+  "auto_err": "4/27",
+  "auto_err_pct": 14.8,
   "auto_err_cp_pct": [
-   6.1,
-   36.9
+   4.2,
+   33.7
   ],
-  "coverage_pct": 49.1,
+  "coverage_pct": 47.4,
   "kappa_cluster_ci": [
-   0.604,
+   0.638,
    1.0
   ]
  },

@@ -94,6 +94,13 @@ irr["criterion_coverage"] = {"alpha": round(krippendorff.alpha(reliability_data=
                              "alpha_ci": [round(x, 3) for x in boot_alpha(Cov, "nominal")], "n": int(Cov.shape[1])}
 OUT["irr"] = irr
 
+# Self-referential check, as in raqa/src/agent.js (score()): an attribute check whose expected value is the attribute name.
+# The earlier version inferred it from the logged scores (c_t = 0 with all three scores positive), which missed a step whose
+# action score was 0 (L067, A2). The step type, attribute and value are in every logged trace, so the rule is applied directly.
+def is_selfref(t):
+    return (t.get("type") == "expectAttribute" and bool(t.get("attribute")) and bool(t.get("value"))
+            and str(t["value"]).strip().lower() == str(t["attribute"]).strip().lower())
+
 # ---------- per-occurrence join with run traces (component scores) ----------
 traces = {}
 for lab in key["labels"]:
@@ -107,7 +114,7 @@ for it in key["steps"]:
     for o in it["occurrences"]:
         t = traces[(o["label"], it["scenarioId"], o["stepIndex"])]
         sc = t["scores"]
-        selfref = (sc["c_t"] == 0 and min(sc["c_act"], sc["c_loc"], sc["c_orc"]) > 0)
+        selfref = is_selfref(t)
         occ.append(dict(item=it["itemId"], cfg=o["configId"], scen=it["scenarioId"], step=o["stepIndex"], gate=t["gate"],
                         c_act=sc["c_act"], c_loc=sc["c_loc"], c_orc=sc["c_orc"], c_t=sc["c_t"], selfref=selfref,
                         type=t["type"], majority=md, human_ok=None if md is None else int(md == 0)))
@@ -191,6 +198,9 @@ OUT["risk_coverage"] = {s: risk_cov(rows) for s, rows in sets.items()}
 
 # escalation cause breakdown (A0 and pooled) vs human outcome
 def cause(o):
+    # A1 fixes c_act at 0 by design (policy ablation), so its steps keep "c_act"; elsewhere a self-referential check is
+    # attributed to the rule even if its action score is also low (L067, A2).
+    if o["selfref"] and o["cfg"] != "A1": return "self-ref"
     if o["c_act"] < TAU: return "c_act"
     if o["selfref"]: return "self-ref"
     if o["c_loc"] < TAU: return "c_loc"

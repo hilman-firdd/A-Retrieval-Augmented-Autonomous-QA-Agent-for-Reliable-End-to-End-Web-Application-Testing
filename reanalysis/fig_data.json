@@ -390,59 +390,59 @@
   },
   "self-ref rule only": {
    "n": 57,
-   "tp": 29,
-   "fn": 5,
+   "tp": 30,
+   "fn": 4,
    "fp": 0,
    "tn": 23,
-   "kappa": 0.824,
-   "coverage": 0.491,
-   "esc_recall": 0.853,
+   "kappa": 0.858,
+   "coverage": 0.474,
+   "esc_recall": 0.882,
    "esc_recall_wilson": [
-    0.699,
-    0.936
+    0.734,
+    0.953
    ],
    "esc_recall_cp": [
-    0.689,
-    0.95
+    0.725,
+    0.967
    ],
-   "auto_err": 0.179,
+   "auto_err": 0.148,
    "auto_err_wilson": [
-    0.079,
-    0.356
+    0.059,
+    0.325
    ],
    "auto_err_cp": [
-    0.061,
-    0.369
+    0.042,
+    0.337
    ],
    "esc_precision": 1.0
   },
   "self-ref rule + c_loc": {
    "n": 57,
-   "tp": 29,
-   "fn": 5,
+   "tp": 30,
+   "fn": 4,
    "fp": 3,
    "tn": 20,
-   "kappa": 0.712,
-   "coverage": 0.439,
-   "esc_recall": 0.853,
+   "kappa": 0.747,
+   "coverage": 0.421,
+   "esc_recall": 0.882,
    "esc_recall_wilson": [
-    0.699,
-    0.936
+    0.734,
+    0.953
    ],
    "esc_recall_cp": [
-    0.689,
-    0.95
+    0.725,
+    0.967
    ],
-   "auto_err": 0.2,
+   "auto_err": 0.167,
    "auto_err_wilson": [
-    0.089,
-    0.391
+    0.067,
+    0.359
    ],
    "auto_err_cp": [
-    0.068,
-    0.407
+    0.047,
+    0.374
    ],
-   "esc_precision": 0.906
+   "esc_precision": 0.909
   },
   "accept all": {
    "n": 57,

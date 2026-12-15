@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-27T01:36:04.977Z",
+  "generatedAt": "2026-12-15T12:48:32.730Z",
   "groups": {
     "4b": {
       "prefixes": [
@@ -203,7 +203,7 @@
       ],
       "signals": {
         "nSteps": 340,
-        "selfRefShare": 0.3911764705882353,
+        "selfRefShare": 0.4,
         "expectAttributeShare": 0.9323529411764706,
         "cActBelowTau": 0.008823529411764706,
         "cOrcBelowTau": 0,
@@ -249,16 +249,16 @@
             ]
           },
           "Aturan self-ref saja": {
-            "tp": 124,
-            "fn": 16,
+            "tp": 127,
+            "fn": 13,
             "fp": 0,
             "tn": 154,
-            "kappa": 0.8903394255874675,
-            "recall": 0.8857142857142857,
-            "autoErr": 0.09411764705882353,
+            "kappa": 0.9109879360939027,
+            "recall": 0.9071428571428571,
+            "autoErr": 0.07784431137724551,
             "autoErrCi": [
-              0.058764358872737586,
-              0.14740889268552387
+              0.04605451531521136,
+              0.12861888671897576
             ]
           },
           "Terima semua (tanpa gate)": {

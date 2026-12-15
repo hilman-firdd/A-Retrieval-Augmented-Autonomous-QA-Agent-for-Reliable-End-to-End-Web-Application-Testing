@@ -49,13 +49,13 @@ Keputusan dihitung ulang dari skor tercatat; undian audit acak tidak dihitung se
 | c_loc saja | 1 | 9 | 1 | 10 | 0.009 | 10.0% | 47.4% [27.3%, 68.3%] |
 | Terima semua (tanpa gate) | 0 | 10 | 0 | 11 | n/a | 0.0% | 47.6% [28.3%, 67.6%] |
 
-**semua konfigurasi ber-retrieval (gabungan kemunculan)** (n = 112; nilai c_act: 0, 1; nilai c_orc: 1; langkah self-ref: 46)
+**semua konfigurasi ber-retrieval (gabungan kemunculan)** (n = 112; nilai c_act: 0, 1; nilai c_orc: 1; langkah self-ref: 47)
 
 | Varian | TP | FN | FP | TN | Cohen κ | Recall eskalasi | Galat lolos-otomatis [95% CI] |
 |---|---|---|---|---|---|---|---|
 | Gate penuh (skor, tanpa audit acak) | 47 | 6 | 6 | 53 | 0.785 | 88.7% | 10.2% [4.7%, 20.5%] |
 | min(c_act, c_loc, c_orc) tanpa aturan self-ref | 4 | 49 | 6 | 53 | -0.027 | 7.5% | 48.0% [38.6%, 57.6%] |
-| Aturan self-ref saja | 46 | 7 | 0 | 59 | 0.874 | 86.8% | 10.6% [5.2%, 20.3%] |
+| Aturan self-ref saja | 47 | 6 | 0 | 59 | 0.892 | 88.7% | 9.2% [4.3%, 18.7%] |
 | c_loc saja | 3 | 50 | 6 | 53 | -0.047 | 5.7% | 48.5% [39.1%, 58.1%] |
 | Terima semua (tanpa gate) | 0 | 53 | 0 | 59 | n/a | 0.0% | 47.3% [38.3%, 56.5%] |
 

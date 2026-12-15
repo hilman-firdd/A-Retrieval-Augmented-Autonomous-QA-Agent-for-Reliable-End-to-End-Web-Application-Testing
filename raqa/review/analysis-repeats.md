@@ -13,7 +13,7 @@ Dihasilkan oleh `scripts/analyze-repeats.js`. Satu pengulangan = keenam konfigur
 | A6 | 3 | 29.4% / 35.7% / 25.0% | 30.0% | 12/13 | 6/13 | 0 / 0 / 0 | 0 / 3 / 1 | 9.3 / 10.1 / 7.9 |
 | A7 | 3 | 35.3% / 35.3% / 35.3% | 35.3% | 17/17 | 14/17 | 0 / 0 / 0 | 0 / 0 / 0 | 9.5 / 9.1 / 8.3 |
 
-**Sinyal komponen** (konfigurasi ber-retrieval, semua pengulangan, 340 langkah, τ = 0.8): langkah self-referential 39.1%; expectAttribute 93.2%; c_act < τ 0.9% (nilai: 0, 1); c_orc < τ 0.0% (nilai: 1); c_loc < τ 12.4%.
+**Sinyal komponen** (konfigurasi ber-retrieval, semua pengulangan, 340 langkah, τ = 0.8): langkah self-referential 40.0%; expectAttribute 93.2%; c_act < τ 0.9% (nilai: 0, 1); c_orc < τ 0.0% (nilai: 1); c_loc < τ 12.4%.
 
 **Gate vs manusia pada langkah berlabel**: 59 dari 84 langkah unik (70.2%) identik dengan item yang sudah dinilai 3 reviewer; 294 dari 340 kemunculan. Langkah lain belum berlabel dan tidak dihitung.
 
@@ -21,7 +21,7 @@ Dihasilkan oleh `scripts/analyze-repeats.js`. Satu pengulangan = keenam konfigur
 |---|---|---|---|---|---|---|---|
 | Gate penuh (skor) | 127 | 13 | 13 | 141 | 0.823 | 90.7% | 8.4% [5.0%, 13.9%] |
 | min(c_act, c_loc, c_orc) tanpa aturan self-ref | 14 | 126 | 13 | 141 | 0.016 | 10.0% | 47.2% [41.3%, 53.2%] |
-| Aturan self-ref saja | 124 | 16 | 0 | 154 | 0.890 | 88.6% | 9.4% [5.9%, 14.7%] |
+| Aturan self-ref saja | 127 | 13 | 0 | 154 | 0.911 | 90.7% | 7.8% [4.6%, 12.9%] |
 | Terima semua (tanpa gate) | 0 | 140 | 0 | 154 | n/a | 0.0% | 47.6% [42.0%, 53.3%] |
 
 ## Model 8b: qwen3:8b (pengulangan: abl8b-r1, abl8b-r2, abl8b-r3)

@@ -7,6 +7,14 @@ name, attribute, value, pattern, path) that the three raters already rated. No n
 Scenarios stopped by an infrastructure error (start page did not load) are excluded from the success counts."""
 import sys, os, json, csv, collections
 
+# Self-referential check, as in raqa/src/agent.js (score()): an attribute check whose expected value is the attribute name.
+# The earlier version inferred it from the logged scores (c_t = 0 with all three scores positive), which missed a step whose
+# action score was 0 (L067, A2). The step type, attribute and value are in every logged trace, so the rule is applied directly.
+def is_selfref(t):
+    return (t.get("type") == "expectAttribute" and bool(t.get("attribute")) and bool(t.get("value"))
+            and str(t["value"]).strip().lower() == str(t["attribute"]).strip().lower())
+
+
 ROOT = sys.argv[1] if len(sys.argv) > 1 else "."
 OUTP = sys.argv[2] if len(sys.argv) > 2 else os.path.join(ROOT, "reanalysis", "repeats_unique.json")
 RQ = os.path.join(ROOT, "raqa")
@@ -58,7 +66,7 @@ for model, prefixes in MODELS.items():
                 if c in RETRIEVAL:
                     steps += [(s["id"], t) for t in s["trace"]]
     sc = lambda t: t["scores"]
-    selfref = lambda t: sc(t)["c_t"] == 0 and min(sc(t)["c_act"], sc(t)["c_loc"], sc(t)["c_orc"]) > 0
+    selfref = is_selfref
     n = len(steps)
     m["signals"] = dict(steps=n, self_referential=sum(selfref(t) for _, t in steps),
                         auto_accepted=sum(t["gate"] == "auto" for _, t in steps),

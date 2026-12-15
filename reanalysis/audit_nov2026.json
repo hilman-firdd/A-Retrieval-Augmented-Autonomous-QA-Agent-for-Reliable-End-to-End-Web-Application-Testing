@@ -66,16 +66,16 @@
     },
     "self-referential rule only": {
      "n": 57,
-     "kappa": 0.824,
+     "kappa": 0.858,
      "not_accepted": 34,
-     "esc_recall": "29/34",
-     "auto_err": "5/28",
+     "esc_recall": "30/34",
+     "auto_err": "4/27",
      "auto_err_cp": [
-      6.1,
-      36.9
+      4.2,
+      33.7
      ],
-     "tp": 29,
-     "fn": 5,
+     "tp": 30,
+     "fn": 4,
      "fp": 0,
      "tn": 23
     },
@@ -95,7 +95,7 @@
      "tn": 20
     }
    },
-   "selfref_unique_accepted": "0/29"
+   "selfref_unique_accepted": "0/30"
   },
   "unanimous": {
    "A0": {
@@ -260,16 +260,16 @@
     },
     "self-referential rule only": {
      "n": 61,
-     "kappa": 0.804,
+     "kappa": 0.836,
      "not_accepted": 33,
-     "esc_recall": "28/33",
-     "auto_err": "5/32",
+     "esc_recall": "29/33",
+     "auto_err": "4/31",
      "auto_err_cp": [
-      5.3,
-      32.8
+      3.6,
+      29.8
      ],
-     "tp": 28,
-     "fn": 5,
+     "tp": 29,
+     "fn": 4,
      "fp": 1,
      "tn": 27
     },
@@ -289,7 +289,7 @@
      "tn": 21
     }
    },
-   "selfref_unique_accepted": "1/29"
+   "selfref_unique_accepted": "1/30"
   },
   "R2 only": {
    "A0": {
@@ -357,16 +357,16 @@
     },
     "self-referential rule only": {
      "n": 61,
-     "kappa": 0.644,
+     "kappa": 0.673,
      "not_accepted": 38,
-     "esc_recall": "28/38",
-     "auto_err": "10/32",
+     "esc_recall": "29/38",
+     "auto_err": "9/31",
      "auto_err_cp": [
-      16.1,
-      50.0
+      14.2,
+      48.0
      ],
-     "tp": 28,
-     "fn": 10,
+     "tp": 29,
+     "fn": 9,
      "fp": 1,
      "tn": 22
     },
@@ -386,7 +386,7 @@
      "tn": 20
     }
    },
-   "selfref_unique_accepted": "1/29"
+   "selfref_unique_accepted": "1/30"
   },
   "R3 only": {
    "A0": {
@@ -454,16 +454,16 @@
     },
     "self-referential rule only": {
      "n": 61,
-     "kappa": 0.363,
+     "kappa": 0.383,
      "not_accepted": 49,
-     "esc_recall": "29/49",
-     "auto_err": "20/32",
+     "esc_recall": "30/49",
+     "auto_err": "19/31",
      "auto_err_cp": [
-      43.7,
-      78.9
+      42.2,
+      78.2
      ],
-     "tp": 29,
-     "fn": 20,
+     "tp": 30,
+     "fn": 19,
      "fp": 0,
      "tn": 12
     },
@@ -483,7 +483,7 @@
      "tn": 11
     }
    },
-   "selfref_unique_accepted": "0/29"
+   "selfref_unique_accepted": "0/30"
   },
   "R1 and R2 agree": {
    "A0": {
@@ -551,16 +551,16 @@
     },
     "self-referential rule only": {
      "n": 54,
-     "kappa": 0.815,
+     "kappa": 0.851,
      "not_accepted": 32,
-     "esc_recall": "27/32",
-     "auto_err": "5/27",
+     "esc_recall": "28/32",
+     "auto_err": "4/26",
      "auto_err_cp": [
-      6.3,
-      38.1
+      4.4,
+      34.9
      ],
-     "tp": 27,
-     "fn": 5,
+     "tp": 28,
+     "fn": 4,
      "fp": 0,
      "tn": 22
     },
@@ -580,7 +580,7 @@
      "tn": 19
     }
    },
-   "selfref_unique_accepted": "0/27"
+   "selfref_unique_accepted": "0/28"
   },
   "majority of accept vs not accept": {
    "A0": {
@@ -648,16 +648,16 @@
     },
     "self-referential rule only": {
      "n": 61,
-     "kappa": 0.708,
+     "kappa": 0.739,
      "not_accepted": 38,
-     "esc_recall": "29/38",
-     "auto_err": "9/32",
+     "esc_recall": "30/38",
+     "auto_err": "8/31",
      "auto_err_cp": [
-      13.7,
-      46.7
+      11.9,
+      44.6
      ],
-     "tp": 29,
-     "fn": 9,
+     "tp": 30,
+     "fn": 8,
      "fp": 0,
      "tn": 23
     },
@@ -677,7 +677,7 @@
      "tn": 20
     }
    },
-   "selfref_unique_accepted": "0/29"
+   "selfref_unique_accepted": "0/30"
   },
   "unanimous accept": {
    "A0": {
@@ -745,16 +745,16 @@
     },
     "self-referential rule only": {
      "n": 61,
-     "kappa": 0.332,
+     "kappa": 0.351,
      "not_accepted": 50,
-     "esc_recall": "29/50",
-     "auto_err": "21/32",
+     "esc_recall": "30/50",
+     "auto_err": "20/31",
      "auto_err_cp": [
-      46.8,
-      81.4
+      45.4,
+      80.8
      ],
-     "tp": 29,
-     "fn": 21,
+     "tp": 30,
+     "fn": 20,
      "fp": 0,
      "tn": 11
     },
@@ -774,7 +774,7 @@
      "tn": 10
     }
    },
-   "selfref_unique_accepted": "0/29"
+   "selfref_unique_accepted": "0/30"
   },
   "any rater accepts": {
    "A0": {
@@ -842,16 +842,16 @@
     },
     "self-referential rule only": {
      "n": 61,
-     "kappa": 0.771,
+     "kappa": 0.803,
      "not_accepted": 32,
-     "esc_recall": "27/32",
-     "auto_err": "5/32",
+     "esc_recall": "28/32",
+     "auto_err": "4/31",
      "auto_err_cp": [
-      5.3,
-      32.8
+      3.6,
+      29.8
      ],
-     "tp": 27,
-     "fn": 5,
+     "tp": 28,
+     "fn": 4,
      "fp": 2,
      "tn": 27
     },
@@ -871,7 +871,7 @@
      "tn": 22
     }
    },
-   "selfref_unique_accepted": "2/29"
+   "selfref_unique_accepted": "2/30"
   }
  },
  "per_rater_accepted_steps": {
@@ -879,7 +879,7 @@
   "R2": 26,
   "R3": 12
  },
- "n_unique_selfref": 29,
+ "n_unique_selfref": 30,
  "table_iii": {
   "A0": {
    "automatic": {
@@ -1249,8 +1249,8 @@
  },
  "signals_unique57_without_selfref_steps": {
   "c_loc": 0.304,
-  "min of three signals": 0.443,
-  "n": 28,
+  "min of three signals": 0.304,
+  "n": 27,
   "accepted": 23
  },
  "contamination_S-AUTH-03": {

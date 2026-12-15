@@ -1991,6 +1991,19 @@
     "raters_majority": "edit"
    },
    {
+    "item": "L067",
+    "config": "A2",
+    "scenario": "S-AUTH-01",
+    "step": "expectAttribute textbox \"Email atau Username\" placeholder='placeholder'",
+    "c_act": 0,
+    "c_loc": 1,
+    "c_orc": 1,
+    "c_t": 0,
+    "gate": "escalated",
+    "self_referential": true,
+    "raters_majority": "edit"
+   },
+   {
     "item": "L004",
     "config": "A7",
     "scenario": "S-AUTH-02",
@@ -2361,7 +2374,7 @@
  "R16_group_sizes": {
   "auto-accepted, raters accepted": 20,
   "auto-accepted, raters did not accept (incorrect acceptance)": 4,
-  "escalated by the self-referential rule, raters did not accept": 29,
+  "escalated by the self-referential rule, raters did not accept": 30,
   "escalated by the locator score": 3
  }
 }
