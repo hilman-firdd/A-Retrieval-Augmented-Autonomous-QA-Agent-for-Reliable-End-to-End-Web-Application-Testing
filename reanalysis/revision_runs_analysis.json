@@ -31,7 +31,9 @@
      "self_ref_executed_and_failed": 0,
      "false_fail_must_pass": 0,
      "s_auth_03_fail": 0,
-     "completion_checks": 0
+     "completion_checks": 0,
+     "completion_checks_covered": 0,
+     "s_auth_03_fail_first_failing_step": []
     },
     "2": {
      "scenarios": 17,
@@ -57,7 +59,9 @@
      "self_ref_executed_and_failed": 0,
      "false_fail_must_pass": 0,
      "s_auth_03_fail": 0,
-     "completion_checks": 0
+     "completion_checks": 0,
+     "completion_checks_covered": 0,
+     "s_auth_03_fail_first_failing_step": []
     },
     "3": {
      "scenarios": 17,
@@ -83,7 +87,9 @@
      "self_ref_executed_and_failed": 0,
      "false_fail_must_pass": 0,
      "s_auth_03_fail": 0,
-     "completion_checks": 0
+     "completion_checks": 0,
+     "completion_checks_covered": 0,
+     "s_auth_03_fail_first_failing_step": []
     }
    },
    "pooled": {
@@ -111,7 +117,9 @@
     "self_ref_executed_and_failed": 0,
     "false_fail_must_pass": 0,
     "s_auth_03_fail": 0,
-    "completion_checks": 0
+    "completion_checks": 0,
+    "completion_checks_covered": 0,
+    "s_auth_03_fail_first_failing_step": []
    },
    "variability": {
     "automatic_pass_per_rep": [
@@ -153,7 +161,9 @@
      "self_ref_executed_and_failed": 0,
      "false_fail_must_pass": 0,
      "s_auth_03_fail": 0,
-     "completion_checks": 0
+     "completion_checks": 0,
+     "completion_checks_covered": 0,
+     "s_auth_03_fail_first_failing_step": []
     },
     "2": {
      "scenarios": 17,
@@ -178,7 +188,9 @@
      "self_ref_executed_and_failed": 0,
      "false_fail_must_pass": 0,
      "s_auth_03_fail": 0,
-     "completion_checks": 0
+     "completion_checks": 0,
+     "completion_checks_covered": 0,
+     "s_auth_03_fail_first_failing_step": []
     },
     "3": {
      "scenarios": 17,
@@ -204,7 +216,9 @@
      "self_ref_executed_and_failed": 0,
      "false_fail_must_pass": 0,
      "s_auth_03_fail": 0,
-     "completion_checks": 0
+     "completion_checks": 0,
+     "completion_checks_covered": 0,
+     "s_auth_03_fail_first_failing_step": []
     }
    },
    "pooled": {
@@ -231,7 +245,9 @@
     "self_ref_executed_and_failed": 0,
     "false_fail_must_pass": 0,
     "s_auth_03_fail": 0,
-    "completion_checks": 0
+    "completion_checks": 0,
+    "completion_checks_covered": 0,
+    "s_auth_03_fail_first_failing_step": []
    },
    "variability": {
     "automatic_pass_per_rep": [
@@ -276,7 +292,9 @@
      "self_ref_executed_and_failed": 4,
      "false_fail_must_pass": 4,
      "s_auth_03_fail": 0,
-     "completion_checks": 0
+     "completion_checks": 0,
+     "completion_checks_covered": 0,
+     "s_auth_03_fail_first_failing_step": []
     },
     "2": {
      "scenarios": 17,
@@ -303,7 +321,19 @@
      "self_ref_executed_and_failed": 4,
      "false_fail_must_pass": 3,
      "s_auth_03_fail": 1,
-     "completion_checks": 0
+     "completion_checks": 0,
+     "completion_checks_covered": 0,
+     "s_auth_03_fail_first_failing_step": [
+      {
+       "step": 1,
+       "type": "expectAttribute",
+       "role": "textbox",
+       "name": "Password",
+       "attribute": "placeholder",
+       "value": "placeholder",
+       "self_referential": true
+      }
+     ]
     },
     "3": {
      "scenarios": 17,
@@ -332,7 +362,19 @@
      "self_ref_executed_and_failed": 4,
      "false_fail_must_pass": 3,
      "s_auth_03_fail": 1,
-     "completion_checks": 0
+     "completion_checks": 0,
+     "completion_checks_covered": 0,
+     "s_auth_03_fail_first_failing_step": [
+      {
+       "step": 1,
+       "type": "expectAttribute",
+       "role": "textbox",
+       "name": "Password",
+       "attribute": "placeholder",
+       "value": "placeholder",
+       "self_referential": true
+      }
+     ]
     }
    },
    "pooled": {
@@ -362,7 +404,28 @@
     "self_ref_executed_and_failed": 12,
     "false_fail_must_pass": 10,
     "s_auth_03_fail": 2,
-    "completion_checks": 0
+    "completion_checks": 0,
+    "completion_checks_covered": 0,
+    "s_auth_03_fail_first_failing_step": [
+     {
+      "step": 1,
+      "type": "expectAttribute",
+      "role": "textbox",
+      "name": "Password",
+      "attribute": "placeholder",
+      "value": "placeholder",
+      "self_referential": true
+     },
+     {
+      "step": 1,
+      "type": "expectAttribute",
+      "role": "textbox",
+      "name": "Password",
+      "attribute": "placeholder",
+      "value": "placeholder",
+      "self_referential": true
+     }
+    ]
    },
    "variability": {
     "automatic_pass_per_rep": [
@@ -407,7 +470,19 @@
      "self_ref_executed_and_failed": 9,
      "false_fail_must_pass": 8,
      "s_auth_03_fail": 1,
-     "completion_checks": 0
+     "completion_checks": 0,
+     "completion_checks_covered": 0,
+     "s_auth_03_fail_first_failing_step": [
+      {
+       "step": 1,
+       "type": "expectAttribute",
+       "role": "textbox",
+       "name": "Password",
+       "attribute": "placeholder",
+       "value": "placeholder",
+       "self_referential": true
+      }
+     ]
     },
     "2": {
      "scenarios": 17,
@@ -435,7 +510,19 @@
      "self_ref_executed_and_failed": 9,
      "false_fail_must_pass": 8,
      "s_auth_03_fail": 1,
-     "completion_checks": 0
+     "completion_checks": 0,
+     "completion_checks_covered": 0,
+     "s_auth_03_fail_first_failing_step": [
+      {
+       "step": 1,
+       "type": "expectAttribute",
+       "role": "textbox",
+       "name": "Password",
+       "attribute": "placeholder",
+       "value": "placeholder",
+       "self_referential": true
+      }
+     ]
     },
     "3": {
      "scenarios": 17,
@@ -462,7 +549,19 @@
      "self_ref_executed_and_failed": 7,
      "false_fail_must_pass": 6,
      "s_auth_03_fail": 1,
-     "completion_checks": 0
+     "completion_checks": 0,
+     "completion_checks_covered": 0,
+     "s_auth_03_fail_first_failing_step": [
+      {
+       "step": 1,
+       "type": "expectAttribute",
+       "role": "textbox",
+       "name": "Password",
+       "attribute": "placeholder",
+       "value": "placeholder",
+       "self_referential": true
+      }
+     ]
     }
    },
    "pooled": {
@@ -492,7 +591,37 @@
     "self_ref_executed_and_failed": 25,
     "false_fail_must_pass": 22,
     "s_auth_03_fail": 3,
-    "completion_checks": 0
+    "completion_checks": 0,
+    "completion_checks_covered": 0,
+    "s_auth_03_fail_first_failing_step": [
+     {
+      "step": 1,
+      "type": "expectAttribute",
+      "role": "textbox",
+      "name": "Password",
+      "attribute": "placeholder",
+      "value": "placeholder",
+      "self_referential": true
+     },
+     {
+      "step": 1,
+      "type": "expectAttribute",
+      "role": "textbox",
+      "name": "Password",
+      "attribute": "placeholder",
+      "value": "placeholder",
+      "self_referential": true
+     },
+     {
+      "step": 1,
+      "type": "expectAttribute",
+      "role": "textbox",
+      "name": "Password",
+      "attribute": "placeholder",
+      "value": "placeholder",
+      "self_referential": true
+     }
+    ]
    },
    "variability": {
     "automatic_pass_per_rep": [
@@ -534,7 +663,9 @@
      "self_ref_executed_and_failed": 0,
      "false_fail_must_pass": 0,
      "s_auth_03_fail": 0,
-     "completion_checks": 0
+     "completion_checks": 0,
+     "completion_checks_covered": 0,
+     "s_auth_03_fail_first_failing_step": []
     },
     "2": {
      "scenarios": 17,
@@ -560,7 +691,9 @@
      "self_ref_executed_and_failed": 0,
      "false_fail_must_pass": 0,
      "s_auth_03_fail": 0,
-     "completion_checks": 0
+     "completion_checks": 0,
+     "completion_checks_covered": 0,
+     "s_auth_03_fail_first_failing_step": []
     },
     "3": {
      "scenarios": 17,
@@ -585,7 +718,9 @@
      "self_ref_executed_and_failed": 0,
      "false_fail_must_pass": 0,
      "s_auth_03_fail": 0,
-     "completion_checks": 0
+     "completion_checks": 0,
+     "completion_checks_covered": 0,
+     "s_auth_03_fail_first_failing_step": []
     }
    },
    "pooled": {
@@ -612,7 +747,9 @@
     "self_ref_executed_and_failed": 0,
     "false_fail_must_pass": 0,
     "s_auth_03_fail": 0,
-    "completion_checks": 0
+    "completion_checks": 0,
+    "completion_checks_covered": 0,
+    "s_auth_03_fail_first_failing_step": []
    },
    "variability": {
     "automatic_pass_per_rep": [
@@ -654,7 +791,9 @@
      "self_ref_executed_and_failed": 0,
      "false_fail_must_pass": 0,
      "s_auth_03_fail": 0,
-     "completion_checks": 5
+     "completion_checks": 5,
+     "completion_checks_covered": 0,
+     "s_auth_03_fail_first_failing_step": []
     },
     "2": {
      "scenarios": 17,
@@ -679,7 +818,9 @@
      "self_ref_executed_and_failed": 0,
      "false_fail_must_pass": 0,
      "s_auth_03_fail": 0,
-     "completion_checks": 2
+     "completion_checks": 2,
+     "completion_checks_covered": 0,
+     "s_auth_03_fail_first_failing_step": []
     },
     "3": {
      "scenarios": 17,
@@ -704,7 +845,9 @@
      "self_ref_executed_and_failed": 0,
      "false_fail_must_pass": 0,
      "s_auth_03_fail": 0,
-     "completion_checks": 3
+     "completion_checks": 3,
+     "completion_checks_covered": 0,
+     "s_auth_03_fail_first_failing_step": []
     }
    },
    "pooled": {
@@ -731,7 +874,9 @@
     "self_ref_executed_and_failed": 0,
     "false_fail_must_pass": 0,
     "s_auth_03_fail": 0,
-    "completion_checks": 10
+    "completion_checks": 10,
+    "completion_checks_covered": 0,
+    "s_auth_03_fail_first_failing_step": []
    },
    "variability": {
     "automatic_pass_per_rep": [
@@ -775,7 +920,19 @@
      "self_ref_executed_and_failed": 0,
      "false_fail_must_pass": 0,
      "s_auth_03_fail": 1,
-     "completion_checks": 0
+     "completion_checks": 0,
+     "completion_checks_covered": 0,
+     "s_auth_03_fail_first_failing_step": [
+      {
+       "step": 1,
+       "type": "expectAttribute",
+       "role": "textbox",
+       "name": "Email atau Username",
+       "attribute": "value",
+       "value": "email@example.com",
+       "self_referential": false
+      }
+     ]
     },
     "2": {
      "scenarios": 17,
@@ -803,7 +960,19 @@
      "self_ref_executed_and_failed": 0,
      "false_fail_must_pass": 0,
      "s_auth_03_fail": 1,
-     "completion_checks": 0
+     "completion_checks": 0,
+     "completion_checks_covered": 0,
+     "s_auth_03_fail_first_failing_step": [
+      {
+       "step": 1,
+       "type": "expectAttribute",
+       "role": "textbox",
+       "name": "Email atau Username",
+       "attribute": "value",
+       "value": "email@example.com",
+       "self_referential": false
+      }
+     ]
     },
     "3": {
      "scenarios": 17,
@@ -831,7 +1000,19 @@
      "self_ref_executed_and_failed": 0,
      "false_fail_must_pass": 0,
      "s_auth_03_fail": 1,
-     "completion_checks": 0
+     "completion_checks": 0,
+     "completion_checks_covered": 0,
+     "s_auth_03_fail_first_failing_step": [
+      {
+       "step": 1,
+       "type": "expectAttribute",
+       "role": "textbox",
+       "name": "Email atau Username",
+       "attribute": "value",
+       "value": "email@example.com",
+       "self_referential": false
+      }
+     ]
     }
    },
    "pooled": {
@@ -860,7 +1041,37 @@
     "self_ref_executed_and_failed": 0,
     "false_fail_must_pass": 0,
     "s_auth_03_fail": 3,
-    "completion_checks": 0
+    "completion_checks": 0,
+    "completion_checks_covered": 0,
+    "s_auth_03_fail_first_failing_step": [
+     {
+      "step": 1,
+      "type": "expectAttribute",
+      "role": "textbox",
+      "name": "Email atau Username",
+      "attribute": "value",
+      "value": "email@example.com",
+      "self_referential": false
+     },
+     {
+      "step": 1,
+      "type": "expectAttribute",
+      "role": "textbox",
+      "name": "Email atau Username",
+      "attribute": "value",
+      "value": "email@example.com",
+      "self_referential": false
+     },
+     {
+      "step": 1,
+      "type": "expectAttribute",
+      "role": "textbox",
+      "name": "Email atau Username",
+      "attribute": "value",
+      "value": "email@example.com",
+      "self_referential": false
+     }
+    ]
    },
    "variability": {
     "automatic_pass_per_rep": [
@@ -894,7 +1105,9 @@
     "self_ref_executed_and_failed": 0,
     "false_fail_must_pass": 0,
     "s_auth_03_fail": 0,
-    "completion_checks": 0
+    "completion_checks": 0,
+    "completion_checks_covered": 0,
+    "s_auth_03_fail_first_failing_step": []
    },
    "abl4b-r2-A1": {
     "scenarios": 17,
@@ -917,7 +1130,9 @@
     "self_ref_executed_and_failed": 0,
     "false_fail_must_pass": 0,
     "s_auth_03_fail": 0,
-    "completion_checks": 0
+    "completion_checks": 0,
+    "completion_checks_covered": 0,
+    "s_auth_03_fail_first_failing_step": []
    },
    "abl4b-r3-A1": {
     "scenarios": 17,
@@ -940,7 +1155,9 @@
     "self_ref_executed_and_failed": 0,
     "false_fail_must_pass": 0,
     "s_auth_03_fail": 0,
-    "completion_checks": 0
+    "completion_checks": 0,
+    "completion_checks_covered": 0,
+    "s_auth_03_fail_first_failing_step": []
    }
   },
   "faults": {

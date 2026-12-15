@@ -39,6 +39,12 @@ evidence; S2: units of analysis; S3: baseline suite; S4: causes of the 19 failur
 sensitivity; S6: closest work). The commands and the numbers they produce are unchanged. The audit trail of the
 rating files is in `raqa/review/rater-ledger.csv` and `raqa/review/rater-independence-audit.csv`.
 
+Note on the revised version (December 2026, tag `juita-revision-1`). The article now has Table I (automatic and
+reviewer-supported task success), Table II (agent variants run in the loop, revision experiment) and Table III (gate
+variants on the 57 unique steps). The reliability of the human labels moved to supplementary Table S10. Tables S7 to
+S11 are new: scenario selection, run-to-run variation, example steps, rater agreement, and the revision reruns. All
+commands below were re-run on 15 December 2026 and every number was unchanged.
+
 | Manuscript item | Command | Output to compare |
 |---|---|---|
 | Table I | `results/metrics/baseline/summary.json`, `results/metrics/baseline-local/summary.json` (produced by `scripts/compute-metrics.js` from the run reports) | 12 and 1 flaky tests |
@@ -54,6 +60,8 @@ rating files is in `raqa/review/rater-ledger.csv` and `raqa/review/rater-indepen
 | Revision of December 2026 (post hoc on existing logs): τ sweep (coverage, escalation recall, auto-acceptance error), scenario-aware random gate, paired Newcombe intervals vs A0, run-to-run variability, example step groups, revised Fig. 2 | `python3 -I reanalysis/revision_dec2026.py` | `reanalysis/revision_dec2026.json`, `reanalysis/fig_tau_sweep.png`, `reanalysis/fig2_gate_v2.png` |
 | Revision of December 2026: included and excluded scenarios with reasons (reviewer #3) | `python3 -I reanalysis/scenario_selection.py` | `appendix/scenario_selection.csv` (17 included, 14 excluded) |
 | Revision of December 2026 (pre-registered in `raqa/PRAREG-REVISI-DES2026.md`): live gate arms, stop rules, A1′, agent on seeded faults, new independent ratings and adjudication | `node raqa/scripts/verify-revision-wiring.js`, then the commands in `raqa/RUNBOOK-REVISI-DES2026.md`, then `python3 -I reanalysis/revision_runs_analysis.py` | `reanalysis/revision_runs_analysis.json`; with `--substitute revb` (supplementary reruns, not pre-registered) `revision_runs_analysis_revb.json`. Two raters only, see `raqa/HASIL-HITL-ABLASI.md` section 5 |
+| Revised manuscript (December 2026): Fig. 1 and Fig. 2 | `python3 reanalysis/make_fig_revision.py` (needs matplotlib) | `reanalysis/fig1_steps_v2.png`, `reanalysis/fig2_gate_v3.png` |
+| Revised manuscript (December 2026): supplementary Tables S7 to S11 | `python3 -I reanalysis/make_supplementary_tables.py` | sections S12 to S16 of `appendix/supplementary.md` |
 
 The original analysis script (`raqa/scripts/analyze-hitl.js`) was re-run on 26 October 2026. All numbers in
 `raqa/review/analysis.md` were unchanged; only table labels were updated to the manuscript's terms (pre-registered and

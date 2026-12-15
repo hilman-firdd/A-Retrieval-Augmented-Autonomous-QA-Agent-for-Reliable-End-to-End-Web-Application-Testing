@@ -52,6 +52,10 @@ runs = {(arm, k): load(lab_of(arm, k)) for arm in ARMS for k in reps if exists(l
 OUT["labels_used"] = sorted(lab_of(arm, k) for arm, k in runs)
 
 # ------------------------------------------------------------------ Bagian 1: log run
+def first_fail(r):
+    s = next((x for x in r["trace"] if x.get("executionFailed")), {})
+    return dict(step=r["trace"].index(s) + 1 if s else None, type=s.get("type"), role=s.get("role"), name=s.get("name"),
+                attribute=s.get("attribute"), value=s.get("value"), self_referential=bool(s.get("selfReferential")))
 def run_stats(res):
     st = [s for r in res for s in r["trace"]]
     must = [r for r in res if gt.get(r["id"], "PASS") == "PASS"]
@@ -69,6 +73,9 @@ def run_stats(res):
         false_fail_must_pass=sum(r["verdict"] == "FAIL" for r in must),
         s_auth_03_fail=sum(r["verdict"] == "FAIL" for r in res if r["id"] == "S-AUTH-03"),
         completion_checks=sum(len(r.get("checks") or []) for r in res),
+        completion_checks_covered=sum(bool(c.get("covered")) for r in res for c in (r.get("checks") or [])),
+        # langkah gagal pertama pada setiap FAIL S-AUTH-03 (naskah revisi: tidak ada yang mencapai cacat login)
+        s_auth_03_fail_first_failing_step=[first_fail(r) for r in res if r["id"] == "S-AUTH-03" and r["verdict"] == "FAIL"],
     )
 
 for arm in ARMS:

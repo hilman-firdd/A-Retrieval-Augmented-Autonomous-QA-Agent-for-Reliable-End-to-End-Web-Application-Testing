@@ -1,5 +1,9 @@
 # Verifikasi klaim naskah JUITA terhadap data di repo
 
+> **Versi revisi (Desember 2026).** Naskah revisi berjudul *"When Completion Is Not Test Adequacy: An LLM Web Testing
+> Agent and Its Escalation Gate"*. Klaim baru dan penomoran tabelnya ada di bagian "Naskah revisi (Desember 2026)" di
+> akhir berkas ini. Bagian-bagian di bawah memakai penomoran tabel versi Oktober 2026; angkanya tetap berlaku.
+
 Naskah: **"Offline Human Review Reveals Overstated Success and Confidence Signals in an LLM Web Testing Agent"**
 (versi JUITA, 27 Oktober 2026, dengan uji ketahanan). Dokumen ini menggantikan verifikasi lama untuk draf JSC (yang masih memakai 5 fault,
 "6 dari 19 test" dan "5 penyebab"; angka-angka itu sudah tidak berlaku).
@@ -88,3 +92,41 @@ python3 -I reanalysis/repeats_unique.py . reanalysis/repeats_unique.json   # uji
 2. **Adjudikasi kebenaran ekspektasi** oleh pemeriksa independen belum dilakukan. Naskah sudah menyatakannya.
 3. **Patch fault** tidak lagi ada di repo publik (dihapus dari seluruh riwayat 27 Oktober 2026), sehingga deteksi
    fault 8/25 hanya bisa dicek dari `results/` dan `faults/faults.csv`, bukan dijalankan ulang. Lihat `REPLICATION.md`.
+
+## Naskah revisi (Desember 2026)
+
+Penomoran di naskah revisi: Tabel I = keberhasilan otomatis dan yang didukung penilai (dulu Tabel III); Tabel II =
+varian agen pada eksperimen revisi (baru); Tabel III = varian gate pada 57 langkah unik (dulu Tabel IV); reliabilitas
+label manusia (dulu Tabel V) pindah ke Tabel S10 suplemen. Gambar 1 dan 2 dibuat `reanalysis/make_fig_revision.py`;
+Tabel S7–S11 dibuat `reanalysis/make_supplementary_tables.py`.
+
+Semua perintah di REPLICATION.md dijalankan ulang pada 15 Desember 2026 di salinan bersih berkas repo. Semua keluaran
+angka sama; yang berbeda hanya stempel waktu di `raqa/review/analysis-repeats.json` dan byte gambar PNG lama.
+
+Singkatan sumber: **RRA** = `reanalysis/revision_runs_analysis.json`; **RRA-b** =
+`reanalysis/revision_runs_analysis_revb.json`; **RD** = `reanalysis/revision_dec2026.json`.
+
+| Klaim | Nilai | Sumber | Status |
+|---|---|---|---|
+| Eksperimen revisi dipra-registrasi sebelum run pertama; 7 varian × 3 run × 17 skenario | 357 run skenario | `raqa/PRAREG-REVISI-DES2026.md`; RRA → `part1_runs` | ✅ |
+| Error infrastruktur dikeluarkan | 76 dari 357 (4, 6, 8, 9, 18, 16, 15) | RRA → `pooled.infra_errors` | ✅ |
+| Penyelesaian R-FULL, R-RULE, R-RAND, R-NONE, R-PLANNER, R-CHECK, R-A1N | 16/47, 18/45, 14/43, 13/42, 0/33, 0/35, 15/36 | RRA → `pooled.automatic_pass`, `assessable` | ✅ |
+| R-FULL per run | 6/17, 5/17, 5/13 | RRA → `R-FULL.per_rep` | ✅ |
+| Aturan planner saja atau cek LLM: tidak ada yang selesai | 0 dari 68 (33 + 35) | RRA | ✅ |
+| R-PLANNER berhenti karena stagnasi 11, ditolak 20; cek penyelesaian R-CHECK dipanggil 10 kali, tidak pernah "tercakup" | 11; 20; 0/10 | RRA → `stop_reasons`, `completion_checks`, `completion_checks_covered` | ✅ |
+| Cek self-referential lolos otomatis | 0/27, 0/27, 12/26, 25/27, 0/19, 0/27, 0/16 | RRA → `self_ref_auto_accepted`, `self_ref_proposed` | ✅ |
+| FAIL palsu pada skenario yang harus lulus | 0, 0, 10, 22, 0, 0, 0 | RRA → `false_fail_must_pass` | ✅ |
+| FAIL S-AUTH-03 (semua dari assertion pertama yang salah) | 0, 0, 2, 3, 0, 0, 3 | RRA → `s_auth_03_fail`, `s_auth_03_fail_first_failing_step` | ✅ |
+| Run ulang tanpa error infrastruktur (TIDAK dipra-registrasi), Tabel S11 | 18, 22, 19, 19, 0, 0, 21 dari 51 | RRA-b | ✅ |
+| Agen pada 25 fault; 3 fault dalam jangkauan | 0/25 (0–13,7%); 0/3 (0–70,8%) | RRA → `part2_ratings.faults`, `part1_runs.faults.in_scope` | ✅ |
+| Dua kandidat deteksi, masing-masing hanya di satu run, dinilai bukan akibat fault | 2 × "no" | RRA → `candidate_majority`, `faults_with_candidate_in_ge2_reps` | ✅ |
+| Putaran penilaian baru: α keputusan, relevansi, kebenaran nilai | −0,277; −0,212; −0,267 | RRA → `irr_alpha`; `raqa/HASIL-HITL-ABLASI.md` bagian 5 | ✅ (rating tidak dipakai untuk kesimpulan) |
+| Variasi antar-run 4B: A0 5/17 dan A7 6/17 tiap run; rentang terbesar 10,7 poin (A6) | sesuai | RD → `R4_run_to_run` | ✅ |
+| Interval Newcombe A3 dan A6 terhadap A0 | −12,9 s.d. 12,9 poin | RD → `R11_paired_correct_oracle_vs_A0` | ✅ |
+| Gate acak sadar-skenario (57 langkah unik) | rata-rata 26,45; rentang 25–28; p = 0,0015 | RD → `R12_scenario_aware_random_gate` | ✅ |
+| Sapuan τ pada 57 langkah unik: cakupan, galat, κ | 47,4→31,6%; 14,8→22,2%; 0,858→0,509 | RD → `R8_tau_sweep`, `R8_decision_regions_unique` | ✅ |
+| Contoh langkah menurut kelompok | 20, 4, 29, 3 | RD → `R16_group_sizes` | ✅ |
+| 17 skenario dipakai, 14 dikeluarkan beserta alasannya | 17; 14 | `appendix/scenario_selection.csv` | ✅ |
+
+Yang tidak dapat diverifikasi dari repo: pernyataan etika dan persetujuan penilai (keterangan penulis), alasan pemilihan
+τ = 0,8 (tidak tercatat), dan similarity naskah.
