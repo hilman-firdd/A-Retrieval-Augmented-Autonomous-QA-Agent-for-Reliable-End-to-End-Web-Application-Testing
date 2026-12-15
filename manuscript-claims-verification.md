@@ -114,7 +114,8 @@ Singkatan sumber: **RRA** = `reanalysis/revision_runs_analysis.json`; **RRA-b** 
 | Aturan planner saja atau cek LLM: tidak ada yang selesai | 0 dari 68 (33 + 35) | RRA | ✅ |
 | R-PLANNER berhenti karena stagnasi 11, ditolak 20; cek penyelesaian R-CHECK dipanggil 10 kali, tidak pernah "tercakup" | 11; 20; 0/10 | RRA → `stop_reasons`, `completion_checks`, `completion_checks_covered` | ✅ |
 | Cek self-referential lolos otomatis | 0/27, 0/27, 12/26, 25/27, 0/19, 0/27, 0/16 | RRA → `self_ref_auto_accepted`, `self_ref_proposed` | ✅ |
-| FAIL palsu pada skenario yang harus lulus | 0, 0, 10, 22, 0, 0, 0 | RRA → `false_fail_must_pass` | ✅ |
+| FAIL palsu pada skenario yang harus lulus (pembilang/penyebut; penyebut = episode must-PASS tanpa error infrastruktur) | 0/44, 0/42, 10/40, 22/39, 0/30, 0/32, 0/33 | RRA → `false_fail_must_pass` / `must_pass_assessable` (field `must_pass_assessable` ditambahkan pada 15 Desember 2026; logika tidak berubah, hanya mengeluarkan hitungan yang sudah ada) | ✅ |
+| FAIL palsu, analisis tambahan revb (tidak dipra-registrasi) | R-FULL dan R-RULE 0/48; R-RAND 12/48; R-NONE 24/48 | `revision_runs_analysis_revb.json` → `false_fail_must_pass` / `must_pass_assessable` | ✅ |
 | FAIL S-AUTH-03 (semua dari assertion pertama yang salah) | 0, 0, 2, 3, 0, 0, 3 | RRA → `s_auth_03_fail`, `s_auth_03_fail_first_failing_step` | ✅ |
 | Run ulang tanpa error infrastruktur (TIDAK dipra-registrasi), Tabel S11 | 18, 22, 19, 19, 0, 0, 21 dari 51 | RRA-b | ✅ |
 | Agen pada 25 fault; 3 fault dalam jangkauan | 0/25 (0–13,7%); 0/3 (0–70,8%) | RRA → `part2_ratings.faults`, `part1_runs.faults.in_scope` | ✅ |

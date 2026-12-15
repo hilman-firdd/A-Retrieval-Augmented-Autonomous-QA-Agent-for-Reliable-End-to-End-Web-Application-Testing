@@ -71,6 +71,7 @@ def run_stats(res):
         self_ref_auto_accepted=sum(bool(s.get("selfReferential")) and s["gate"] == "auto" for s in st),
         self_ref_executed_and_failed=sum(bool(s.get("selfReferential")) and bool(s.get("executionFailed")) for s in st),
         false_fail_must_pass=sum(r["verdict"] == "FAIL" for r in must),
+        must_pass_assessable=sum(not r.get("infraError") for r in must),  # penyebut false FAIL (tanpa error infrastruktur)
         s_auth_03_fail=sum(r["verdict"] == "FAIL" for r in res if r["id"] == "S-AUTH-03"),
         completion_checks=sum(len(r.get("checks") or []) for r in res),
         completion_checks_covered=sum(bool(c.get("covered")) for r in res for c in (r.get("checks") or [])),

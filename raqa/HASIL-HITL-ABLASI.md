@@ -181,7 +181,7 @@ Ini keberhasilan **otomatis** (dengan stub), bukan terverifikasi manusia.
 | Ukuran | Qwen3 4B | Qwen3 8B |
 |---|---|---|
 | Langkah | 340 | 454 |
-| Langkah self-referential | 133 (39,1%) | 0 |
+| Langkah self-referential | 136 (40,0%) | 0 |
 | Lolos otomatis oleh gate | 155 (45,6%) | 381 (83,9%) |
 | Nilai c_act / c_orc yang muncul | {0, 1} / {1} | {0, 1} / {1} |
 | Status "selesai" dari aturan pengulangan | 77 dari 77 | 172 dari 172 |
