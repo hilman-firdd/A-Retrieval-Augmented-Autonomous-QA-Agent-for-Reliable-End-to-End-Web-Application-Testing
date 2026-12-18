@@ -131,7 +131,7 @@ The full gate's κ was lowest whenever the reference relied on rater 3, who acce
 | Salva and Taguelmimt [20] | LLM agents execute NL test cases | Readiness and observe guardrails | Inconclusive verdict; no person | Author-written outcomes, 20 runs |
 | VALTEST [19] | Filter LLM-generated unit tests | Semantic entropy classifier | Threshold filter; no person | Execution on ground-truth code |
 | Lim et al. [25] * | NL avionics procedures to a DSL | Deterministic tier plus LLM | Gate decides when to call the LLM | Exact match on industrial test split |
-| This study | E2E testing of one web application | Implicit oracle and executed assertions | Gate escalates steps to a person | Offline review by three raters |
+| This study | E2E testing of one web application | Implicit oracle and executed assertions | Escalated steps went to a stub during live runs | Offline review by three raters |
 
 Based on the full texts of [9], [13], [20], and [19] (arXiv versions for the last three). \* Abstract only. "None described" means the paper does not describe it, not that it is absent. Work on unit-test generation that combines several quality dimensions [18] is not in the table.
 

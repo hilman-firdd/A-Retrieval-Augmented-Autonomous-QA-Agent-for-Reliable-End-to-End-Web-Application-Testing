@@ -52,6 +52,10 @@ versions inferred it from the logged scores and missed one A2 step (L067). Rule-
 kappa 0.858 (30/34; 4/27), and 4B has 136 of 340 self-referential steps. All other numbers are unchanged; the list is in
 `manuscript-claims-verification.md` and `raqa/HASIL-HITL-ABLASI.md` section 5.
 
+Correction of 19 December 2026 (tag `juita-revision-4`). Supplementary Table S6 now states that escalated steps went to
+a stub during live runs; human raters assessed the recorded steps offline. No code, analysis, log, rating, or number
+changed.
+
 | Manuscript item | Command | Output to compare |
 |---|---|---|
 | Table I | `results/metrics/baseline/summary.json`, `results/metrics/baseline-local/summary.json` (produced by `scripts/compute-metrics.js` from the run reports) | 12 and 1 flaky tests |
